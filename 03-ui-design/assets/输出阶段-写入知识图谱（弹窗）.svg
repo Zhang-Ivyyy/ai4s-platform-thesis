@@ -1,0 +1,76 @@
+<svg viewBox="0 0 640 376" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    :root {
+      --bg-card: light-dark(#ffffff, #1f242c);
+      --bg-panel: light-dark(#f3f6fa, #272d38);
+      --border: light-dark(#d8e1ec, #394252);
+      --ink: light-dark(#111827, #eef2f7);
+      --muted: light-dark(#5f6b7a, #9aa5b5);
+      --blue-bg: light-dark(#dceeff, #1b3154);
+      --blue-stroke: light-dark(#2563eb, #60a5fa);
+      --blue-ink: light-dark(#1d4ed8, #93c5fd);
+      --ok-bg: light-dark(#dcfce7, #163a28);
+      --ok-ink: light-dark(#15803d, #6ee7b7);
+      --sans: 'Google Sans Flex', 'Noto Sans SC', sans-serif;
+    }
+    text { font-family: var(--sans); font-weight: 400; stroke: none; }
+    .t-h { font-size: 14px; fill: var(--ink); }
+    .t-b { font-size: 12px; fill: var(--ink); }
+    .t-s { font-size: 11px; fill: var(--muted); }
+    .t-blue { font-size: 11.5px; fill: var(--blue-ink); }
+    .t-ok { font-size: 11px; fill: var(--ok-ink); }
+    .t-w { font-size: 12px; fill: #ffffff; }
+    .card { fill: var(--bg-card); stroke: var(--border); stroke-width: 1.2; }
+    .panel { fill: var(--bg-panel); stroke: var(--border); stroke-width: 0.9; }
+    .pill-on { fill: var(--blue-bg); stroke: var(--blue-stroke); stroke-width: 1; }
+    .pill-off { fill: var(--bg-card); stroke: var(--border); stroke-width: 1; }
+    .ok-pill { fill: var(--ok-bg); stroke: none; }
+    .btn-primary { fill: var(--blue-stroke); stroke: none; }
+    .divider { stroke: var(--border); stroke-width: 1; fill: none; }
+  </style>
+
+  
+  <rect class="card" x="16" y="12" width="608" height="352" rx="14" />
+  <text class="t-h" x="36" y="42">写入知识图谱 CatGraph · 确认与标注</text>
+  <text class="t-s" x="596" y="42" text-anchor="middle">✕</text>
+  <line class="divider" x1="16" y1="56" x2="624" y2="56" />
+
+  
+  <rect class="panel" x="36" y="68" width="568" height="68" rx="10" />
+  <text class="t-s" x="50" y="88">系统自动带入（只读溯源，无需手写）</text>
+  <rect class="ok-pill" x="504" y="75" width="86" height="20" rx="10" />
+  <text class="t-ok" x="547" y="89" text-anchor="middle">自动校验通过</text>
+  <text class="t-b" x="50" y="110">预测性质：吸附能 (desorption) · 主控模块：M07 吸附能 (31%) / M12 d带中心 (24%)</text>
+  <text class="t-s" x="50" y="127">溯源指纹：吸附能预测模型 v2 · 任务 #run-0927 · 结构哈希自动绑定</text>
+
+  
+  <text class="t-b" x="36" y="162">1. 写入范围</text>
+  <rect class="pill-on" x="122" y="146" width="234" height="26" rx="8" />
+  <text class="t-blue" x="239" y="163" text-anchor="middle">● 仅已选 Top-3（cand-A / B / D）</text>
+  <rect class="pill-off" x="368" y="146" width="128" height="26" rx="8" />
+  <text class="t-b" x="432" y="163" text-anchor="middle">○ 全部 18 条</text>
+
+  <text class="t-b" x="36" y="204">2. 结论标签（点选）</text>
+  <rect class="pill-on" x="160" y="188" width="102" height="26" rx="13" />
+  <text class="t-blue" x="211" y="205" text-anchor="middle">✓ 吸附能主导</text>
+  <rect class="pill-on" x="272" y="188" width="106" height="26" rx="13" />
+  <text class="t-blue" x="325" y="205" text-anchor="middle">✓ 拟安排实验</text>
+  <rect class="pill-off" x="388" y="188" width="96" height="26" rx="13" />
+  <text class="t-s" x="436" y="205" text-anchor="middle">+ 待优化配比</text>
+  <rect class="pill-off" x="494" y="188" width="96" height="26" rx="13" />
+  <text class="t-s" x="542" y="205" text-anchor="middle">+ 仅归档参考</text>
+
+  <text class="t-b" x="36" y="244">3. 一句话备注（填空模板，选填）</text>
+  <rect class="panel" x="36" y="254" width="568" height="44" rx="8" />
+  <text class="t-b" x="50" y="280">[cand-A] 预测表现最优（-1.42 eV），拟安排下一批</text>
+  <rect class="pill-off" x="366" y="264" width="118" height="24" rx="6" />
+  <text class="t-blue" x="425" y="280" text-anchor="middle">固定床 / SPR ▾</text>
+  <text class="t-b" x="492" y="280">验证。</text>
+
+  
+  <line class="divider" x1="16" y1="312" x2="624" y2="312" />
+  <rect class="pill-off" x="384" y="324" width="84" height="30" rx="8" />
+  <text class="t-b" x="426" y="343" text-anchor="middle">取消</text>
+  <rect class="btn-primary" x="478" y="324" width="126" height="30" rx="8" />
+  <text class="t-w" x="541" y="343" text-anchor="middle">确认写入 CatGraph</text>
+</svg>

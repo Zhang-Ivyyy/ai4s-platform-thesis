@@ -1,0 +1,321 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="title2 desc2">
+  <title id="title2">CatDA 结构化抽取（AI4S 产品工作台）</title>
+  <desc id="desc2">完整需求：立项与文献报告之后可选启用；skill 生成领域字段并人审；预置文献；左证右表；写入图谱并供给 CatAI / CatMaster。</desc>
+  <defs>
+    <style>
+      .ui { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#E8EEF4"/>
+
+  <rect width="1600" height="52" fill="#14324F"/>
+  <text class="ui" x="20" y="21" fill="#8FB4D4" font-size="11">TANDA AI4S 研发操作系统</text>
+  <text class="ui" x="20" y="41" fill="#FFFFFF" font-size="16" font-weight="700">CatDA · 文献抽取与知识发现</text>
+  <rect x="292" y="16" width="72" height="20" rx="4" fill="#1A7A72"/>
+  <text class="ui" x="328" y="30" text-anchor="middle" fill="#FFFFFF" font-size="11">可选步骤</text>
+  <text class="ui" x="1580" y="32" text-anchor="end" fill="#C5D6E6" font-size="12">任务 T-041 · 阴离子交换膜</text>
+
+  <rect x="0" y="52" width="1600" height="56" fill="#FFFFFF"/>
+  <rect x="16" y="62" width="168" height="36" rx="6" fill="#F4F8FB" stroke="#D3DEE8"/>
+  <text class="ui" x="28" y="76" fill="#8AA0B3" font-size="10">1 立项</text>
+  <text class="ui" x="28" y="91" fill="#14324F" font-size="11">保持率 &gt; 90%</text>
+  <path d="M192 80 H206" stroke="#B7C6D4" stroke-width="2"/>
+  <rect x="206" y="62" width="176" height="36" rx="6" fill="#F4F8FB" stroke="#D3DEE8"/>
+  <text class="ui" x="218" y="76" fill="#8AA0B3" font-size="10">2 文献</text>
+  <text class="ui" x="218" y="91" fill="#14324F" font-size="11">report.pdf · a,b,c</text>
+  <path d="M390 80 H404" stroke="#1B6CA8" stroke-width="2"/>
+  <rect x="404" y="62" width="200" height="36" rx="6" fill="#E8F2FA" stroke="#1B6CA8"/>
+  <text class="ui" x="416" y="76" fill="#1B6CA8" font-size="10">3 抽取 · 当前</text>
+  <text class="ui" x="416" y="91" fill="#14324F" font-size="11">加深 a,b,c · 拓宽 e–h</text>
+  <path d="M612 80 H626" stroke="#B7C6D4" stroke-width="2" stroke-dasharray="4 3"/>
+  <rect x="626" y="62" width="188" height="36" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="638" y="76" fill="#8AA0B3" font-size="10">4 计算与成文</text>
+  <text class="ui" x="638" y="91" fill="#5B6F82" font-size="11">本轮跳过干实验</text>
+  <path d="M822 80 H836" stroke="#B7C6D4" stroke-width="2"/>
+  <rect x="836" y="62" width="168" height="36" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="848" y="76" fill="#8AA0B3" font-size="10">5 预测</text>
+  <text class="ui" x="848" y="91" fill="#5B6F82" font-size="11">CatAI 等表数据</text>
+  <rect x="1020" y="62" width="564" height="36" rx="6" fill="#FFF8EC" stroke="#E2C48A"/>
+  <text class="ui" x="1034" y="84" fill="#8A5A12" font-size="12">问题已具体可跳过抽取。描述性因素留在 report.pdf，不进表。</text>
+
+  <!-- LEFT task -->
+  <rect x="16" y="124" width="228" height="860" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="32" y="150" fill="#14324F" font-size="13" font-weight="700">本轮任务</text>
+  <text class="ui" x="32" y="170" fill="#5B6F82" font-size="11">来自立项 · Research 已统筹</text>
+  <text class="ui" x="32" y="196" fill="#14324F" font-size="12" font-weight="700">阴离子交换膜</text>
+  <text class="ui" x="32" y="214" fill="#3D5366" font-size="12">咪唑鎓体系 · 碱稳定</text>
+  <rect x="32" y="226" width="196" height="50" rx="6" fill="#E7F5EC"/>
+  <text class="ui" x="44" y="246" fill="#2A7D52" font-size="11">门槛</text>
+  <text class="ui" x="44" y="264" fill="#14324F" font-size="12">保持率 &gt; 90% · 耐碱 &gt; 72 h</text>
+
+  <text class="ui" x="32" y="300" fill="#14324F" font-size="12" font-weight="700">report.pdf 已给出</text>
+  <text class="ui" x="32" y="318" fill="#5B6F82" font-size="11">常见因素 a,b,c（报道较多）</text>
+  <rect x="32" y="328" width="196" height="26" rx="4" fill="#F4F8FB"/>
+  <text class="ui" x="44" y="346" fill="#14324F" font-size="12">a 阳离子种类</text>
+  <rect x="32" y="360" width="196" height="26" rx="4" fill="#F4F8FB"/>
+  <text class="ui" x="44" y="378" fill="#14324F" font-size="12">b 离子交换容量 IEC</text>
+  <rect x="32" y="392" width="196" height="26" rx="4" fill="#F4F8FB"/>
+  <text class="ui" x="44" y="410" fill="#14324F" font-size="12">c 碱介质与温度</text>
+  <text class="ui" x="32" y="438" fill="#5B6F82" font-size="11">CatDA 把 c 拆成可填表的列，</text>
+  <text class="ui" x="32" y="454" fill="#5B6F82" font-size="11">并补上 prelim 没覆盖的 e–h。</text>
+
+  <line x1="32" y1="470" x2="228" y2="470" stroke="#E3EAF1"/>
+  <text class="ui" x="32" y="494" fill="#14324F" font-size="13" font-weight="700">领域数据</text>
+  <text class="ui" x="32" y="512" fill="#5B6F82" font-size="11">只展示领域，不展示物理量树</text>
+  <rect x="32" y="524" width="196" height="32" rx="6" fill="#E8F2FA" stroke="#1B6CA8"/>
+  <text class="ui" x="44" y="544" fill="#14324F" font-size="12">聚合物 / 离子膜</text>
+  <rect x="32" y="564" width="196" height="28" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="44" y="582" fill="#5B6F82" font-size="12">金属催化剂</text>
+  <rect x="32" y="600" width="196" height="28" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="44" y="618" fill="#5B6F82" font-size="12">分子筛 / 异构化</text>
+  <rect x="32" y="636" width="196" height="28" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="44" y="654" fill="#5B6F82" font-size="12">OCM / 甲烷转化</text>
+
+  <text class="ui" x="32" y="694" fill="#14324F" font-size="12" font-weight="700">下游</text>
+  <rect x="32" y="706" width="196" height="36" rx="6" fill="#14324F"/>
+  <text class="ui" x="130" y="728" text-anchor="middle" fill="#FFFFFF" font-size="12">写入 CatGraph</text>
+  <rect x="32" y="750" width="196" height="36" rx="6" fill="#1B6CA8"/>
+  <text class="ui" x="130" y="772" text-anchor="middle" fill="#FFFFFF" font-size="12">送给 CatAI 预测</text>
+  <rect x="32" y="794" width="196" height="36" rx="6" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="130" y="816" text-anchor="middle" fill="#8AA0B3" font-size="12">CatMaster · 未到</text>
+  <text class="ui" x="32" y="850" fill="#5B6F82" font-size="11">CatAI 不展示物理量层级。</text>
+  <text class="ui" x="32" y="868" fill="#5B6F82" font-size="11">人选定下一批后回到 Research。</text>
+  <text class="ui" x="32" y="894" fill="#8AA0B3" font-size="11">计算/实验点回写图谱，</text>
+  <text class="ui" x="32" y="910" fill="#8AA0B3" font-size="11">不在本屏展开。</text>
+  <text class="ui" x="32" y="942" fill="#5B6F82" font-size="11">report.pdf 可吸收本表后再迭代。</text>
+  <text class="ui" x="32" y="960" fill="#5B6F82" font-size="11">具体科学问题才开干实验。</text>
+
+  <!-- SCHEMA -->
+  <rect x="256" y="124" width="252" height="860" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="272" y="150" fill="#14324F" font-size="13" font-weight="700">确认字段</text>
+  <text class="ui" x="272" y="168" fill="#5B6F82" font-size="11">Skill 按目标生成 · 人审后才抽</text>
+  <rect x="272" y="178" width="68" height="20" rx="4" fill="#FFF8EC"/>
+  <text class="ui" x="306" y="192" text-anchor="middle" fill="#C47B12" font-size="11">待审 8</text>
+  <rect x="348" y="178" width="76" height="20" rx="4" fill="#E7F5EC"/>
+  <text class="ui" x="386" y="192" text-anchor="middle" fill="#2A7D52" font-size="11">已审 1 行</text>
+
+  <text class="ui" x="272" y="220" fill="#1B6CA8" font-size="11">更深 · 把 c 拆开，可入表</text>
+  <rect x="272" y="230" width="14" height="14" rx="3" fill="#1B6CA8"/>
+  <path d="M275 237 L278 240 L283 233" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text class="ui" x="294" y="242" fill="#14324F" font-size="12">电导率保持率 (%)</text>
+  <rect x="272" y="252" width="14" height="14" rx="3" fill="#1B6CA8"/>
+  <path d="M275 259 L278 262 L283 255" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text class="ui" x="294" y="264" fill="#14324F" font-size="12">耐碱测试时间 (h)</text>
+  <rect x="272" y="274" width="14" height="14" rx="3" fill="#1B6CA8"/>
+  <path d="M275 281 L278 284 L283 277" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text class="ui" x="294" y="286" fill="#14324F" font-size="12">耐碱测试温度 (°C)</text>
+  <rect x="272" y="296" width="14" height="14" rx="3" fill="#1B6CA8"/>
+  <path d="M275 303 L278 306 L283 299" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text class="ui" x="294" y="308" fill="#14324F" font-size="12">耐碱测试介质</text>
+
+  <text class="ui" x="272" y="338" fill="#1B6CA8" font-size="11">更广 · 结构标识，可入表</text>
+  <rect x="272" y="348" width="14" height="14" rx="3" fill="#1B6CA8"/>
+  <path d="M275 355 L278 358 L283 351" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text class="ui" x="294" y="360" fill="#14324F" font-size="12">PSMILES</text>
+  <rect x="272" y="370" width="14" height="14" rx="3" fill="#1B6CA8"/>
+  <path d="M275 377 L278 380 L283 373" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text class="ui" x="294" y="382" fill="#14324F" font-size="12">Piece 数</text>
+  <rect x="272" y="392" width="14" height="14" rx="3" fill="#1B6CA8"/>
+  <path d="M275 399 L278 402 L283 395" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text class="ui" x="294" y="404" fill="#14324F" font-size="12">阳离子类型</text>
+  <rect x="272" y="414" width="14" height="14" rx="3" fill="#FFFFFF" stroke="#8AA0B3"/>
+  <text class="ui" x="294" y="426" fill="#5B6F82" font-size="12">模型 ID · 待确认</text>
+
+  <text class="ui" x="272" y="456" fill="#8A5A12" font-size="11">描述性 · 不入表，回写 report</text>
+  <rect x="272" y="466" width="14" height="14" rx="3" fill="#FFFFFF" stroke="#C47B12"/>
+  <text class="ui" x="294" y="478" fill="#5B6F82" font-size="12">e 离子交换步骤叙述</text>
+  <rect x="272" y="488" width="14" height="14" rx="3" fill="#FFFFFF" stroke="#C47B12"/>
+  <text class="ui" x="294" y="500" fill="#5B6F82" font-size="12">f 成膜工艺（宏观）</text>
+  <rect x="272" y="510" width="14" height="14" rx="3" fill="#FFFFFF" stroke="#C47B12"/>
+  <text class="ui" x="294" y="522" fill="#5B6F82" font-size="12">g 侧链密度机理猜想</text>
+  <rect x="272" y="532" width="14" height="14" rx="3" fill="#FFFFFF" stroke="#C47B12"/>
+  <text class="ui" x="294" y="544" fill="#5B6F82" font-size="12">h DFT 位点（留给计算）</text>
+
+  <rect x="272" y="566" width="220" height="58" rx="6" fill="#F4F8FB" stroke="#D3DEE8"/>
+  <text class="ui" x="284" y="586" fill="#14324F" font-size="11">固定骨架仍用 CatGraph</text>
+  <text class="ui" x="284" y="604" fill="#5B6F82" font-size="11">合成/测试/表征不变。</text>
+  <text class="ui" x="284" y="618" fill="#5B6F82" font-size="11">Skill 只生成投影列。</text>
+  <rect x="272" y="636" width="220" height="34" rx="6" fill="#1B6CA8"/>
+  <text class="ui" x="382" y="657" text-anchor="middle" fill="#FFFFFF" font-size="12">确认字段并开始抽取</text>
+
+  <text class="ui" x="272" y="696" fill="#14324F" font-size="12" font-weight="700">文献入口 · 演示 mock</text>
+  <text class="ui" x="272" y="714" fill="#5B6F82" font-size="11">预置 PDF，不是实时下载</text>
+  <rect x="272" y="726" width="220" height="44" rx="6" fill="#E8F2FA" stroke="#1B6CA8"/>
+  <text class="ui" x="284" y="744" fill="#14324F" font-size="12">FPAEO-2.OMIM.pdf</text>
+  <text class="ui" x="284" y="760" fill="#5B6F82" font-size="11">当前条 · Excel row 27</text>
+  <rect x="272" y="778" width="220" height="34" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="284" y="799" fill="#14324F" font-size="12">imidNB.pdf · 已审 1 行</text>
+  <rect x="272" y="820" width="220" height="34" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="284" y="841" fill="#5B6F82" font-size="12">report.pdf · 只读不抽表</text>
+  <text class="ui" x="272" y="876" fill="#8AA0B3" font-size="11">对应源码：本地 .md 语料目录</text>
+  <text class="ui" x="272" y="894" fill="#8AA0B3" font-size="11">产品层包装成「文献库」。</text>
+  <text class="ui" x="272" y="926" fill="#5B6F82" font-size="11">328 条与随附 Excel 逐行对应。</text>
+  <text class="ui" x="272" y="944" fill="#5B6F82" font-size="11">书签可跳到数据条目。</text>
+  <text class="ui" x="272" y="962" fill="#8AA0B3" font-size="11">身份元数据不入本档。</text>
+
+  <!-- EVIDENCE -->
+  <rect x="520" y="124" width="748" height="860" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <rect x="520" y="124" width="748" height="44" fill="#F4F8FB"/>
+  <text class="ui" x="536" y="142" fill="#14324F" font-size="13" font-weight="700">逐条审核 · 证据与结果对照</text>
+  <text class="ui" x="536" y="158" fill="#5B6F82" font-size="11">FPAEO-2.OMIM · 026 / 328 · Excel 第 27 行</text>
+  <rect x="1072" y="134" width="64" height="24" rx="4" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="1104" y="150" text-anchor="middle" fill="#5B6F82" font-size="11">上一条</text>
+  <rect x="1144" y="134" width="64" height="24" rx="4" fill="#1B6CA8"/>
+  <text class="ui" x="1176" y="150" text-anchor="middle" fill="#FFFFFF" font-size="11">下一条</text>
+  <rect x="1216" y="134" width="36" height="24" rx="4" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="1234" y="150" text-anchor="middle" fill="#5B6F82" font-size="11">26</text>
+
+  <rect x="536" y="180" width="352" height="688" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="552" y="202" fill="#5B6F82" font-size="11">文献证据 · 相关文本与原图局部</text>
+  <text class="ui" x="552" y="226" fill="#14324F" font-size="12" font-weight="700">文本 1</text>
+  <text class="ui" x="552" y="246" fill="#3D5366" font-size="11">Imidazolium AEMs (FPAEO-xMIM)</text>
+  <text class="ui" x="552" y="262" fill="#3D5366" font-size="11">were prepared via amination of</text>
+  <text class="ui" x="552" y="278" fill="#3D5366" font-size="11">FPAEO-xBrTM with 1-methyl imidazole</text>
+  <text class="ui" x="552" y="294" fill="#3D5366" font-size="11">followed by ion exchange.</text>
+  <text class="ui" x="552" y="322" fill="#14324F" font-size="12" font-weight="700">文本 2</text>
+  <text class="ui" x="552" y="342" fill="#3D5366" font-size="11">1-methyl imidazole (0.66 g, 8 mmol)</text>
+  <text class="ui" x="552" y="358" fill="#3D5366" font-size="11">was slowly dropped into the solution</text>
+  <text class="ui" x="552" y="374" fill="#3D5366" font-size="11">at room temperature.</text>
+
+  <text class="ui" x="552" y="404" fill="#14324F" font-size="12" font-weight="700">图像 1 · Scheme 局部</text>
+  <rect x="552" y="414" width="320" height="300" rx="6" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="712" y="436" text-anchor="middle" fill="#8AA0B3" font-size="11">FPAEO 主链 · 咪唑鎓侧基 · 离子交换</text>
+  <rect x="572" y="450" width="84" height="40" rx="8" fill="#E8F2FA" stroke="#1B6CA8"/>
+  <text class="ui" x="614" y="468" text-anchor="middle" fill="#14324F" font-size="11">Ar–F</text>
+  <text class="ui" x="614" y="482" text-anchor="middle" fill="#5B6F82" font-size="10">主链</text>
+  <rect x="670" y="450" width="84" height="40" rx="8" fill="#E8F2FA" stroke="#1B6CA8"/>
+  <text class="ui" x="712" y="468" text-anchor="middle" fill="#14324F" font-size="11">–O–</text>
+  <text class="ui" x="712" y="482" text-anchor="middle" fill="#5B6F82" font-size="10">醚键</text>
+  <rect x="768" y="450" width="84" height="40" rx="8" fill="#FFF8EC" stroke="#C47B12"/>
+  <text class="ui" x="810" y="468" text-anchor="middle" fill="#14324F" font-size="11">R1=Br</text>
+  <text class="ui" x="810" y="482" text-anchor="middle" fill="#5B6F82" font-size="10">可胺化</text>
+  <line x1="712" y1="490" x2="712" y2="512" stroke="#8AA0B3"/>
+  <polygon points="712,512 708,504 716,504" fill="#8AA0B3"/>
+  <text class="ui" x="724" y="508" fill="#5B6F82" font-size="10">+ 1-methyl imidazole</text>
+  <rect x="630" y="518" width="164" height="44" rx="8" fill="#E7F5EC" stroke="#2A7D52"/>
+  <text class="ui" x="712" y="536" text-anchor="middle" fill="#14324F" font-size="11">咪唑鎓 Br-</text>
+  <text class="ui" x="712" y="552" text-anchor="middle" fill="#5B6F82" font-size="10">R2 = 侧链阳离子</text>
+  <line x1="712" y1="562" x2="712" y2="584" stroke="#8AA0B3"/>
+  <polygon points="712,584 708,576 716,576" fill="#8AA0B3"/>
+  <text class="ui" x="724" y="580" fill="#5B6F82" font-size="10">0.5 M NaOH</text>
+  <rect x="630" y="590" width="164" height="44" rx="8" fill="#E8F2FA" stroke="#1B6CA8"/>
+  <text class="ui" x="712" y="608" text-anchor="middle" fill="#14324F" font-size="11">咪唑鎓 OH-</text>
+  <text class="ui" x="712" y="624" text-anchor="middle" fill="#5B6F82" font-size="10">AEM 工作态</text>
+  <text class="ui" x="712" y="656" text-anchor="middle" fill="#8AA0B3" font-size="10">只截结构区，去掉页码与无关标注</text>
+  <text class="ui" x="712" y="672" text-anchor="middle" fill="#8AA0B3" font-size="10">不用候选 PSMILES 生成替代原图</text>
+  <text class="ui" x="712" y="698" text-anchor="middle" fill="#8AA0B3" font-size="10">星号 = 片段端点 · || = piece 分隔</text>
+
+  <text class="ui" x="552" y="736" fill="#5B6F82" font-size="11">原文摘录保留原表述。描述性步骤 e 不进右侧表。</text>
+  <text class="ui" x="552" y="756" fill="#5B6F82" font-size="11">审核：结构图是否对应这条 PSMILES；</text>
+  <text class="ui" x="552" y="774" fill="#5B6F82" font-size="11">耐碱 72 h / 80 °C / DI water 是否同一次测试。</text>
+  <text class="ui" x="552" y="800" fill="#8AA0B3" font-size="11">性能值沿用源表，不代表已重新认证。</text>
+  <text class="ui" x="552" y="818" fill="#8AA0B3" font-size="11">作者、DOI 等身份信息未纳入本档。</text>
+  <text class="ui" x="552" y="844" fill="#5B6F82" font-size="11">已审：imidNB 1 行已收下。</text>
+  <text class="ui" x="552" y="862" fill="#5B6F82" font-size="11">本条通过后，聚合物领域计数 +1。</text>
+
+  <rect x="900" y="180" width="352" height="688" rx="6" fill="#FFFFFF" stroke="#1B6CA8"/>
+  <text class="ui" x="916" y="202" fill="#5B6F82" font-size="11">最终数据 · 对应 Excel 数据行</text>
+  <text class="ui" x="916" y="228" fill="#8AA0B3" font-size="11">PSMILES</text>
+  <text class="ui" x="916" y="246" fill="#14324F" font-size="11">*c1c(F)c(F)c(-c2nnc(-c3c(F)</text>
+  <text class="ui" x="916" y="262" fill="#14324F" font-size="11">c(F)c(F)c(*)c(F)c3F)o2)c(F)c1F</text>
+  <text class="ui" x="916" y="280" fill="#1B6CA8" font-size="11">||  *c(C)(C)*  ||  … 5 piece</text>
+
+  <line x1="916" y1="294" x2="1236" y2="294" stroke="#E3EAF1"/>
+  <text class="ui" x="916" y="318" fill="#8AA0B3" font-size="11">Piece 数</text>
+  <text class="ui" x="1236" y="318" text-anchor="end" fill="#14324F" font-size="14" font-weight="700">5</text>
+  <text class="ui" x="916" y="344" fill="#8AA0B3" font-size="11">阳离子类型</text>
+  <text class="ui" x="1236" y="344" text-anchor="end" fill="#14324F" font-size="12">咪唑鎓类 · 咪唑鎓</text>
+  <text class="ui" x="916" y="370" fill="#8AA0B3" font-size="11">电导率保持率 (%)</text>
+  <text class="ui" x="1236" y="370" text-anchor="end" fill="#2A7D52" font-size="16" font-weight="700">100</text>
+  <text class="ui" x="916" y="396" fill="#8AA0B3" font-size="11">耐碱测试时间 (h)</text>
+  <text class="ui" x="1236" y="396" text-anchor="end" fill="#14324F" font-size="13">72</text>
+  <text class="ui" x="916" y="422" fill="#8AA0B3" font-size="11">耐碱测试温度 (°C)</text>
+  <text class="ui" x="1236" y="422" text-anchor="end" fill="#14324F" font-size="13">80</text>
+  <text class="ui" x="916" y="448" fill="#8AA0B3" font-size="11">耐碱测试介质</text>
+  <text class="ui" x="1236" y="448" text-anchor="end" fill="#14324F" font-size="12">deionized water</text>
+  <text class="ui" x="916" y="474" fill="#8AA0B3" font-size="11">模型 ID</text>
+  <text class="ui" x="1236" y="474" text-anchor="end" fill="#C47B12" font-size="12">R0351 · 待确认</text>
+
+  <rect x="916" y="492" width="320" height="64" rx="6" fill="#FFF8EC"/>
+  <text class="ui" x="928" y="514" fill="#8A5A12" font-size="11">门槛对照</text>
+  <text class="ui" x="928" y="532" fill="#14324F" font-size="12">保持率 100 ≥ 90 · 通过</text>
+  <text class="ui" x="928" y="548" fill="#14324F" font-size="12">耐碱 72 h = 门槛 · 边界样本</text>
+
+  <rect x="916" y="568" width="320" height="80" rx="6" fill="#F4F8FB"/>
+  <text class="ui" x="928" y="590" fill="#5B6F82" font-size="11">不入表（回写 report.pdf）</text>
+  <text class="ui" x="928" y="610" fill="#3D5366" font-size="12">室温滴加 1-methyl imidazole，</text>
+  <text class="ui" x="928" y="628" fill="#3D5366" font-size="12">再 0.5 M NaOH 交换为 OH-。</text>
+  <text class="ui" x="928" y="644" fill="#8AA0B3" font-size="11">属因素 e，多尺度叙述，不是列。</text>
+
+  <rect x="916" y="664" width="152" height="36" rx="6" fill="#2A7D52"/>
+  <text class="ui" x="992" y="686" text-anchor="middle" fill="#FFFFFF" font-size="12">收下此行</text>
+  <rect x="1076" y="664" width="160" height="36" rx="6" fill="#FFFFFF" stroke="#C0392B"/>
+  <text class="ui" x="1156" y="686" text-anchor="middle" fill="#C0392B" font-size="12">改字段 / 重抽</text>
+  <text class="ui" x="916" y="724" fill="#8AA0B3" font-size="11">通过后写入 JSON/CSV，并入 CatGraph。</text>
+  <text class="ui" x="916" y="742" fill="#8AA0B3" font-size="11">CatAI 读特征行，不直接读 PDF。</text>
+  <text class="ui" x="916" y="768" fill="#5B6F82" font-size="11">未确认的模型 ID 不阻断收下，</text>
+  <text class="ui" x="916" y="786" fill="#5B6F82" font-size="11">但不会进入 CatAI 训练列。</text>
+  <text class="ui" x="916" y="812" fill="#5B6F82" font-size="11">长 PSMILES 以单元格为准自动换行。</text>
+  <text class="ui" x="916" y="838" fill="#8AA0B3" font-size="11">左侧结构图可放大查看。</text>
+  <text class="ui" x="916" y="856" fill="#8AA0B3" font-size="11">审核记录随行写入 metadata。</text>
+
+  <rect x="536" y="880" width="716" height="88" rx="6" fill="#E8F2FA"/>
+  <text class="ui" x="552" y="904" fill="#14324F" font-size="12" font-weight="700">审核后的数据去向</text>
+  <text class="ui" x="552" y="924" fill="#3D5366" font-size="12">JSON/CSV → CatGraph（聚合物领域）→ CatAI 预测活性/稳定性 → 人选定分子后可开 CatMaster。</text>
+  <text class="ui" x="552" y="944" fill="#5B6F82" font-size="12">report.pdf 可迭代吸收本表。物理量层级只在 CatAI 内部，界面不展示。</text>
+  <text class="ui" x="552" y="960" fill="#5B6F82" font-size="12">人选定下一批 → 回到 Research。</text>
+
+  <!-- RIGHT RAIL -->
+  <rect x="1280" y="124" width="304" height="860" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="1296" y="150" fill="#14324F" font-size="13" font-weight="700">已审表格</text>
+  <text class="ui" x="1296" y="168" fill="#5B6F82" font-size="11">已收下 1 行 · 待审本条</text>
+  <rect x="1296" y="180" width="272" height="64" rx="6" fill="#E7F5EC" stroke="#8FCBAA"/>
+  <text class="ui" x="1308" y="202" fill="#14324F" font-size="12">imid+ / imidNB</text>
+  <text class="ui" x="1308" y="220" fill="#3D5366" font-size="11">90.9% · 720 h · 1 M KOH</text>
+  <text class="ui" x="1308" y="236" fill="#2A7D52" font-size="11">已入库 · R0019</text>
+  <rect x="1296" y="252" width="272" height="64" rx="6" fill="#E8F2FA" stroke="#1B6CA8"/>
+  <text class="ui" x="1308" y="274" fill="#14324F" font-size="12">FPAEO-2.OMIM</text>
+  <text class="ui" x="1308" y="292" fill="#3D5366" font-size="11">100% · 72 h · DI water</text>
+  <text class="ui" x="1308" y="308" fill="#1B6CA8" font-size="11">审核中 · R0351</text>
+
+  <text class="ui" x="1296" y="344" fill="#14324F" font-size="13" font-weight="700">领域数据图</text>
+  <text class="ui" x="1296" y="362" fill="#5B6F82" font-size="11">按领域计数 · 给用户看覆盖面</text>
+  <rect x="1296" y="376" width="272" height="12" rx="3" fill="#E3EAF1"/>
+  <rect x="1296" y="376" width="190" height="12" rx="3" fill="#1B6CA8"/>
+  <text class="ui" x="1296" y="408" fill="#14324F" font-size="12">聚合物 / 离子膜</text>
+  <text class="ui" x="1568" y="408" text-anchor="end" fill="#14324F" font-size="12">2</text>
+  <rect x="1296" y="420" width="272" height="12" rx="3" fill="#E3EAF1"/>
+  <rect x="1296" y="420" width="88" height="12" rx="3" fill="#5B8FB5"/>
+  <text class="ui" x="1296" y="452" fill="#14324F" font-size="12">分子筛</text>
+  <text class="ui" x="1568" y="452" text-anchor="end" fill="#5B6F82" font-size="12">1</text>
+  <rect x="1296" y="464" width="272" height="12" rx="3" fill="#E3EAF1"/>
+  <rect x="1296" y="464" width="40" height="12" rx="3" fill="#8FB4D4"/>
+  <text class="ui" x="1296" y="496" fill="#14324F" font-size="12">金属 / OCM</text>
+  <text class="ui" x="1568" y="496" text-anchor="end" fill="#5B6F82" font-size="12">0</text>
+  <text class="ui" x="1296" y="520" fill="#8AA0B3" font-size="11">不同用户关心不同领域，</text>
+  <text class="ui" x="1296" y="536" fill="#8AA0B3" font-size="11">切领域即切换投影列。</text>
+
+  <line x1="1296" y1="552" x2="1568" y2="552" stroke="#E3EAF1"/>
+  <text class="ui" x="1296" y="576" fill="#14324F" font-size="13" font-weight="700">与源码的对应</text>
+  <text class="ui" x="1296" y="598" fill="#3D5366" font-size="12">Skill → 特征清单文件</text>
+  <text class="ui" x="1296" y="618" fill="#3D5366" font-size="12">抽取 → extract_main.py</text>
+  <text class="ui" x="1296" y="638" fill="#3D5366" font-size="12">入库 → neo4j_import.py</text>
+  <text class="ui" x="1296" y="658" fill="#3D5366" font-size="12">查询 → 现有 Gradio Agent</text>
+  <text class="ui" x="1296" y="682" fill="#C47B12" font-size="12">人审台、步骤条、领域图</text>
+  <text class="ui" x="1296" y="698" fill="#C47B12" font-size="12">是产品层要新做的界面。</text>
+  <text class="ui" x="1296" y="718" fill="#C47B12" font-size="12">文献下载：mock 预置 PDF。</text>
+
+  <rect x="1296" y="740" width="272" height="92" rx="6" fill="#F4F8FB"/>
+  <text class="ui" x="1308" y="762" fill="#14324F" font-size="12" font-weight="700">封装口径</text>
+  <text class="ui" x="1308" y="782" fill="#3D5366" font-size="12">演示 = skill + 人审 + 文献入口</text>
+  <text class="ui" x="1308" y="800" fill="#5B6F82" font-size="11">引擎仍是 CatGraph + 投影表。</text>
+  <text class="ui" x="1308" y="818" fill="#5B6F82" font-size="11">CatAgent 是入库后查询，不是审核。</text>
+
+  <rect x="1296" y="848" width="272" height="116" rx="6" fill="#14324F"/>
+  <text class="ui" x="1308" y="872" fill="#8FB4D4" font-size="11">本轮抽取完成后</text>
+  <text class="ui" x="1308" y="894" fill="#FFFFFF" font-size="12">可迭代 report.pdf，</text>
+  <text class="ui" x="1308" y="912" fill="#FFFFFF" font-size="12">或进入 CatAI 给出推荐分子。</text>
+  <text class="ui" x="1308" y="934" fill="#C5D6E6" font-size="12">CatMaster 等具体科学问题</text>
+  <text class="ui" x="1308" y="952" fill="#C5D6E6" font-size="12">再做干实验并回写图谱。</text>
+</svg>

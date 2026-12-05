@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" role="img" aria-labelledby="title desc">
+  <title id="title">清智探达 · 模型预测工作台（第1版）</title>
+  <desc id="desc">产品设想版：多选性质、抽取表可预测、可无标签推理、多性质综合排名。</desc>
+  <defs>
+    <style>
+      .ui { font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .t { fill: #1C2434; }
+      .m { fill: #667085; }
+      .w { fill: #FFFFFF; }
+    </style>
+    <clipPath id="app">
+      <rect x="0" y="0" width="1440" height="900" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1440" height="900" fill="#D8DEEA"/>
+  <g clip-path="url(#app)" class="ui">
+    <rect width="1440" height="900" fill="#EEF1F7"/>
+
+    <!-- header -->
+    <rect width="1440" height="52" fill="#FFFFFF"/>
+    <line x1="0" y1="52" x2="1440" y2="52" stroke="#E4E8F0"/>
+    <circle cx="28" cy="26" r="12" fill="#5B4CDB"/>
+    <text x="28" y="30" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">清</text>
+    <text x="48" y="23" font-size="14" font-weight="700" class="t">清智探达</text>
+    <text x="48" y="38" font-size="10" fill="#8B93A7">V1.0</text>
+    <text x="720" y="32" text-anchor="middle" font-size="14" font-weight="600" class="t">PX 异构化积碳 · 模型预测</text>
+    <rect x="1188" y="12" width="118" height="28" rx="8" fill="#5B4CDB"/>
+    <text x="1247" y="31" text-anchor="middle" font-size="12" fill="#fff">+ 开新对话</text>
+    <rect x="1316" y="12" width="108" height="28" rx="8" fill="#F4F5FB" stroke="#E4E8F0"/>
+    <text x="1370" y="31" text-anchor="middle" font-size="12" fill="#5B4CDB">清空上下文</text>
+
+    <!-- left rail -->
+    <rect x="0" y="52" width="196" height="804" fill="#F7F8FC"/>
+    <line x1="196" y1="52" x2="196" y2="856" stroke="#E4E8F0"/>
+    <text x="18" y="76" font-size="11" font-weight="600" fill="#8B93A7">工具</text>
+
+    <rect x="10" y="88" width="176" height="36" rx="8" fill="transparent"/>
+    <rect x="18" y="96" width="20" height="20" rx="6" fill="#EDE9FE"/>
+    <text x="46" y="111" font-size="13" class="t">对话</text>
+    <text x="168" y="111" text-anchor="end" font-size="10" fill="#8B93A7">CatMaster</text>
+
+    <text x="18" y="147" font-size="13" class="t">文献库</text>
+    <text x="168" y="147" text-anchor="end" font-size="10" fill="#8B93A7">CATDA</text>
+    <text x="18" y="179" font-size="13" class="t">结构化抽取</text>
+    <text x="168" y="179" text-anchor="end" font-size="10" fill="#8B93A7">CATDA</text>
+    <text x="18" y="211" font-size="13" class="t">知识图谱</text>
+    <text x="168" y="211" text-anchor="end" font-size="10" fill="#8B93A7">CatGraph</text>
+
+    <rect x="10" y="222" width="176" height="36" rx="8" fill="#D9F3EE"/>
+    <rect x="18" y="230" width="20" height="20" rx="6" fill="#0F766E"/>
+    <path d="M24 240h8M28 236v8" stroke="#fff" stroke-width="1.6" fill="none"/>
+    <text x="46" y="245" font-size="13" font-weight="700" fill="#0F766E">模型预测</text>
+    <text x="168" y="245" text-anchor="end" font-size="10" fill="#0F766E">CatAI</text>
+
+    <text x="18" y="279" font-size="13" class="m">更多科学工具</text>
+    <text x="168" y="279" text-anchor="end" font-size="10" fill="#8B93A7">4</text>
+
+    <line x1="18" y1="298" x2="178" y2="298" stroke="#E4E8F0"/>
+    <text x="18" y="320" font-size="11" font-weight="600" fill="#8B93A7">Notebooks</text>
+    <text x="18" y="344" font-size="12" fill="#5B4CDB">+ 新建 Notebook</text>
+    <text x="18" y="372" font-size="12" font-weight="600" class="t">催化剂研发 2026</text>
+    <rect x="10" y="384" width="176" height="44" rx="8" fill="#FFFFFF" stroke="#C7EBE4"/>
+    <text x="22" y="402" font-size="12" font-weight="600" fill="#0F766E">PX 异构化积碳</text>
+    <text x="22" y="418" font-size="10" fill="#0F766E">第 1 轮 · 已抽取 11 条候选</text>
+    <text x="22" y="450" font-size="12" class="t">Cu 电催 CO2 还原</text>
+    <text x="22" y="470" font-size="12" class="t">Pt 氢解蜡油</text>
+    <text x="22" y="500" font-size="11" fill="#8B93A7">All</text>
+    <text x="22" y="522" font-size="12" class="m">PX 积碳文献调研</text>
+    <text x="22" y="542" font-size="12" class="m">锡源催化剂可控性能比较</text>
+    <text x="22" y="562" font-size="12" class="m">Retraxis 逆合成路线评估</text>
+
+    <!-- main -->
+    <text x="216" y="76" font-size="11" fill="#8B93A7">对话 · 文献报告</text>
+    <text x="308" y="76" font-size="11" fill="#8B93A7">→</text>
+    <text x="324" y="76" font-size="11" fill="#8B93A7">抽取表 11 条</text>
+    <text x="412" y="76" font-size="11" fill="#8B93A7">→</text>
+    <text x="428" y="76" font-size="11" font-weight="600" fill="#0F766E">模型预测</text>
+    <text x="216" y="100" font-size="20" font-weight="700" class="t">用三维结构预测催化核心性质</text>
+    <text x="216" y="120" font-size="12" class="m">CatAI 覆盖活性、选择性、积碳等催化目标；温度、压力、空速等工艺条件留给后续小模型，不和 CatAI 抢同一表单。</text>
+
+    <!-- engine switch -->
+    <rect x="216" y="132" width="148" height="28" rx="14" fill="#0F766E"/>
+    <text x="290" y="150" text-anchor="middle" font-size="12" fill="#fff">CatAI · 催化核心</text>
+    <rect x="372" y="132" width="168" height="28" rx="14" fill="#FFFFFF" stroke="#D5DBE6"/>
+    <text x="456" y="150" text-anchor="middle" font-size="12" fill="#98A2B3">工艺小模型 · 后续接入</text>
+
+    <!-- steps -->
+    <g font-size="11">
+      <rect x="980" y="132" width="72" height="28" rx="8" fill="#FFFFFF" stroke="#D5DBE6"/>
+      <text x="1016" y="150" text-anchor="middle" fill="#667085">1 性质</text>
+      <rect x="1058" y="132" width="84" height="28" rx="8" fill="#FFFFFF" stroke="#D5DBE6"/>
+      <text x="1100" y="150" text-anchor="middle" fill="#667085">2 结构</text>
+      <rect x="1148" y="132" width="84" height="28" rx="8" fill="#D9F3EE"/>
+      <text x="1190" y="150" text-anchor="middle" fill="#0F766E" font-weight="700">3 预测</text>
+      <rect x="1238" y="132" width="84" height="28" rx="8" fill="#FFFFFF" stroke="#D5DBE6"/>
+      <text x="1280" y="150" text-anchor="middle" fill="#667085">4 回流</text>
+      <rect x="1328" y="132" width="92" height="28" rx="8" fill="#FFFFFF" stroke="#D5DBE6"/>
+      <text x="1374" y="150" text-anchor="middle" fill="#667085">5 下一批</text>
+    </g>
+
+    <!-- col 1: input -->
+    <rect x="216" y="176" width="300" height="656" rx="14" fill="#FFFFFF" stroke="#E4E8F0"/>
+    <text x="236" y="204" font-size="13" font-weight="700" class="t">输入</text>
+    <text x="276" y="204" font-size="11" class="m">分子 / 材料的三维结构</text>
+
+    <text x="236" y="232" font-size="11" font-weight="600" class="m">要预测的性质 · 可多选</text>
+    <rect x="236" y="244" width="52" height="24" rx="12" fill="#0F766E"/>
+    <text x="262" y="260" text-anchor="middle" font-size="11" fill="#fff">活性</text>
+    <rect x="294" y="244" width="64" height="24" rx="12" fill="#0F766E"/>
+    <text x="326" y="260" text-anchor="middle" font-size="11" fill="#fff">选择性</text>
+    <rect x="364" y="244" width="76" height="24" rx="12" fill="#0F766E"/>
+    <text x="402" y="260" text-anchor="middle" font-size="11" fill="#fff">积碳倾向</text>
+    <rect x="236" y="274" width="64" height="24" rx="12" fill="#F4F5FB" stroke="#E4E8F0"/>
+    <text x="268" y="290" text-anchor="middle" font-size="11" class="m">吸附能</text>
+    <rect x="306" y="274" width="88" height="24" rx="12" fill="#F4F5FB" stroke="#E4E8F0"/>
+    <text x="350" y="290" text-anchor="middle" font-size="11" fill="#B0B8C7">工艺窗口</text>
+
+    <text x="236" y="324" font-size="11" font-weight="600" class="m">结构从哪来</text>
+    <rect x="236" y="336" width="260" height="52" rx="10" fill="#F7F8FC" stroke="#E4E8F0"/>
+    <circle cx="256" cy="362" r="7" fill="#FFFFFF" stroke="#98A2B3" stroke-width="1.5"/>
+    <text x="272" y="356" font-size="12" class="t">知识图谱 CatGraph</text>
+    <text x="272" y="372" font-size="10" class="m">读取已有结构节点与实测标签</text>
+
+    <rect x="236" y="396" width="260" height="64" rx="10" fill="#E7F7F3" stroke="#9AD4C9"/>
+    <circle cx="256" cy="428" r="7" fill="#0F766E" stroke="#0F766E"/>
+    <circle cx="256" cy="428" r="3" fill="#fff"/>
+    <text x="272" y="418" font-size="12" font-weight="600" class="t">本轮抽取表</text>
+    <text x="272" y="434" font-size="10" class="m">candidates_ranked.tsv · 11 条</text>
+    <text x="272" y="448" font-size="10" fill="#0F766E">来自 CATDA 结构化抽取，缺 3D 的会标红</text>
+
+    <rect x="236" y="468" width="260" height="52" rx="10" fill="#F7F8FC" stroke="#E4E8F0"/>
+    <circle cx="256" cy="494" r="7" fill="#FFFFFF" stroke="#98A2B3" stroke-width="1.5"/>
+    <text x="272" y="488" font-size="12" class="t">上传 3D 文件</text>
+    <text x="272" y="504" font-size="10" class="m">XYZ / CIF / SDF / POSCAR</text>
+
+    <text x="236" y="546" font-size="11" font-weight="600" class="m">可选标签 · 少样本时更准</text>
+    <rect x="236" y="556" width="260" height="40" rx="8" fill="#F7F8FC" stroke="#E4E8F0"/>
+    <text x="252" y="581" font-size="11" class="m">CSV：结构 ID + 实测活性 / 选择性</text>
+    <text x="236" y="616" font-size="11" class="m">MVP 可先不传标签，直接用预训练 CatAI 推理。</text>
+
+    <rect x="236" y="636" width="260" height="72" rx="10" fill="#F7F8FC"/>
+    <text x="252" y="658" font-size="11" font-weight="600" class="t">本次不会做的事</text>
+    <text x="252" y="676" font-size="11" class="m">不在这里跑 Deep Research，不在这里抽文献。</text>
+    <text x="252" y="692" font-size="11" class="m">工艺条件（T/P/空速）走后续小模型。</text>
+
+    <rect x="236" y="724" width="260" height="40" rx="10" fill="#0F766E"/>
+    <text x="366" y="749" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">对 11 条候选开始预测</text>
+    <text x="366" y="786" text-anchor="middle" font-size="11" class="m">任务进入底栏队列 · 完成后写回本 Notebook</text>
+
+    <!-- col 2: structures -->
+    <rect x="528" y="176" width="456" height="656" rx="14" fill="#FFFFFF" stroke="#E4E8F0"/>
+    <text x="548" y="204" font-size="13" font-weight="700" class="t">结构确认</text>
+    <text x="616" y="204" font-size="11" class="m">8 条有 3D · 3 条待补</text>
+
+    <rect x="548" y="220" width="248" height="220" rx="12" fill="#F4FBF9" stroke="#D5EDE8"/>
+    <text x="672" y="242" text-anchor="middle" font-size="11" fill="#0F766E">Pt-Sn / ZSM-5 · 候选 03</text>
+    <circle cx="620" cy="310" r="18" fill="#94A3B8"/>
+    <circle cx="658" cy="292" r="14" fill="#64748B"/>
+    <circle cx="690" cy="318" r="16" fill="#0F766E"/>
+    <circle cx="648" cy="348" r="12" fill="#F59E0B"/>
+    <circle cx="708" cy="278" r="10" fill="#38BDF8"/>
+    <line x1="620" y1="310" x2="658" y2="292" stroke="#334155" stroke-width="3"/>
+    <line x1="658" y1="292" x2="690" y2="318" stroke="#334155" stroke-width="3"/>
+    <line x1="690" y1="318" x2="648" y2="348" stroke="#334155" stroke-width="3"/>
+    <line x1="658" y1="292" x2="708" y2="278" stroke="#334155" stroke-width="2"/>
+    <text x="672" y="390" text-anchor="middle" font-size="10" class="m">三维结构预览 · XYZ / CIF</text>
+    <text x="672" y="424" text-anchor="middle" font-size="11" fill="#0F766E">来源：DFT 工作区文件 · 与抽取表 ID 对齐</text>
+
+    <rect x="808" y="220" width="156" height="220" rx="12" fill="#FAFBFE" stroke="#E4E8F0"/>
+    <text x="824" y="242" font-size="11" font-weight="600" class="t">本轮候选</text>
+    <g font-size="11">
+      <text x="824" y="266" fill="#667085">01  Pt-Sn/ZSM-5 A</text>
+      <text x="936" y="266" fill="#12B76A">有 3D</text>
+      <text x="824" y="288" fill="#667085">02  Pt-Sn/ZSM-5 B</text>
+      <text x="936" y="288" fill="#12B76A">有 3D</text>
+      <rect x="816" y="298" width="140" height="22" rx="6" fill="#D9F3EE"/>
+      <text x="824" y="313" font-weight="600" fill="#0F766E">03  Pt-Sn/ZSM-5 C</text>
+      <text x="824" y="336" fill="#667085">04  Sn-MFI</text>
+      <text x="936" y="336" fill="#12B76A">有 3D</text>
+      <text x="824" y="358" fill="#667085">05  专利骨架 D</text>
+      <text x="936" y="358" fill="#F04438">缺 3D</text>
+      <text x="824" y="380" fill="#667085">06  文献簇合物</text>
+      <text x="936" y="380" fill="#F04438">缺 3D</text>
+      <text x="886" y="418" text-anchor="middle" fill="#8B93A7">其余 5 条…</text>
+    </g>
+
+    <text x="548" y="466" font-size="12" font-weight="700" class="t">CatAI 模块组成 · 只读</text>
+    <text x="548" y="484" font-size="11" class="m">30 个物理化学编码器中，按本任务自动选了 6 个。化工同事看到的是「为什么信它」，不是训练面板。</text>
+
+    <rect x="548" y="496" width="416" height="18" rx="4" fill="#EEF2F6"/>
+    <rect x="548" y="496" width="213" height="18" rx="4" fill="#0F766E"/>
+    <rect x="761" y="496" width="134" height="18" fill="#14B8A6"/>
+    <rect x="895" y="496" width="40" height="18" fill="#5EEAD4"/>
+    <text x="556" y="509" font-size="10" fill="#fff">表面能 51%</text>
+    <text x="772" y="509" font-size="10" fill="#fff">QMOF 32%</text>
+    <text x="900" y="509" font-size="10" fill="#0F766E">DOS 10%</text>
+
+    <text x="548" y="536" font-size="11" class="t">高权重模块提示</text>
+    <text x="548" y="556" font-size="11" class="m">表面能权重最高，说明积碳更可能和欠配位活性位、表面自由能有关。可写回图谱作为「模型/假设」。</text>
+
+    <rect x="548" y="572" width="416" height="236" rx="12" fill="#FAFBFE" stroke="#E4E8F0"/>
+    <text x="564" y="596" font-size="12" font-weight="700" class="t">多性质预测结果</text>
+    <text x="564" y="618" font-size="10" fill="#8B93A7">结构</text>
+    <text x="708" y="618" font-size="10" fill="#8B93A7">活性</text>
+    <text x="768" y="618" font-size="10" fill="#8B93A7">选择性</text>
+    <text x="836" y="618" font-size="10" fill="#8B93A7">积碳倾向</text>
+    <text x="916" y="618" font-size="10" fill="#8B93A7">综合</text>
+    <line x1="564" y1="626" x2="948" y2="626" stroke="#E4E8F0"/>
+    <g font-size="11">
+      <rect x="556" y="632" width="400" height="28" rx="6" fill="#E7F7F3"/>
+      <text x="564" y="650" font-weight="600" class="t">03  Pt-Sn/ZSM-5 C</text>
+      <text x="708" y="650">0.81</text>
+      <text x="780" y="650">0.74</text>
+      <text x="860" y="650">低</text>
+      <text x="916" y="650" font-weight="700" fill="#0F766E">1</text>
+      <text x="564" y="678" class="t">01  Pt-Sn/ZSM-5 A</text>
+      <text x="708" y="678">0.76</text>
+      <text x="780" y="678">0.69</text>
+      <text x="860" y="678">中</text>
+      <text x="916" y="678">2</text>
+      <text x="564" y="706" class="t">04  Sn-MFI</text>
+      <text x="708" y="706">0.71</text>
+      <text x="780" y="706">0.66</text>
+      <text x="860" y="706">中</text>
+      <text x="916" y="706">3</text>
+      <text x="564" y="734" class="t">02  Pt-Sn/ZSM-5 B</text>
+      <text x="708" y="734">0.64</text>
+      <text x="780" y="734">0.70</text>
+      <text x="860" y="734">高</text>
+      <text x="916" y="734">4</text>
+      <text x="564" y="762" fill="#98A2B3">05  专利骨架 D</text>
+      <text x="780" y="762" fill="#F04438">缺三维结构，未预测</text>
+    </g>
+    <text x="564" y="792" font-size="10" class="m">分数为界面示意，用于对齐字段，不是真实模型输出。</text>
+
+    <!-- col 3: output / loop -->
+    <rect x="996" y="176" width="424" height="656" rx="14" fill="#FFFFFF" stroke="#E4E8F0"/>
+    <text x="1016" y="204" font-size="13" font-weight="700" class="t">输出与回流</text>
+    <text x="1016" y="224" font-size="11" class="m">预测大脑写回图谱，总控去跑实验 / DFT</text>
+
+    <rect x="1016" y="240" width="384" height="88" rx="10" fill="#F4FBF9" stroke="#C7EBE4"/>
+    <text x="1032" y="264" font-size="12" font-weight="600" fill="#0F766E">本轮建议</text>
+    <text x="1032" y="284" font-size="12" class="t">优先做 03、01、04 三组。05、06 先补三维结构。</text>
+    <text x="1032" y="304" font-size="11" class="m">对应流程第 5 步：CatAI 过线后，人选定下一批再回到 Research。</text>
+
+    <text x="1016" y="352" font-size="12" font-weight="700" class="t">写回知识图谱</text>
+    <text x="1016" y="372" font-size="11" class="m">节点：候选材料 · 边：预测性质 · 溯源：模块权重与报告</text>
+    <rect x="1016" y="384" width="384" height="28" rx="6" fill="#F7F8FC"/>
+    <text x="1032" y="403" font-size="11" class="t">活性 / 选择性 / 积碳倾向  →  CatGraph 性质节点</text>
+    <rect x="1016" y="418" width="384" height="28" rx="6" fill="#F7F8FC"/>
+    <text x="1032" y="437" font-size="11" class="t">模块假设（表面能主导）  →  模型/假设</text>
+    <rect x="1016" y="452" width="384" height="28" rx="6" fill="#F7F8FC"/>
+    <text x="1032" y="471" font-size="11" class="t">实验完成后的实测  →  结果回流，供下一轮微调</text>
+
+    <text x="1016" y="512" font-size="12" font-weight="700" class="t">交给 CatMaster 执行</text>
+    <rect x="1016" y="524" width="184" height="64" rx="10" fill="#F7F8FC" stroke="#E4E8F0"/>
+    <text x="1032" y="548" font-size="12" font-weight="600" class="t">加入实验队列</text>
+    <text x="1032" y="568" font-size="11" class="m">干实验 · 高通量</text>
+    <rect x="1212" y="524" width="188" height="64" rx="10" fill="#F7F8FC" stroke="#E4E8F0"/>
+    <text x="1228" y="548" font-size="12" font-weight="600" class="t">提交 DFT / 计算</text>
+    <text x="1228" y="568" font-size="11" class="m">补 3D · 四类计算</text>
+
+    <rect x="1016" y="604" width="384" height="100" rx="10" fill="#F7F5FF" stroke="#DDD6FE"/>
+    <text x="1032" y="628" font-size="12" font-weight="600" fill="#5B4CDB">和对话助手的关系</text>
+    <text x="1032" y="648" font-size="11" class="t">提问、Deep Research、沉淀 Skill 仍在「对话」。</text>
+    <text x="1032" y="666" font-size="11" class="t">对话里点「用这批候选做预测」，会打开本页并带上抽取表。</text>
+    <text x="1032" y="684" font-size="11" class="m">不要把 CatAI 做成第二个聊天窗口。</text>
+
+    <rect x="1016" y="720" width="184" height="40" rx="10" fill="#0F766E"/>
+    <text x="1108" y="745" text-anchor="middle" font-size="13" fill="#fff">写回 CatGraph</text>
+    <rect x="1212" y="720" width="188" height="40" rx="10" fill="#5B4CDB"/>
+    <text x="1306" y="745" text-anchor="middle" font-size="13" fill="#fff">选 3 条进下一批</text>
+    <text x="1208" y="786" text-anchor="middle" font-size="11" class="m">回流后可继续对话，或再跑一轮预测</text>
+
+    <!-- bottom bar -->
+    <rect x="0" y="856" width="1440" height="44" fill="#FFFFFF"/>
+    <line x1="0" y1="856" x2="1440" y2="856" stroke="#E4E8F0"/>
+    <text x="18" y="883" font-size="12" class="t">异步任务  6</text>
+    <text x="140" y="883" font-size="12" class="m">PDF 批量解析  CATDA</text>
+    <text x="320" y="883" font-size="12" class="m">监督排队 · DFT 服务队列  CatMaster</text>
+    <rect x="560" y="866" width="220" height="24" rx="8" fill="#D9F3EE"/>
+    <text x="670" y="883" text-anchor="middle" font-size="12" fill="#0F766E">模型预测 · 候选池  3 / 11</text>
+    <text x="1100" y="883" font-size="12" class="m">浙工 · 研发工作台</text>
+    <text x="1422" y="883" text-anchor="end" font-size="12" fill="#8B93A7">设置</text>
+  </g>
+</svg>

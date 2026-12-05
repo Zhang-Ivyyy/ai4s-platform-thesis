@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" role="img" aria-labelledby="title1 desc1">
+  <title id="title1">CatDA 结构化抽取工作台（现有源码能力）</title>
+  <desc id="desc1">基于 CATDA 源码：本地 Markdown 语料、特征清单投影表、CatGraph JSON、Neo4j 入库与 CatAgent 图谱问答。</desc>
+  <defs>
+    <style>
+      .ui { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="900" fill="#E8EEF4"/>
+
+  <rect width="1440" height="52" fill="#14324F"/>
+  <text class="ui" x="20" y="21" fill="#8FB4D4" font-size="11">TANDA AI4S · 专业模型与 Agent 能力层</text>
+  <text class="ui" x="20" y="41" fill="#FFFFFF" font-size="16" font-weight="700">CatDA 文献抽取与知识发现</text>
+  <rect x="318" y="16" width="118" height="20" rx="4" fill="#1A7A72"/>
+  <text class="ui" x="377" y="30" text-anchor="middle" fill="#FFFFFF" font-size="11">结构化抽取模块</text>
+  <text class="ui" x="1188" y="32" text-anchor="end" fill="#C5D6E6" font-size="12">gpt-5.6-sol</text>
+  <circle cx="1206" cy="28" r="4" fill="#C47B12"/>
+  <text class="ui" x="1216" y="32" fill="#F3D7A4" font-size="12">Neo4j 未连接</text>
+  <text class="ui" x="1420" y="32" text-anchor="end" fill="#8FB4D4" font-size="12">:6810</text>
+
+  <rect x="0" y="52" width="1440" height="40" fill="#DDE7F0"/>
+  <text class="ui" x="20" y="69" fill="#3D5366" font-size="12">源码能力：本地 Markdown → LLM 抽 CatGraph JSON → 按特征文件投影 TSV → 导入 Neo4j → CatAgent 问答。</text>
+  <text class="ui" x="20" y="85" fill="#5B6F82" font-size="12">不含公开文献检索、report.pdf、按目标生成 schema、逐条人审。当前 Gradio 只提供右侧问答。</text>
+
+  <!-- LEFT -->
+  <rect x="16" y="104" width="236" height="780" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="32" y="128" fill="#14324F" font-size="13" font-weight="700">输入语料</text>
+  <text class="ui" x="236" y="128" text-anchor="end" fill="#5B6F82" font-size="11">.md · 已预处理</text>
+
+  <rect x="28" y="140" width="212" height="54" rx="6" fill="#E8F2FA" stroke="#1B6CA8"/>
+  <rect x="40" y="154" width="12" height="12" rx="2" fill="#1B6CA8"/>
+  <path d="M42.5 160 L45 162.5 L50 156.5" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+  <text class="ui" x="60" y="164" fill="#14324F" font-size="12" font-weight="700">CN102039159A.md</text>
+  <text class="ui" x="60" y="180" fill="#5B6F82" font-size="11">专利 · 二甲苯异构化</text>
+
+  <rect x="28" y="202" width="212" height="44" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <rect x="40" y="218" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#8AA0B3"/>
+  <text class="ui" x="60" y="223" fill="#14324F" font-size="12">OCM_articles/</text>
+  <text class="ui" x="60" y="237" fill="#5B6F82" font-size="11">目录 · --file-ext .md</text>
+
+  <line x1="28" y1="260" x2="240" y2="260" stroke="#E3EAF1"/>
+  <text class="ui" x="32" y="282" fill="#14324F" font-size="13" font-weight="700">特征清单</text>
+  <text class="ui" x="236" y="282" text-anchor="end" fill="#5B6F82" font-size="11">--feature-file</text>
+
+  <rect x="28" y="294" width="212" height="66" rx="6" fill="#E8F2FA" stroke="#1B6CA8"/>
+  <text class="ui" x="40" y="314" fill="#1B6CA8" font-size="10">当前</text>
+  <text class="ui" x="40" y="332" fill="#14324F" font-size="12" font-weight="700">features_to_extract.txt</text>
+  <text class="ui" x="40" y="348" fill="#5B6F82" font-size="11">PX-异构化 · 性质 + 指标</text>
+
+  <rect x="28" y="368" width="212" height="44" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="40" y="386" fill="#14324F" font-size="12">features_to_extract_OCM.txt</text>
+  <text class="ui" x="40" y="402" fill="#5B6F82" font-size="11">OCM · 转化 / 选择性 / 温度</text>
+  <text class="ui" x="32" y="430" fill="#5B6F82" font-size="11">列定义靠改文件，不是对话生成。</text>
+
+  <line x1="28" y1="444" x2="240" y2="444" stroke="#E3EAF1"/>
+  <text class="ui" x="32" y="466" fill="#14324F" font-size="13" font-weight="700">抽取运行</text>
+  <text class="ui" x="32" y="484" fill="#5B6F82" font-size="11">extract_main.py --mode</text>
+
+  <rect x="28" y="496" width="64" height="26" rx="4" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="60" y="513" text-anchor="middle" fill="#5B6F82" font-size="11">extract</text>
+  <rect x="98" y="496" width="64" height="26" rx="4" fill="#1B6CA8"/>
+  <text class="ui" x="130" y="513" text-anchor="middle" fill="#FFFFFF" font-size="11">both</text>
+  <rect x="168" y="496" width="72" height="26" rx="4" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="204" y="513" text-anchor="middle" fill="#5B6F82" font-size="11">ml-only</text>
+
+  <text class="ui" x="32" y="544" fill="#5B6F82" font-size="11">模型</text>
+  <rect x="28" y="552" width="212" height="28" rx="4" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="40" y="571" fill="#14324F" font-size="12">openai_gpt-5.6-sol</text>
+  <text class="ui" x="32" y="600" fill="#5B6F82" font-size="11">进程 1 · 输出 …/CN102039159A_run</text>
+
+  <rect x="28" y="612" width="212" height="34" rx="6" fill="#14324F"/>
+  <text class="ui" x="134" y="634" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700">开始抽取</text>
+
+  <rect x="28" y="656" width="212" height="212" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="40" y="678" fill="#14324F" font-size="12" font-weight="700">上次运行</text>
+  <text class="ui" x="40" y="698" fill="#2A7D52" font-size="12">抽取 success</text>
+  <text class="ui" x="40" y="718" fill="#3D5366" font-size="11">graph/…_output.json</text>
+  <text class="ui" x="40" y="736" fill="#3D5366" font-size="11">dataset/…_dataset.tsv</text>
+  <text class="ui" x="40" y="754" fill="#3D5366" font-size="11">10 行投影表 · 缺项 0</text>
+  <text class="ui" x="40" y="780" fill="#C47B12" font-size="11">Neo4j 未导入</text>
+  <text class="ui" x="40" y="798" fill="#C47B12" font-size="11">右侧问答无图数据</text>
+  <text class="ui" x="40" y="824" fill="#5B6F82" font-size="11">PDF→MD 在 pdf_preprocess/</text>
+  <text class="ui" x="40" y="842" fill="#5B6F82" font-size="11">与对话进程分开跑。</text>
+  <text class="ui" x="40" y="860" fill="#8AA0B3" font-size="11">schema 固定在 extract_prompts.py</text>
+
+  <!-- CENTER -->
+  <rect x="264" y="104" width="776" height="780" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <rect x="264" y="104" width="776" height="44" fill="#F4F8FB"/>
+  <rect x="280" y="114" width="84" height="24" rx="4" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="322" y="130" text-anchor="middle" fill="#5B6F82" font-size="12">CatGraph</text>
+  <rect x="372" y="114" width="92" height="24" rx="4" fill="#1B6CA8"/>
+  <text class="ui" x="418" y="130" text-anchor="middle" fill="#FFFFFF" font-size="12">投影表 TSV</text>
+  <rect x="472" y="114" width="64" height="24" rx="4" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="504" y="130" text-anchor="middle" fill="#5B6F82" font-size="12">元数据</text>
+  <text class="ui" x="1024" y="130" text-anchor="end" fill="#5B6F82" font-size="11">--mode both 产出</text>
+
+  <text class="ui" x="280" y="172" fill="#14324F" font-size="12" font-weight="700">CatGraph 摘要 · CN102039159A</text>
+  <rect x="280" y="184" width="118" height="40" rx="6" fill="#E8F2FA" stroke="#8FB4D4"/>
+  <text class="ui" x="339" y="201" text-anchor="middle" fill="#14324F" font-size="11">Paper</text>
+  <text class="ui" x="339" y="215" text-anchor="middle" fill="#5B6F82" font-size="10">CN102039159A</text>
+  <line x1="398" y1="204" x2="414" y2="204" stroke="#8AA0B3"/>
+  <rect x="414" y="184" width="118" height="40" rx="6" fill="#E7F5EC" stroke="#8FCBAA"/>
+  <text class="ui" x="473" y="201" text-anchor="middle" fill="#14324F" font-size="11">Catalyst E-1</text>
+  <text class="ui" x="473" y="215" text-anchor="middle" fill="#5B6F82" font-size="10">EUO + Pt/Zn</text>
+  <line x1="532" y1="204" x2="548" y2="204" stroke="#8AA0B3"/>
+  <rect x="548" y="184" width="118" height="40" rx="6" fill="#FBF3E4" stroke="#E2C48A"/>
+  <text class="ui" x="607" y="201" text-anchor="middle" fill="#14324F" font-size="11">Testing</text>
+  <text class="ui" x="607" y="215" text-anchor="middle" fill="#5B6F82" font-size="10">380 °C / 1.0 MPa</text>
+  <line x1="666" y1="204" x2="682" y2="204" stroke="#8AA0B3"/>
+  <rect x="682" y="184" width="126" height="40" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="745" y="201" text-anchor="middle" fill="#14324F" font-size="11">result_*</text>
+  <text class="ui" x="745" y="215" text-anchor="middle" fill="#5B6F82" font-size="10">EB 46.5% · PX 23.7%</text>
+  <rect x="820" y="184" width="200" height="40" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="920" y="201" text-anchor="middle" fill="#14324F" font-size="11">source_text</text>
+  <text class="ui" x="920" y="215" text-anchor="middle" fill="#5B6F82" font-size="10">节点摘录 · 无对照台</text>
+
+  <text class="ui" x="280" y="248" fill="#14324F" font-size="12" font-weight="700">投影表 · CN102039159A_dataset.tsv</text>
+  <text class="ui" x="1024" y="248" text-anchor="end" fill="#5B6F82" font-size="11">列来自特征文件</text>
+
+  <rect x="280" y="258" width="744" height="28" fill="#14324F"/>
+  <text class="ui" x="292" y="276" fill="#FFFFFF" font-size="11">样品</text>
+  <text class="ui" x="348" y="276" fill="#FFFFFF" font-size="11">分子筛</text>
+  <text class="ui" x="412" y="276" fill="#FFFFFF" font-size="11">SAR</text>
+  <text class="ui" x="468" y="276" fill="#FFFFFF" font-size="11">掺杂</text>
+  <text class="ui" x="596" y="276" fill="#FFFFFF" font-size="11">煅烧</text>
+  <text class="ui" x="676" y="276" fill="#FFFFFF" font-size="11">BET</text>
+  <text class="ui" x="728" y="276" fill="#FFFFFF" font-size="11">EB转化</text>
+  <text class="ui" x="804" y="276" fill="#FFFFFF" font-size="11">二甲苯损失</text>
+  <text class="ui" x="900" y="276" fill="#FFFFFF" font-size="11">PX选择性</text>
+
+  <rect x="280" y="286" width="744" height="30" fill="#F7FAFC"/>
+  <text class="ui" x="292" y="305" fill="#14324F" font-size="11">C-1</text>
+  <text class="ui" x="348" y="305" fill="#3D5366" font-size="11">EUO</text>
+  <text class="ui" x="412" y="305" fill="#3D5366" font-size="11">126</text>
+  <text class="ui" x="468" y="305" fill="#3D5366" font-size="11">Pd 0.8 / Pt 0.4</text>
+  <text class="ui" x="596" y="305" fill="#3D5366" font-size="11">380°C 6h</text>
+  <text class="ui" x="676" y="305" fill="#3D5366" font-size="11">152</text>
+  <text class="ui" x="728" y="305" fill="#3D5366" font-size="11">41.5%</text>
+  <text class="ui" x="804" y="305" fill="#3D5366" font-size="11">3.8%</text>
+  <text class="ui" x="900" y="305" fill="#3D5366" font-size="11">23.8%</text>
+
+  <rect x="280" y="316" width="744" height="30" fill="#FFFFFF"/>
+  <text class="ui" x="292" y="335" fill="#14324F" font-size="11">C-2</text>
+  <text class="ui" x="348" y="335" fill="#3D5366" font-size="11">EUO</text>
+  <text class="ui" x="412" y="335" fill="#3D5366" font-size="11">126</text>
+  <text class="ui" x="468" y="335" fill="#3D5366" font-size="11">P2O5 1.4 / Pt 1.0</text>
+  <text class="ui" x="596" y="335" fill="#3D5366" font-size="11">480°C 8h</text>
+  <text class="ui" x="676" y="335" fill="#3D5366" font-size="11">160</text>
+  <text class="ui" x="728" y="335" fill="#3D5366" font-size="11">39.4%</text>
+  <text class="ui" x="804" y="335" fill="#3D5366" font-size="11">2.7%</text>
+  <text class="ui" x="900" y="335" fill="#3D5366" font-size="11">23.7%</text>
+
+  <rect x="280" y="346" width="744" height="30" fill="#E7F5EC"/>
+  <text class="ui" x="292" y="365" fill="#14324F" font-size="11">E-1</text>
+  <text class="ui" x="348" y="365" fill="#3D5366" font-size="11">EUO</text>
+  <text class="ui" x="412" y="365" fill="#3D5366" font-size="11">126</text>
+  <text class="ui" x="468" y="365" fill="#2A7D52" font-size="11">Pt 0.6 / Zn 2.4</text>
+  <text class="ui" x="596" y="365" fill="#3D5366" font-size="11">500°C 3h</text>
+  <text class="ui" x="676" y="365" fill="#3D5366" font-size="11">180</text>
+  <text class="ui" x="728" y="365" fill="#2A7D52" font-size="11">46.5%</text>
+  <text class="ui" x="804" y="365" fill="#2A7D52" font-size="11">1.8%</text>
+  <text class="ui" x="900" y="365" fill="#3D5366" font-size="11">23.7%</text>
+
+  <rect x="280" y="376" width="744" height="28" fill="#FFFFFF"/>
+  <text class="ui" x="292" y="394" fill="#8AA0B3" font-size="11">其余 7 行已写出。源码无「收下此行」动作。</text>
+
+  <rect x="280" y="416" width="744" height="86" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="296" y="438" fill="#14324F" font-size="12" font-weight="700">源码里没有的界面</text>
+  <text class="ui" x="296" y="458" fill="#5B6F82" font-size="12">没有左原文、右表行对照，也没有待审字段。证据只存在节点 source_text 里。</text>
+  <text class="ui" x="296" y="476" fill="#5B6F82" font-size="12">CatGraph 节点类型固定。换领域只换特征文件，不会按「活性 &gt; x」自动生成列。</text>
+  <text class="ui" x="296" y="494" fill="#5B6F82" font-size="12">问答时由 EvidenceFetcher / GraphQuery 取回，而不是在抽取台里人审。</text>
+
+  <text class="ui" x="280" y="528" fill="#14324F" font-size="12" font-weight="700">导入 Neo4j</text>
+  <rect x="280" y="538" width="744" height="58" rx="6" fill="#FFF8EC" stroke="#E2C48A"/>
+  <text class="ui" x="296" y="560" fill="#14324F" font-size="12">tools/neo4j/neo4j_import.py · 当前 7687 未监听</text>
+  <text class="ui" x="296" y="580" fill="#5B6F82" font-size="12">导入后右侧才能用 GraphQuery / NameResolver。未导入则退回模型知识。</text>
+  <rect x="896" y="552" width="112" height="28" rx="4" fill="#FFFFFF" stroke="#C47B12"/>
+  <text class="ui" x="952" y="570" text-anchor="middle" fill="#C47B12" font-size="12">导入（需数据库）</text>
+
+  <text class="ui" x="280" y="622" fill="#14324F" font-size="12" font-weight="700">可导出文件</text>
+  <rect x="280" y="632" width="236" height="52" rx="6" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="296" y="654" fill="#14324F" font-size="12">*_output.json</text>
+  <text class="ui" x="296" y="672" fill="#5B6F82" font-size="11">合成 / 测试 / 表征图</text>
+  <rect x="528" y="632" width="236" height="52" rx="6" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="544" y="654" fill="#14324F" font-size="12">*_dataset.tsv</text>
+  <text class="ui" x="544" y="672" fill="#5B6F82" font-size="11">给后续 ML / CatAI 的宽表</text>
+  <rect x="776" y="632" width="248" height="52" rx="6" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="792" y="654" fill="#14324F" font-size="12">metadata/*_result.json</text>
+  <text class="ui" x="792" y="672" fill="#5B6F82" font-size="11">token、状态、缺项标记</text>
+
+  <rect x="280" y="700" width="744" height="166" rx="6" fill="#F4F8FB" stroke="#D3DEE8"/>
+  <text class="ui" x="296" y="724" fill="#14324F" font-size="12" font-weight="700">当前已启动的界面（同一进程）</text>
+  <text class="ui" x="296" y="746" fill="#3D5366" font-size="12">launch_gradio.py 打开的是右侧 CatAgent，不是抽取台。抽取需另跑 extract_main.py。</text>
+  <text class="ui" x="296" y="766" fill="#3D5366" font-size="12">工具：NameResolver · FieldNameResolver · GraphQuery · EvidenceFetcher</text>
+  <text class="ui" x="296" y="786" fill="#3D5366" font-size="12">SynthesisPathRetriever · UnitConverter · WebSearch</text>
+  <text class="ui" x="296" y="806" fill="#3D5366" font-size="12">聊天窗展示 tool 输入/输出、token 与费用。</text>
+  <text class="ui" x="296" y="834" fill="#5B6F82" font-size="12">作为 AI4S「结构化抽取」模块时：左侧运行 + 中间表才是抽取本体；</text>
+  <text class="ui" x="296" y="852" fill="#5B6F82" font-size="12">右侧是入库之后的查询端。</text>
+
+  <!-- RIGHT chat -->
+  <rect x="1052" y="104" width="372" height="780" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <rect x="1052" y="104" width="372" height="44" fill="#14324F"/>
+  <text class="ui" x="1068" y="131" fill="#FFFFFF" font-size="13" font-weight="700">Catalysis Expert Agent</text>
+  <text class="ui" x="1408" y="131" text-anchor="end" fill="#8FB4D4" font-size="11">当前进程</text>
+
+  <rect x="1068" y="160" width="340" height="40" rx="4" fill="#FFF8EC"/>
+  <text class="ui" x="1080" y="177" fill="#8A5A12" font-size="11">Neo4j 未连接。图工具返回空，</text>
+  <text class="ui" x="1080" y="193" fill="#8A5A12" font-size="11">回答将退回模型知识。</text>
+
+  <rect x="1148" y="212" width="260" height="58" rx="8" fill="#FEF9E7"/>
+  <text class="ui" x="1160" y="234" fill="#14324F" font-size="12">对比该专利含锌与不含锌</text>
+  <text class="ui" x="1160" y="252" fill="#14324F" font-size="12">催化剂的 EB 转化和 PX 选择性。</text>
+
+  <rect x="1068" y="282" width="340" height="92" rx="8" fill="#F3F4F6"/>
+  <text class="ui" x="1080" y="304" fill="#B58900" font-size="11" font-weight="700">Tool: GraphQuery  (1/2)</text>
+  <text class="ui" x="1080" y="324" fill="#5B6F82" font-size="11">MATCH (c:Catalyst)-[:TESTED_IN]-&gt;(t)</text>
+  <text class="ui" x="1080" y="342" fill="#5B6F82" font-size="11">WHERE c.paper_name = 'CN102039159A'</text>
+  <text class="ui" x="1080" y="360" fill="#268BD2" font-size="11">Output: 0 rows · db unavailable</text>
+
+  <rect x="1068" y="386" width="340" height="118" rx="8" fill="#E8F5E9"/>
+  <text class="ui" x="1080" y="408" fill="#14324F" font-size="12">Sorry, but I did not get any</text>
+  <text class="ui" x="1080" y="426" fill="#14324F" font-size="12">information from the graph.</text>
+  <text class="ui" x="1080" y="444" fill="#14324F" font-size="12">Below is from my knowledge.</text>
+  <text class="ui" x="1080" y="468" fill="#5B6F82" font-size="11">E-1 含 Zn，EB 转化 46.5%，</text>
+  <text class="ui" x="1080" y="486" fill="#5B6F82" font-size="11">PX 选择性 23.7%（来自本次 TSV）。</text>
+
+  <rect x="1068" y="516" width="340" height="64" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="1080" y="538" fill="#14324F" font-size="11">Last query · 2152 tokens</text>
+  <text class="ui" x="1080" y="556" fill="#5B6F82" font-size="11">Input 1840 · Output 312 · 费用按 1M 单价</text>
+  <text class="ui" x="1080" y="572" fill="#5B6F82" font-size="11">Session total 同步累计</text>
+
+  <rect x="1068" y="592" width="340" height="72" rx="6" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="1080" y="616" fill="#8AA0B3" font-size="12">Ask a question about the graph...</text>
+  <rect x="1292" y="620" width="100" height="30" rx="4" fill="#1B6CA8"/>
+  <text class="ui" x="1342" y="640" text-anchor="middle" fill="#FFFFFF" font-size="12">Send</text>
+
+  <text class="ui" x="1068" y="694" fill="#14324F" font-size="12" font-weight="700">与抽取台的关系</text>
+  <text class="ui" x="1068" y="716" fill="#5B6F82" font-size="12">这是源码里唯一的 GUI。</text>
+  <text class="ui" x="1068" y="736" fill="#5B6F82" font-size="12">它查询已入库的图，不抽表、</text>
+  <text class="ui" x="1068" y="756" fill="#5B6F82" font-size="12">不生成 report、不审字段。</text>
+  <text class="ui" x="1068" y="784" fill="#5B6F82" font-size="12">完整抽取工作台（左+中）</text>
+  <text class="ui" x="1068" y="804" fill="#5B6F82" font-size="12">是按源码能力补的模块界面，</text>
+  <text class="ui" x="1068" y="824" fill="#5B6F82" font-size="12">仓库里目前还没有这块 GUI。</text>
+  <text class="ui" x="1068" y="852" fill="#8AA0B3" font-size="11">In / Out token 单价可在界面填写。</text>
+</svg>

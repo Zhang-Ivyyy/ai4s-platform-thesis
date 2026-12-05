@@ -1,0 +1,238 @@
+<svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    :root {
+      --bg-app: light-dark(#f4f7fa, #14171c);
+      --bg-panel: light-dark(#edf2f7, #1c2129);
+      --bg-card: light-dark(#ffffff, #232933);
+      --bg-subtle: light-dark(#f1f5f9, #2b3340);
+      --border: light-dark(#d8e1ec, #384354);
+      --ink: light-dark(#0f172a, #eef2f7);
+      --muted: light-dark(#5f6c7b, #9aa6b5);
+      --navy: light-dark(#153152, #2563eb);
+      --blue-bg: light-dark(#e0efff, #1b3254);
+      --blue-stroke: light-dark(#1d63b8, #60a5fa);
+      --blue-ink: light-dark(#18549c, #93c5fd);
+      --ok-bg: light-dark(#dcfce7, #163a28);
+      --ok-ink: light-dark(#15803d, #6ee7b7);
+      --warn-bg: light-dark(#fef3c7, #423215);
+      --warn-stroke: light-dark(#d97706, #f59e0b);
+      --warn-ink: light-dark(#b45309, #fcd34d);
+      --sans: 'Google Sans Flex', 'Noto Sans SC', sans-serif;
+      --mono: 'Google Sans Code', ui-monospace, monospace;
+    }
+    text { font-family: var(--sans); font-weight: 400; stroke: none; }
+    .t-h { font-size: 13.5px; fill: var(--ink); }
+    .t-hw { font-size: 13.5px; fill: #ffffff; }
+    .t-b { font-size: 11.5px; fill: var(--ink); }
+    .t-s { font-size: 10.5px; fill: var(--muted); }
+    .t-blue { font-size: 11px; fill: var(--blue-ink); }
+    .t-ok { font-size: 10.5px; fill: var(--ok-ink); }
+    .t-warn { font-size: 10.5px; fill: var(--warn-ink); }
+    .t-w { font-size: 11.5px; fill: #ffffff; }
+    .frame { fill: var(--bg-app); stroke: var(--border); stroke-width: 1.2; }
+    .card { fill: var(--bg-card); stroke: var(--border); stroke-width: 1; }
+    .panel { fill: var(--bg-panel); stroke: var(--border); stroke-width: 1; }
+    .subtle { fill: var(--bg-subtle); stroke: none; }
+    .navy-bar { fill: var(--navy); stroke: none; }
+    .blue-box { fill: var(--blue-bg); stroke: var(--blue-stroke); stroke-width: 1.1; }
+    .blue-btn { fill: var(--blue-stroke); stroke: none; }
+    .ok-box { fill: var(--ok-bg); stroke: none; }
+    .warn-box { fill: var(--warn-bg); stroke: var(--warn-stroke); stroke-width: 0.9; }
+    .divider { stroke: var(--border); stroke-width: 1; fill: none; }
+  </style>
+
+  
+  <rect class="frame" x="6" y="6" width="948" height="588" rx="14" />
+
+  
+  <rect class="card" x="16" y="16" width="262" height="568" rx="12" />
+  <rect class="navy-bar" x="16" y="16" width="262" height="40" rx="10" />
+  <text class="t-hw" x="30" y="41">催化文献问答助手</text>
+
+  
+  <rect class="warn-box" x="26" y="66" width="242" height="42" rx="8" />
+  <text class="t-warn" x="36" y="84">当前知识图谱尚未同步最新抽取结果</text>
+  <text class="t-s" x="36" y="100">同步入库后，可基于原文证据精准问答</text>
+
+  
+  <rect class="blue-box" x="64" y="120" width="204" height="46" rx="10" />
+  <text class="t-b" x="74" y="139">对比该专利含锌与不含锌催化剂</text>
+  <text class="t-b" x="74" y="156">的 EB 转化率和 PX 选择性。</text>
+
+  
+  <rect class="panel" x="26" y="178" width="242" height="156" rx="10" />
+  <rect class="subtle" x="34" y="186" width="132" height="22" rx="6" />
+  <text class="t-s" x="42" y="201">检索步骤（已折叠） ▾</text>
+  <text class="t-b" x="36" y="226">基于本次抽取的表格对比如下：</text>
+  <text class="t-ok" x="36" y="248">• 含锌样品 E-1 (Pt 0.6 / Zn 2.4)：</text>
+  <text class="t-b" x="44" y="266">EB 转化率 46.5%，PX 选择性 23.7%</text>
+  <text class="t-b" x="36" y="288">• 不含锌样品 C-1 (Pd/Pt)：</text>
+  <text class="t-b" x="44" y="306">EB 转化率 41.5%，PX 选择性 23.8%</text>
+  <text class="t-s" x="36" y="325">结论：引入 Zn 后 EB 转化率提升约 5%。</text>
+
+  
+  <rect class="subtle" x="26" y="346" width="242" height="32" rx="8" />
+  <text class="t-s" x="36" y="366">本次问答消耗：2,152 tokens</text>
+
+  
+  <rect class="panel" x="26" y="484" width="242" height="88" rx="10" />
+  <text class="t-s" x="36" y="508">继续向知识图谱或抽取表提问...</text>
+  <rect class="blue-btn" x="200" y="534" width="58" height="28" rx="6" />
+  <text class="t-w" x="229" y="552" text-anchor="middle">发送</text>
+
+  
+  <rect class="card" x="288" y="16" width="212" height="568" rx="12" />
+
+  
+  <text class="t-h" x="300" y="40">待抽取文献</text>
+  <rect class="blue-box" x="298" y="48" width="192" height="44" rx="8" />
+  <text class="t-blue" x="308" y="66">☑ CN102039159A</text>
+  <text class="t-s" x="320" y="83">专利 · 二甲苯异构化</text>
+
+  <rect class="panel" x="298" y="98" width="192" height="40" rx="8" />
+  <text class="t-b" x="308" y="116">☐ OCM 催化文献集</text>
+  <text class="t-s" x="320" y="131">批量文献目录</text>
+
+  <line class="divider" x1="298" y1="150" x2="490" y2="150" />
+
+  
+  <text class="t-h" x="300" y="170">抽取模板（决定表头列）</text>
+  <rect class="blue-box" x="298" y="178" width="192" height="48" rx="8" />
+  <text class="t-blue" x="308" y="196">● PX 异构化指标模板</text>
+  <text class="t-s" x="320" y="214">分子筛 · SAR · BET · 选择性</text>
+
+  <rect class="panel" x="298" y="232" width="192" height="44" rx="8" />
+  <text class="t-b" x="308" y="250">○ OCM 催化指标模板</text>
+  <text class="t-s" x="320" y="266">转化率 · 选择性 · 温度</text>
+  <text class="t-s" x="300" y="292">如需增减列，请编辑或上传模板</text>
+
+  <line class="divider" x1="298" y1="304" x2="490" y2="304" />
+
+  
+  <text class="t-h" x="300" y="324">抽取运行</text>
+  <rect class="panel" x="298" y="332" width="58" height="26" rx="6" />
+  <text class="t-s" x="327" y="349" text-anchor="middle">仅图谱</text>
+  <rect class="blue-btn" x="362" y="332" width="66" height="26" rx="6" />
+  <text class="t-w" x="395" y="349" text-anchor="middle">图+表</text>
+  <rect class="panel" x="434" y="332" width="56" height="26" rx="6" />
+  <text class="t-s" x="462" y="349" text-anchor="middle">仅宽表</text>
+
+  <text class="t-s" x="300" y="376">抽取模型</text>
+  <rect class="panel" x="298" y="382" width="192" height="28" rx="6" />
+  <text class="t-b" x="308" y="400">gpt-5.6-sol  ▾</text>
+
+  <rect class="navy-bar" x="298" y="420" width="192" height="34" rx="8" />
+  <text class="t-w" x="394" y="441" text-anchor="middle">开始抽取</text>
+
+  <line class="divider" x1="298" y1="466" x2="490" y2="466" />
+
+  
+  <text class="t-h" x="300" y="486">最近抽取状态</text>
+  <rect class="panel" x="298" y="494" width="192" height="80" rx="8" />
+  <text class="t-ok" x="308" y="514">✓ 抽取完成（10 条样品）</text>
+  <text class="t-s" x="308" y="532">全部字段完整，无缺项</text>
+  <text class="t-warn" x="308" y="552">⚠ 尚未同步至知识图谱</text>
+  <text class="t-blue" x="308" y="568">查看原始导出文件 →</text>
+
+  
+  <rect class="card" x="510" y="16" width="434" height="568" rx="12" />
+
+  
+  <rect class="panel" x="522" y="26" width="108" height="28" rx="7" />
+  <text class="t-b" x="576" y="44" text-anchor="middle">CatGraph 关系图</text>
+
+  <rect class="blue-btn" x="636" y="26" width="96" height="28" rx="7" />
+  <text class="t-w" x="684" y="44" text-anchor="middle">投影表 TSV</text>
+
+  <rect class="panel" x="738" y="26" width="84" height="28" rx="7" />
+  <text class="t-b" x="780" y="44" text-anchor="middle">任务元数据</text>
+
+  <line class="divider" x1="510" y1="64" x2="944" y2="64" />
+
+  
+  <text class="t-h" x="522" y="86">文献已抽要素概览 · CN102039159A</text>
+  <rect class="blue-box" x="522" y="96" width="98" height="50" rx="8" />
+  <text class="t-s" x="530" y="113">文献来源</text>
+  <text class="t-blue" x="530" y="133">二甲苯异构化</text>
+
+  <rect class="ok-box" x="626" y="96" width="98" height="50" rx="8" />
+  <text class="t-s" x="634" y="113">抽取样品</text>
+  <text class="t-ok" x="634" y="133">EUO 体系 · 10条</text>
+
+  <rect class="warn-box" x="730" y="96" width="98" height="50" rx="8" />
+  <text class="t-s" x="738" y="113">典型测试条件</text>
+  <text class="t-warn" x="738" y="133">380℃ / 1.0MPa</text>
+
+  <rect class="panel" x="834" y="96" width="98" height="50" rx="8" />
+  <text class="t-s" x="842" y="113">最佳性能(E-1)</text>
+  <text class="t-b" x="842" y="133">EB 46.5% · PX 23.7%</text>
+
+  
+  <text class="t-h" x="522" y="170">结构化数据表（共 10 条样品）</text>
+  <rect class="navy-bar" x="522" y="180" width="410" height="26" rx="6" />
+  <text class="t-w" x="532" y="197">样品</text>
+  <text class="t-w" x="574" y="197">分子筛</text>
+  <text class="t-w" x="624" y="197">SAR</text>
+  <text class="t-w" x="664" y="197">掺杂</text>
+  <text class="t-w" x="752" y="197">BET</text>
+  <text class="t-w" x="796" y="197">EB转化</text>
+  <text class="t-w" x="862" y="197">PX选择性</text>
+
+  
+  <rect class="subtle" x="522" y="208" width="410" height="32" rx="4" />
+  <text class="t-b" x="532" y="228">C-1</text>
+  <text class="t-b" x="574" y="228">EUO</text>
+  <text class="t-b" x="624" y="228">126</text>
+  <text class="t-b" x="664" y="228">Pd 0.8 / Pt 0.4</text>
+  <text class="t-b" x="752" y="228">152</text>
+  <text class="t-b" x="796" y="228">41.5%</text>
+  <text class="t-b" x="868" y="228">23.8%</text>
+
+  
+  <rect class="card" x="522" y="242" width="410" height="32" rx="4" />
+  <text class="t-b" x="532" y="262">C-2</text>
+  <text class="t-b" x="574" y="262">EUO</text>
+  <text class="t-b" x="624" y="262">126</text>
+  <text class="t-b" x="664" y="262">P2O5 1.4 / Pt 1.0</text>
+  <text class="t-b" x="752" y="262">160</text>
+  <text class="t-b" x="796" y="262">39.4%</text>
+  <text class="t-b" x="868" y="262">23.7%</text>
+
+  
+  <rect class="ok-box" x="522" y="276" width="410" height="32" rx="4" />
+  <text class="t-ok" x="532" y="296">E-1</text>
+  <text class="t-ok" x="574" y="296">EUO</text>
+  <text class="t-ok" x="624" y="296">126</text>
+  <text class="t-ok" x="664" y="296">Pt 0.6 / Zn 2.4</text>
+  <text class="t-ok" x="752" y="296">180</text>
+  <text class="t-ok" x="796" y="296">46.5%</text>
+  <text class="t-ok" x="868" y="296">23.7%</text>
+
+  <text class="t-s" x="522" y="328">其余 7 条已生成，全部带原文出处，支持导出供 CatAI 建模</text>
+
+  
+  <rect class="warn-box" x="522" y="352" width="410" height="72" rx="10" />
+  <text class="t-h" x="534" y="374">同步至知识图谱（CatGraph）</text>
+  <text class="t-s" x="534" y="394">写入后，左侧催化助手即可基于原文证据精准问答与对比。</text>
+  <text class="t-warn" x="534" y="412">当前状态：等待同步（图谱服务就绪后可一键入库）</text>
+  <rect class="card" x="832" y="374" width="88" height="30" rx="6" />
+  <text class="t-warn" x="876" y="393" text-anchor="middle">同步入库</text>
+
+  
+  <text class="t-h" x="522" y="454">可导出文件</text>
+  <rect class="panel" x="522" y="466" width="130" height="58" rx="8" />
+  <text class="t-b" x="532" y="488">结构化图谱</text>
+  <text class="t-s" x="532" y="508">合成 / 测试 / 表征 .json</text>
+
+  <rect class="panel" x="662" y="466" width="130" height="58" rx="8" />
+  <text class="t-b" x="672" y="488">机器学习宽表</text>
+  <text class="t-s" x="672" y="508">供 CatAI / 分析 .tsv</text>
+
+  <rect class="panel" x="802" y="466" width="130" height="58" rx="8" />
+  <text class="t-b" x="812" y="488">抽取质检报告</text>
+  <text class="t-s" x="812" y="508">耗时 / 缺项记录 .json</text>
+
+  
+  <rect class="blue-box" x="522" y="538" width="410" height="34" rx="8" />
+  <text class="t-blue" x="727" y="559" text-anchor="middle">下一步：将数据表发送至「文件模块 / CatAI」继续分析 →</text>
+</svg>

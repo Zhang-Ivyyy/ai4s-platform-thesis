@@ -1,0 +1,77 @@
+<svg viewBox="0 0 420 272" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    :root {
+      --bg-app: light-dark(#f4f7fa, #14171c);
+      --bg-card: light-dark(#ffffff, #232933);
+      --bg-panel: light-dark(#edf2f7, #1c2129);
+      --border: light-dark(#d8e1ec, #384354);
+      --ink: light-dark(#0f172a, #eef2f7);
+      --muted: light-dark(#5f6c7b, #9aa6b5);
+      --blue-bg: light-dark(#e0efff, #1b3254);
+      --blue-stroke: light-dark(#1d63b8, #60a5fa);
+      --blue-ink: light-dark(#18549c, #93c5fd);
+      --ok-bg: light-dark(#dcfce7, #163a28);
+      --ok-ink: light-dark(#15803d, #6ee7b7);
+      --sans: 'Google Sans Flex', 'Noto Sans SC', sans-serif;
+      --mono: 'Google Sans Code', ui-monospace, monospace;
+    }
+    text { font-family: var(--sans); font-weight: 400; stroke: none; }
+    .t-h { font-size: 12.5px; fill: var(--ink); }
+    .t-b { font-size: 11.5px; fill: var(--ink); }
+    .t-s { font-size: 10px; fill: var(--muted); }
+    .t-blue { font-size: 11px; fill: var(--blue-ink); }
+    .t-ok { font-size: 10px; fill: var(--ok-ink); }
+    .t-mono { font-family: var(--mono); font-size: 10px; fill: var(--muted); }
+    .frame { fill: var(--bg-app); stroke: var(--border); stroke-width: 1; }
+    .menu { fill: var(--bg-card); stroke: var(--border); stroke-width: 1.2; }
+    .item-hover { fill: var(--blue-bg); stroke: none; }
+    .item-bg { fill: var(--bg-card); stroke: none; }
+    .badge-ok { fill: var(--ok-bg); stroke: none; }
+    .badge-gray { fill: var(--bg-panel); stroke: none; }
+    .btn-open { fill: var(--blue-bg); stroke: var(--blue-stroke); stroke-width: 1.1; }
+    .btn-zip { fill: var(--blue-bg); stroke: var(--blue-stroke); stroke-width: 1; }
+    .divider { stroke: var(--border); stroke-width: 1; fill: none; }
+  </style>
+
+  
+  <rect class="frame" x="6" y="6" width="408" height="260" rx="12" />
+  <text class="t-h" x="20" y="32">本次抽取成果（图 + 表）</text>
+
+  
+  <rect class="btn-open" x="304" y="14" width="96" height="28" rx="7" />
+  <text class="t-blue" x="352" y="32" text-anchor="middle">下载文件 ▴</text>
+
+  
+  <rect class="menu" x="56" y="48" width="344" height="208" rx="10" />
+
+  
+  <rect class="item-hover" x="64" y="56" width="328" height="44" rx="7" />
+  <text class="t-b" x="76" y="74">机器学习宽表（推荐用于分析）</text>
+  <rect class="badge-ok" x="292" y="62" width="38" height="18" rx="5" />
+  <text class="t-ok" x="311" y="75" text-anchor="middle">.tsv</text>
+  <text class="t-s" x="382" y="75" text-anchor="end">14 KB</text>
+  <text class="t-mono" x="76" y="92">CN102039159A_dataset.tsv · 10行×9列</text>
+
+  
+  <rect class="item-bg" x="64" y="104" width="328" height="44" rx="7" />
+  <text class="t-b" x="76" y="122">结构化知识图谱</text>
+  <rect class="badge-gray" x="288" y="110" width="42" height="18" rx="5" />
+  <text class="t-s" x="309" y="123" text-anchor="middle">.json</text>
+  <text class="t-s" x="382" y="123" text-anchor="end">86 KB</text>
+  <text class="t-mono" x="76" y="140">CN102039159A_output.json · 合成/测试/表征</text>
+
+  
+  <rect class="item-bg" x="64" y="152" width="328" height="44" rx="7" />
+  <text class="t-b" x="76" y="170">抽取质检与耗时报告</text>
+  <rect class="badge-gray" x="288" y="158" width="42" height="18" rx="5" />
+  <text class="t-s" x="309" y="171" text-anchor="middle">.json</text>
+  <text class="t-s" x="382" y="171" text-anchor="end">4 KB</text>
+  <text class="t-mono" x="76" y="188">CN102039159A_result.json · Token与缺项记录</text>
+
+  
+  <line class="divider" x1="68" y1="202" x2="388" y2="202" />
+
+  
+  <rect class="btn-zip" x="68" y="210" width="320" height="34" rx="7" />
+  <text class="t-blue" x="228" y="231" text-anchor="middle">↓ 一键打包下载全部产物（.zip · 104 KB）</text>
+</svg>

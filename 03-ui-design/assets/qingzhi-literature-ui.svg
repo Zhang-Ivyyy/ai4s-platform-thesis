@@ -1,0 +1,515 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="ui-title ui-desc">
+  <title id="ui-title">清智探达 · 文献模式界面</title>
+  <desc id="ui-desc">左侧为可滚动导航：固定的五个工具、折叠的更多科学工具、Notebooks 与全部历史对话；中间为文献模式对话；右侧工作台展示检索到的文献清单；底部为可横向翻页的全局异步任务托盘。</desc>
+  <defs>
+    <filter id="shadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#1e2a4a" flood-opacity="0.14"/>
+    </filter>
+    <clipPath id="nav-scroll">
+      <rect x="0" y="57" width="222" height="880"/>
+    </clipPath>
+    <clipPath id="tray-scroll">
+      <rect x="340" y="944" width="1166" height="56"/>
+    </clipPath>
+    <linearGradient id="tray-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f7f8fb" stop-opacity="0"/>
+      <stop offset="1" stop-color="#f7f8fb" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="nav-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f8fb" stop-opacity="0"/>
+      <stop offset="1" stop-color="#f7f8fb" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .t { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif; fill: #1f2329; }
+    .mono { font-family: 'Cascadia Code', 'Consolas', monospace; }
+    .s10 { font-size: 10px; } .s11 { font-size: 11px; } .s12 { font-size: 12px; }
+    .s13 { font-size: 13px; } .s14 { font-size: 14px; } .s16 { font-size: 16px; } .s18 { font-size: 18px; }
+    .b { font-weight: 600; }
+    .m { fill: #6b7280; }
+    .lt { fill: #9aa3b2; }
+    .a { fill: #3b5bdb; }
+    .ok { fill: #1f9d55; }
+    .warn { fill: #b26a00; }
+    .w { fill: #ffffff; }
+    .mid { text-anchor: middle; }
+    .end { text-anchor: end; }
+    .line { stroke: #e5e8ef; stroke-width: 1; fill: none; }
+    .card { fill: #ffffff; stroke: #e5e8ef; stroke-width: 1; }
+    .soft { fill: #f7f8fb; stroke: #e8ebf2; stroke-width: 1; }
+    .btn { fill: #ffffff; stroke: #d9deea; stroke-width: 1; }
+    .pri { fill: #3b5bdb; }
+    .chip { fill: #eef2ff; }
+    .chip-ok { fill: #e8f7ee; }
+    .chip-warn { fill: #fff4e0; }
+    .chip-gray { fill: #eef0f4; }
+    .icon { stroke: #6b7280; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-w { stroke: #ffffff; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-a { stroke: #3b5bdb; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .check { stroke: #1f9d55; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .cb { fill: #ffffff; stroke: #c3cad8; stroke-width: 1.2; }
+    .cb-on { fill: #3b5bdb; stroke: #3b5bdb; stroke-width: 1.2; }
+  </style>
+
+  <rect width="1600" height="1000" fill="#ffffff"/>
+
+  <!-- 顶栏 -->
+  <line x1="0" y1="56" x2="1600" y2="56" class="line"/>
+  <image x="16" y="10" width="36" height="36" href="data:image/png;base64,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" xlink:href="data:image/png;base64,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" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="35" class="t s18 b">清智探达</text>
+  <rect x="140" y="18" width="44" height="20" rx="5" fill="#ffffff" stroke="#9fb0f0"/>
+  <text x="162" y="32" class="t s11 a mid">V 1.0</text>
+
+  <rect x="1396" y="12" width="188" height="32" rx="8" class="pri"/>
+  <path d="M1414 28 h10 M1419 23 v10" class="icon-w"/>
+  <text x="1500" y="33" class="t s12 b w mid">开启新课题 / 清空上下文</text>
+
+  <!-- 左侧导航（整体可滚动） -->
+  <rect x="0" y="57" width="232" height="943" fill="#f7f8fb"/>
+  <line x1="232" y1="56" x2="232" y2="1000" class="line"/>
+
+  <g clip-path="url(#nav-scroll)">
+    <text x="20" y="72" class="t s11 b m">工具</text>
+
+    <rect x="12" y="80" width="200" height="34" rx="8" class="pri"/>
+    <path d="M27 91 h14 v9 h-8 l-4 3 v-3 h-2 z" class="icon-w"/>
+    <text x="50" y="102" class="t s13 b w">对话</text>
+    <text x="200" y="102" class="t s10 end" fill="#dbe4ff">CatMaster</text>
+
+    <path d="M27 126 v13 h6 v-13 z M34 126 v13 h6 v-13 z" class="icon"/>
+    <text x="50" y="138" class="t s13">文献库</text>
+    <text x="200" y="138" class="t s10 lt end">CATDA</text>
+
+    <rect x="27" y="162" width="14" height="13" rx="2" class="icon"/>
+    <path d="M27 167 h14 M32 162 v13" class="icon"/>
+    <text x="50" y="174" class="t s13">结构化抽取</text>
+    <text x="200" y="174" class="t s10 lt end">CATDA</text>
+
+    <circle cx="29" cy="201" r="2.6" class="icon"/>
+    <circle cx="40" cy="201" r="2.6" class="icon"/>
+    <circle cx="34.5" cy="210" r="2.6" class="icon"/>
+    <path d="M31.5 201 h6 M30.5 203.5 l2.5 4.5 M38.5 203.5 l-2.5 4.5" class="icon"/>
+    <text x="50" y="210" class="t s13">知识图谱</text>
+    <rect x="112" y="198" width="32" height="17" rx="8" class="chip"/>
+    <text x="128" y="210" class="t s10 a mid">中枢</text>
+    <text x="200" y="210" class="t s10 lt end">CatGraph</text>
+
+    <path d="M28 247 v-6 M33 247 v-11 M38 247 v-8 M26 247 h15" class="icon"/>
+    <text x="50" y="246" class="t s13">模型预测</text>
+    <text x="200" y="246" class="t s10 lt end">CatAI</text>
+
+    <line x1="24" y1="268" x2="200" y2="268" stroke="#e3e7f0" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <path d="M23 281 l4 4 l-4 4" class="icon"/>
+    <rect x="34" y="278" width="6" height="6" rx="1.5" class="icon"/>
+    <rect x="42" y="278" width="6" height="6" rx="1.5" class="icon"/>
+    <rect x="34" y="286" width="6" height="6" rx="1.5" class="icon"/>
+    <path d="M45 286 v6 M42 289 h6" class="icon"/>
+    <text x="56" y="290" class="t s13 m">更多科学工具</text>
+    <rect x="140" y="279" width="22" height="16" rx="8" class="chip-gray"/>
+    <text x="151" y="291" class="t s10 m mid">4</text>
+    <text x="200" y="291" class="t s14 m end">＋</text>
+
+    <line x1="16" y1="312" x2="216" y2="312" class="line"/>
+
+    <text x="20" y="334" class="t s11 b m">Notebooks</text>
+    <path d="M86 329 l3 3 l3 -3" class="icon"/>
+    <path d="M24 356 h10 M29 351 v10" class="icon"/>
+    <text x="44" y="360" class="t s12">新建 Notebook</text>
+
+    <path d="M22 382 l4 4 l4 -4" class="icon"/>
+    <rect x="36" y="377" width="12" height="14" rx="2" class="icon"/>
+    <text x="56" y="389" class="t s13 b">催化剂研发 2026</text>
+    <text x="204" y="389" class="t s10 lt end">3 个项目</text>
+    <rect x="34" y="400" width="178" height="28" rx="7" class="chip"/>
+    <circle cx="46" cy="414" r="3" class="pri"/>
+    <text x="56" y="419" class="t s12 b a">PX 异构化催化剂</text>
+    <text x="204" y="419" class="t s10 a end">第 1 轮</text>
+    <circle cx="46" cy="444" r="3" fill="#c3cad8"/>
+    <text x="56" y="448" class="t s12">Cu 电极 CO₂ 还原</text>
+    <circle cx="46" cy="472" r="3" fill="#c3cad8"/>
+    <text x="56" y="476" class="t s12">Pt 抗积碳筛选</text>
+    <path d="M23 496 l4 4 l-4 4" class="icon"/>
+    <rect x="36" y="493" width="12" height="14" rx="2" class="icon"/>
+    <text x="56" y="505" class="t s13">沸石机理综述</text>
+    <text x="204" y="505" class="t s10 lt end">2 个项目</text>
+    <path d="M23 524 l4 4 l-4 4" class="icon"/>
+    <rect x="36" y="521" width="12" height="14" rx="2" class="icon"/>
+    <text x="56" y="533" class="t s13">毕业设计</text>
+    <text x="204" y="533" class="t s10 lt end">1 个项目</text>
+
+    <line x1="16" y1="552" x2="216" y2="552" class="line"/>
+
+    <text x="20" y="574" class="t s11 b m">All</text>
+    <path d="M196 566 h12 l-4.5 5 v5 l-3 1.5 v-6.5 z" class="icon"/>
+
+    <rect x="12" y="584" width="200" height="28" rx="7" fill="#eceffd"/>
+    <text x="20" y="603" class="t s12 b">PX 积碳文献调研</text>
+    <text x="204" y="603" class="t s10 a end">文献</text>
+    <text x="20" y="633" class="t s12">铜基催化剂吸附能比较</text>
+    <text x="204" y="633" class="t s10 lt end">实验</text>
+    <text x="20" y="663" class="t s12">PX 文献深研 · 第 1 轮</text>
+    <text x="204" y="663" class="t s10 lt end">文献</text>
+    <text x="20" y="693" class="t s12">Pt-Sn 稿件同行评审</text>
+    <text x="204" y="693" class="t s10 lt end">评审</text>
+    <text x="20" y="723" class="t s12">沸石酸性位综述大纲</text>
+    <text x="204" y="723" class="t s10 lt end">写作</text>
+    <text x="20" y="753" class="t s12">CO₂ 电还原法拉第效率对比</text>
+    <text x="204" y="753" class="t s10 lt end">研究</text>
+    <text x="20" y="783" class="t s12">HZSM-5 改性路线梳理</text>
+    <text x="204" y="783" class="t s10 lt end">文献</text>
+    <text x="20" y="813" class="t s12">DFT 吸附能批量计算复盘</text>
+    <text x="204" y="813" class="t s10 lt end">实验</text>
+    <text x="20" y="843" class="t s12">Retraxis 逆合成路线评估</text>
+    <text x="204" y="843" class="t s10 lt end">研究</text>
+    <text x="20" y="873" class="t s12">实验表清洗：批次 0921</text>
+    <text x="204" y="873" class="t s10 lt end">实验</text>
+    <text x="20" y="903" class="t s12">催化剂 XRD 表征解读</text>
+    <text x="204" y="903" class="t s10 lt end">研究</text>
+    <text x="20" y="933" class="t s12">Pt 负载量敏感性分析</text>
+    <text x="204" y="933" class="t s10 lt end">研究</text>
+  </g>
+  <rect x="0" y="910" width="222" height="28" fill="url(#nav-fade)"/>
+
+  <rect x="223" y="60" width="5" height="876" rx="2.5" fill="#eef0f4"/>
+  <rect x="223" y="250" width="5" height="210" rx="2.5" fill="#c9cfdb"/>
+
+  <line x1="0" y1="940" x2="232" y2="940" class="line"/>
+  <rect x="0" y="941" width="232" height="59" fill="#f7f8fb"/>
+  <circle cx="34" cy="970" r="14" fill="#dfe6ff"/>
+  <text x="34" y="975" class="t s12 b a mid">张</text>
+  <text x="56" y="966" class="t s12 b">张工</text>
+  <text x="56" y="982" class="t s10 m">研发工程师 · 企业版</text>
+  <circle cx="204" cy="970" r="6" class="icon"/>
+  <circle cx="204" cy="970" r="2" class="icon"/>
+  <text x="188" y="974" class="t s11 m end">设置</text>
+
+  <!-- 中间：对话区（文献模式） -->
+  <text x="252" y="84" class="t s14 b">PX 异构化催化剂 · 积碳文献调研<tspan dx="8" class="s14 m" font-weight="400">✎</tspan></text>
+  <rect x="740" y="68" width="144" height="24" rx="12" class="chip"/>
+  <text x="812" y="84" class="t s11 a mid">已继承上下文 3 项 ▾</text>
+  <line x1="232" y1="100" x2="900" y2="100" class="line"/>
+
+  <rect x="452" y="114" width="432" height="48" rx="12" class="chip"/>
+  <text x="468" y="134" class="t s13">调研 Pt-Sn/ZSM-5 在 PX 异构化中的积碳与失活机理，</text>
+  <text x="468" y="152" class="t s13">近 10 年，中英文论文和专利都要。</text>
+
+  <circle cx="262" cy="186" r="13" fill="#4cc9e6"/>
+  <text x="262" y="191" class="t s12 b w mid">文</text>
+  <text x="284" y="184" class="t s12 b">文献</text>
+  <text x="316" y="184" class="t s11 m">CATDA · litreview_agent</text>
+  <text x="884" y="184" class="t s10 lt end">10:38</text>
+
+  <rect x="284" y="196" width="600" height="108" rx="10" class="soft"/>
+  <text x="300" y="216" class="t s11 b m">Activity · 4 步</text>
+  <text x="868" y="216" class="t s11 lt end">收起 ▴</text>
+  <path d="M300 233 l3 3 l6 -7" class="check"/>
+  <text x="316" y="238" class="t s12">解析检索意图：Pt-Sn · ZSM-5 · PX 异构化 · 积碳/失活 · 2016–2026</text>
+  <path d="M300 253 l3 3 l6 -7" class="check"/>
+  <text x="316" y="258" class="t s12">检索文献库与外部源：命中 312 篇，去重后 86 篇</text>
+  <path d="M300 273 l3 3 l6 -7" class="check"/>
+  <text x="316" y="278" class="t s12">按相关度筛选：保留 24 篇（论文 15 · 专利 9）</text>
+  <circle cx="304.5" cy="294" r="5" fill="none" stroke="#3b5bdb" stroke-width="1.5"/>
+  <path d="M304.5 291 v3 h2.5" stroke="#3b5bdb" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+  <text x="316" y="298" class="t s12 mono" fill="#3b5bdb">start_async_task</text>
+  <text x="438" y="298" class="t s12">pdf_parse_batch · 24 篇 → 已进入异步托盘</text>
+
+  <text x="284" y="328" class="t s13">筛出 24 篇高相关文献，清单已在右侧打开，其中 6 篇有 375 °C 以上的积碳实测。</text>
+  <text x="284" y="348" class="t s13">Deep research 报告已生成，下一步怎么处理？</text>
+
+  <rect x="284" y="362" width="600" height="86" rx="10" class="card"/>
+  <rect x="298" y="374" width="26" height="32" rx="4" fill="#fde7e7"/>
+  <text x="311" y="394" class="t s10 b mid" fill="#d14343">PDF</text>
+  <text x="336" y="386" class="t s12 b">PX积碳_deep_research_report.pdf</text>
+  <text x="336" y="402" class="t s10 m">18 页 · 引用 24 篇 · 3 个待验证结论</text>
+  <text x="872" y="388" class="t s11 a end">打开 ↗</text>
+  <rect x="298" y="414" width="80" height="26" rx="7" class="btn"/>
+  <text x="338" y="431" class="t s11 mid">停在报告</text>
+  <rect x="386" y="414" width="116" height="26" rx="7" class="pri"/>
+  <text x="444" y="431" class="t s11 b w mid">进入结构化抽取</text>
+  <rect x="510" y="414" width="80" height="26" rx="7" class="btn"/>
+  <text x="550" y="431" class="t s11 mid">跳过抽取</text>
+  <text x="872" y="431" class="t s11 a end">沉淀为 Skill</text>
+
+  <circle cx="290" cy="466" r="4" fill="#22a06b"/>
+  <text x="300" y="470" class="t s11 m">含实测数据 11 篇</text>
+  <circle cx="404" cy="466" r="4" fill="#f5a524"/>
+  <text x="414" y="470" class="t s11 m">仅机理推断 9 篇</text>
+  <circle cx="518" cy="466" r="4" fill="#c3cad8"/>
+  <text x="528" y="470" class="t s11 m">未解析 4 篇</text>
+  <text x="884" y="470" class="t s11 a end">引用来源 / 继承链路 ▾</text>
+
+  <rect x="456" y="488" width="428" height="34" rx="12" class="chip"/>
+  <rect x="470" y="495" width="66" height="20" rx="6" fill="#ffffff" stroke="#9fb0f0"/>
+  <text x="503" y="509" class="t s11 b a mid">@文献清单</text>
+  <text x="544" y="510" class="t s13">只保留有实测转化率的，按年份倒序</text>
+
+  <circle cx="262" cy="548" r="13" fill="#4cc9e6"/>
+  <text x="262" y="553" class="t s12 b w mid">文</text>
+  <text x="284" y="546" class="t s12 b">文献</text>
+  <text x="316" y="546" class="t s11 m">CATDA · litreview_agent</text>
+  <text x="884" y="546" class="t s10 lt end">10:42</text>
+  <text x="284" y="570" class="t s13">右侧清单已更新：保留 11 篇，按年份倒序。勾选后可以直接批量抽取。</text>
+  <rect x="284" y="582" width="176" height="28" rx="8" class="card"/>
+  <text x="298" y="600" class="t s11">文献清单.lit · 11 / 24 篇</text>
+  <text x="448" y="600" class="t s11 a end">↗</text>
+
+  <rect x="400" y="716" width="484" height="30" rx="15" fill="#f2f5ff" stroke="#c9d4fb"/>
+  <circle cx="418" cy="731" r="6" class="chip"/>
+  <text x="418" y="735" class="t s10 b a mid">i</text>
+  <text x="432" y="735" class="t s11">刚在模型预测生成 candidates_ranked.tsv，点击直接载入</text>
+  <text x="868" y="735" class="t s12 m end">×</text>
+
+  <rect x="248" y="756" width="636" height="176" rx="14" fill="#ffffff" stroke="#c9d4fb" stroke-width="1.3"/>
+  <rect x="262" y="766" width="608" height="28" rx="7" class="chip-warn"/>
+  <text x="276" y="784" class="t s11 warn">将带入 @候选A Pt-Sn/ZSM-5（Si/Al=30）作为检索限定条件</text>
+  <text x="856" y="784" class="t s11 b warn end">替换 · 移除</text>
+  <text x="266" y="824" class="t s13 lt">输入消息… 输入 @ 引用文件、历史实体或图谱节点</text>
+
+  <rect x="262" y="888" width="88" height="30" rx="8" fill="#ffffff" stroke="#3b5bdb"/>
+  <path d="M274 897 l2 4 l4 1 l-4 1 l-2 4 l-2 -4 l-4 -1 l4 -1 z" fill="#3b5bdb"/>
+  <text x="302" y="908" class="t s12 b a mid">文献</text>
+  <path d="M328 900 l4 4 l4 -4" class="icon-a"/>
+  <rect x="358" y="890" width="66" height="26" rx="7" class="soft"/>
+  <text x="391" y="907" class="t s11 a mid">@ 引用</text>
+  <rect x="432" y="890" width="66" height="26" rx="7" class="soft"/>
+  <text x="465" y="907" class="t s11 m mid">附件</text>
+  <rect x="700" y="888" width="128" height="30" rx="8" class="btn"/>
+  <rect x="701" y="889" width="63" height="28" rx="7" class="chip"/>
+  <text x="732" y="907" class="t s11 b a mid">审核</text>
+  <text x="796" y="907" class="t s11 m mid">自动</text>
+  <circle cx="854" cy="903" r="16" class="pri"/>
+  <path d="M847 903 l14 -6 l-5 14 l-2 -6 z" fill="#ffffff"/>
+
+  <!-- 右侧：工作台 · 文献清单 -->
+  <line x1="900" y1="56" x2="900" y2="940" class="line"/>
+  <rect x="901" y="57" width="699" height="35" fill="#f4f5f8"/>
+  <line x1="900" y1="92" x2="1600" y2="92" class="line"/>
+
+  <rect x="901" y="56" width="150" height="37" fill="#ffffff"/>
+  <line x1="901" y1="56" x2="1051" y2="56" stroke="#3b5bdb" stroke-width="2"/>
+  <path d="M914 68 h11 M914 74 h11 M914 80 h11" class="icon-a"/>
+  <text x="932" y="79" class="t s11 b">文献清单.lit</text>
+  <text x="1040" y="79" class="t s12 m end">×</text>
+
+  <rect x="1063" y="67" width="11" height="14" rx="2" fill="#fde7e7"/>
+  <text x="1081" y="79" class="t s11 m">PX积碳_report.pdf</text>
+  <text x="1208" y="79" class="t s12 lt end">×</text>
+  <line x1="1219" y1="60" x2="1219" y2="88" class="line"/>
+
+  <rect x="1231" y="67" width="11" height="14" rx="2" fill="#fde7e7"/>
+  <text x="1249" y="79" class="t s11 m">CN102039159A.pdf</text>
+  <text x="1378" y="79" class="t s12 lt end">×</text>
+  <line x1="1389" y1="60" x2="1389" y2="88" class="line"/>
+
+  <rect x="1532" y="66" width="16" height="16" rx="2" class="icon"/>
+  <path d="M1540 66 v16" class="icon"/>
+  <path d="M1576 68 l6 6 l-6 6 M1570 68 l6 6 l-6 6" class="icon"/>
+
+  <text x="916" y="111" class="t s11 m">Notebooks › 催化剂研发 2026 › PX 异构化催化剂 › literature › 文献清单.lit</text>
+  <rect x="1496" y="98" width="88" height="20" rx="10" class="chip"/>
+  <text x="1540" y="112" class="t s10 a mid">文献模式产物</text>
+  <line x1="900" y1="124" x2="1600" y2="124" class="line"/>
+
+  <text x="924" y="154" class="t s16 b">文献清单 · Pt-Sn/ZSM-5 积碳与失活</text>
+  <text x="924" y="174" class="t s11 m">11 / 24 篇 · 筛选：含实测转化率 · 按年份倒序 · 10:42 更新</text>
+
+  <rect x="924" y="188" width="200" height="28" rx="7" fill="#ffffff" stroke="#e1e5ee"/>
+  <circle cx="939" cy="201" r="4.5" class="icon"/>
+  <path d="M942.5 204.5 l3.5 3.5" class="icon"/>
+  <text x="952" y="206" class="t s11 lt">在清单内搜索标题、作者…</text>
+  <rect x="1134" y="188" width="292" height="28" rx="7" class="chip-gray"/>
+  <rect x="1136" y="190" width="70" height="24" rx="6" fill="#ffffff"/>
+  <text x="1171" y="206" class="t s11 b a mid">全部 11</text>
+  <text x="1242" y="206" class="t s11 m mid">已解析 6</text>
+  <text x="1310" y="206" class="t s11 m mid">抽取中 3</text>
+  <text x="1380" y="206" class="t s11 m mid">未下载 2</text>
+  <rect x="1476" y="188" width="100" height="28" rx="7" class="btn"/>
+  <text x="1526" y="206" class="t s11 mid">排序：年份 ▾</text>
+
+  <rect x="924" y="228" width="652" height="26" fill="#f4f6fb"/>
+  <rect x="932" y="235" width="12" height="12" rx="3" class="cb"/>
+  <path d="M935 241 h6" stroke="#3b5bdb" stroke-width="1.6"/>
+  <text x="954" y="245" class="t s11 b m">文献</text>
+  <text x="1344" y="245" class="t s11 b m">类型</text>
+  <text x="1398" y="245" class="t s11 b m">年份</text>
+  <text x="1446" y="245" class="t s11 b m">状态</text>
+  <text x="1516" y="245" class="t s11 b m">证据 · 相关度</text>
+
+  <rect x="924" y="254" width="652" height="56" fill="#f7f9ff"/>
+  <rect x="932" y="266" width="12" height="12" rx="3" class="cb-on"/>
+  <path d="M934.5 272 l2.5 2.5 l4.5 -5" class="icon-w"/>
+  <text x="954" y="276" class="t s12 b">Coke formation on Pt-Sn/ZSM-5 in xylene isomerization</text>
+  <text x="954" y="296" class="t s10 m">Li Y., Chen H. · Appl. Catal. A · 实测转化率 85.1% · 积碳速率 0.8 wt%/h</text>
+  <rect x="1340" y="270" width="36" height="18" rx="9" class="chip"/>
+  <text x="1358" y="283" class="t s10 a mid">论文</text>
+  <text x="1398" y="283" class="t s11">2025</text>
+  <rect x="1442" y="270" width="52" height="18" rx="9" class="chip-ok"/>
+  <text x="1468" y="283" class="t s10 ok mid">已抽取</text>
+  <circle cx="1522" cy="279" r="4" fill="#22a06b"/>
+  <text x="1534" y="283" class="t s11 b">0.96</text>
+  <line x1="924" y1="310" x2="1576" y2="310" class="line"/>
+
+  <rect x="932" y="322" width="12" height="12" rx="3" class="cb-on"/>
+  <path d="M934.5 328 l2.5 2.5 l4.5 -5" class="icon-w"/>
+  <text x="954" y="332" class="t s12 b">一种二甲苯异构化用 Pt-Sn 分子筛催化剂及其制备方法</text>
+  <text x="954" y="352" class="t s10 m">CN102039159A · 实施例 4 · 实测转化率 85.1%（原文 p.6）</text>
+  <rect x="1340" y="326" width="36" height="18" rx="9" class="chip-warn"/>
+  <text x="1358" y="339" class="t s10 warn mid">专利</text>
+  <text x="1398" y="339" class="t s11">2023</text>
+  <rect x="1442" y="326" width="52" height="18" rx="9" class="chip-ok"/>
+  <text x="1468" y="339" class="t s10 ok mid">已抽取</text>
+  <circle cx="1522" cy="335" r="4" fill="#22a06b"/>
+  <text x="1534" y="339" class="t s11 b">0.93</text>
+  <line x1="924" y1="366" x2="1576" y2="366" class="line"/>
+
+  <rect x="932" y="378" width="12" height="12" rx="3" class="cb-on"/>
+  <path d="M934.5 384 l2.5 2.5 l4.5 -5" class="icon-w"/>
+  <text x="954" y="388" class="t s12 b">Sn suppresses deactivation of Pt/HZSM-5 at 375 °C</text>
+  <text x="954" y="408" class="t s10 m">Wang J. et al. · J. Catal. · 表 2：Si/Al=38 时转化率 82.4%</text>
+  <rect x="1340" y="382" width="36" height="18" rx="9" class="chip"/>
+  <text x="1358" y="395" class="t s10 a mid">论文</text>
+  <text x="1398" y="395" class="t s11">2021</text>
+  <rect x="1442" y="382" width="52" height="18" rx="9" class="chip-ok"/>
+  <text x="1468" y="395" class="t s10 ok mid">已解析</text>
+  <circle cx="1522" cy="391" r="4" fill="#22a06b"/>
+  <text x="1534" y="395" class="t s11 b">0.91</text>
+  <line x1="924" y1="422" x2="1576" y2="422" class="line"/>
+
+  <rect x="932" y="434" width="12" height="12" rx="3" class="cb"/>
+  <text x="954" y="444" class="t s12 b">ZSM-5 硅铝比对 Pt 基催化剂积碳行为的影响</text>
+  <text x="954" y="464" class="t s10 m">赵 某, 刘 某 · 石油学报（石油加工）· 转化率 79–84%</text>
+  <rect x="1340" y="438" width="36" height="18" rx="9" class="chip"/>
+  <text x="1358" y="451" class="t s10 a mid">论文</text>
+  <text x="1398" y="451" class="t s11">2020</text>
+  <rect x="1442" y="438" width="52" height="18" rx="9" class="chip"/>
+  <text x="1468" y="451" class="t s10 a mid">抽取中</text>
+  <circle cx="1522" cy="447" r="4" fill="#22a06b"/>
+  <text x="1534" y="451" class="t s11 b">0.88</text>
+  <line x1="924" y1="478" x2="1576" y2="478" class="line"/>
+
+  <rect x="932" y="490" width="12" height="12" rx="3" class="cb"/>
+  <text x="954" y="500" class="t s12 b">Operando IR study of coke precursors in PX isomerization</text>
+  <text x="954" y="520" class="t s10 m">Müller K. et al. · ACS Catal. · 积碳前驱体演化 · 转化率 81%</text>
+  <rect x="1340" y="494" width="36" height="18" rx="9" class="chip"/>
+  <text x="1358" y="507" class="t s10 a mid">论文</text>
+  <text x="1398" y="507" class="t s11">2020</text>
+  <rect x="1442" y="494" width="52" height="18" rx="9" class="chip-ok"/>
+  <text x="1468" y="507" class="t s10 ok mid">已解析</text>
+  <circle cx="1522" cy="503" r="4" fill="#22a06b"/>
+  <text x="1534" y="507" class="t s11 b">0.86</text>
+  <line x1="924" y1="534" x2="1576" y2="534" class="line"/>
+
+  <rect x="932" y="546" width="12" height="12" rx="3" class="cb"/>
+  <text x="954" y="556" class="t s12 b">二甲苯异构化催化剂的在线再生方法</text>
+  <text x="954" y="576" class="t s10 m">CN 专利 · 再生前后转化率 76% → 83%</text>
+  <rect x="1340" y="550" width="36" height="18" rx="9" class="chip-warn"/>
+  <text x="1358" y="563" class="t s10 warn mid">专利</text>
+  <text x="1398" y="563" class="t s11">2019</text>
+  <rect x="1442" y="550" width="52" height="18" rx="9" class="chip-gray"/>
+  <text x="1468" y="563" class="t s10 m mid">未下载</text>
+  <circle cx="1522" cy="559" r="4" fill="#22a06b"/>
+  <text x="1534" y="563" class="t s11 b">0.82</text>
+  <line x1="924" y1="590" x2="1576" y2="590" class="line"/>
+
+  <rect x="932" y="602" width="12" height="12" rx="3" class="cb"/>
+  <text x="954" y="612" class="t s12 b">Kinetic modeling of deactivation in xylene isomerization</text>
+  <text x="954" y="632" class="t s10 m">Patel R. et al. · Chem. Eng. J. · 失活动力学参数 · 转化率 80%</text>
+  <rect x="1340" y="606" width="36" height="18" rx="9" class="chip"/>
+  <text x="1358" y="619" class="t s10 a mid">论文</text>
+  <text x="1398" y="619" class="t s11">2018</text>
+  <rect x="1442" y="606" width="52" height="18" rx="9" class="chip"/>
+  <text x="1468" y="619" class="t s10 a mid">抽取中</text>
+  <circle cx="1522" cy="615" r="4" fill="#22a06b"/>
+  <text x="1534" y="619" class="t s11 b">0.79</text>
+  <line x1="924" y1="646" x2="1576" y2="646" class="line"/>
+
+  <rect x="932" y="658" width="12" height="12" rx="3" class="cb"/>
+  <text x="954" y="668" class="t s12 b">Bimetallic Pt-Sn clusters on zeolites: stability and selectivity</text>
+  <text x="954" y="688" class="t s10 m">Kim S. et al. · J. Phys. Chem. C · 稳定性 120 h · 转化率 78%</text>
+  <rect x="1340" y="662" width="36" height="18" rx="9" class="chip"/>
+  <text x="1358" y="675" class="t s10 a mid">论文</text>
+  <text x="1398" y="675" class="t s11">2017</text>
+  <rect x="1442" y="662" width="52" height="18" rx="9" class="chip-gray"/>
+  <text x="1468" y="675" class="t s10 m mid">未下载</text>
+  <circle cx="1522" cy="671" r="4" fill="#22a06b"/>
+  <text x="1534" y="675" class="t s11 b">0.75</text>
+  <line x1="924" y1="702" x2="1576" y2="702" class="line"/>
+
+  <text x="1250" y="728" class="t s11 a mid">加载更多 · 还有 3 篇</text>
+
+  <rect x="924" y="748" width="652" height="44" rx="10" fill="#f2f5ff" stroke="#c9d4fb"/>
+  <text x="940" y="775" class="t s12 b a">已选 3 篇</text>
+  <rect x="1016" y="756" width="116" height="28" rx="7" class="pri"/>
+  <text x="1074" y="775" class="t s11 b w mid">批量结构化抽取</text>
+  <rect x="1140" y="756" width="82" height="28" rx="7" class="btn"/>
+  <text x="1181" y="775" class="t s11 mid">下载 PDF</text>
+  <rect x="1230" y="756" width="108" height="28" rx="7" class="btn"/>
+  <text x="1284" y="775" class="t s11 mid">导出 RIS / BibTeX</text>
+  <rect x="1346" y="756" width="96" height="28" rx="7" class="btn"/>
+  <text x="1394" y="775" class="t s11 mid">写入知识图谱</text>
+  <rect x="1450" y="756" width="72" height="28" rx="7" class="btn"/>
+  <text x="1486" y="775" class="t s11 mid">@ 引用</text>
+
+  <g filter="url(#shadow)">
+    <rect x="1290" y="858" width="294" height="66" rx="12" fill="#ffffff" stroke="#e1e5ee"/>
+  </g>
+  <circle cx="1314" cy="880" r="10" class="chip-ok"/>
+  <path d="M1309 880 l3.5 3.5 l6 -7" class="check"/>
+  <text x="1332" y="884" class="t s12 b">PDF 解析完成 7 / 24 篇</text>
+  <text x="1572" y="884" class="t s12 lt end">×</text>
+  <text x="1332" y="904" class="t s11 m">可直接进入结构化抽取 · 刚刚</text>
+  <text x="1572" y="912" class="t s11 b a end">查看结果 →</text>
+
+  <!-- 底部：全局异步任务托盘（可横向翻页） -->
+  <rect x="233" y="941" width="1367" height="59" fill="#f7f8fb"/>
+  <line x1="232" y1="940" x2="1600" y2="940" class="line"/>
+  <text x="252" y="966" class="t s12 b">异步任务</text>
+  <circle cx="318" cy="962" r="9" class="pri"/>
+  <text x="318" y="966" class="t s10 b w mid">5</text>
+  <text x="252" y="984" class="t s10 m">完成即通知</text>
+
+  <g clip-path="url(#tray-scroll)">
+    <rect x="344" y="950" width="290" height="42" rx="10" class="card"/>
+    <circle cx="362" cy="971" r="9" class="chip-ok"/>
+    <path d="M358 967 h8 M358 971 h8 M358 975 h5" stroke="#1f9d55" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <text x="378" y="966" class="t s11 b">PDF 批量解析</text>
+    <text x="622" y="966" class="t s10 m end">CATDA</text>
+    <rect x="378" y="975" width="160" height="5" rx="2.5" fill="#e3e7f0"/>
+    <rect x="378" y="975" width="47" height="5" rx="2.5" fill="#1f9d55"/>
+    <text x="622" y="982" class="t s10 m end">7 / 24 篇</text>
+
+    <rect x="644" y="950" width="290" height="42" rx="10" class="card"/>
+    <circle cx="662" cy="971" r="9" class="chip"/>
+    <path d="M662 966 v5 h4" stroke="#3b5bdb" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <text x="678" y="966" class="t s11 b">超算排队 · DFT 吸附能</text>
+    <text x="922" y="966" class="t s10 m end">CatMaster</text>
+    <rect x="678" y="975" width="160" height="5" rx="2.5" fill="#e3e7f0"/>
+    <rect x="678" y="975" width="60" height="5" rx="2.5" class="pri"/>
+    <text x="922" y="982" class="t s10 m end">3 / 8 · 约 2 h</text>
+
+    <rect x="944" y="950" width="290" height="42" rx="10" class="card"/>
+    <circle cx="962" cy="971" r="9" class="chip-warn"/>
+    <path d="M959 966 h6 M960 966 v4 l-3 6 h10 l-3 -6 v-4" stroke="#b26a00" stroke-width="1.3" fill="none" stroke-linejoin="round"/>
+    <text x="978" y="966" class="t s11 b">湿实验等待 · SPR 回填</text>
+    <text x="1222" y="966" class="t s10 m end">线下</text>
+    <rect x="978" y="975" width="160" height="5" rx="2.5" fill="#e3e7f0"/>
+    <rect x="978" y="975" width="34" height="5" rx="2.5" fill="#f5a524"/>
+    <text x="1222" y="982" class="t s10 m end">第 3 / 14 天</text>
+
+    <rect x="1244" y="950" width="290" height="42" rx="10" class="card"/>
+    <circle cx="1262" cy="971" r="9" class="chip"/>
+    <path d="M1258 975 v-3 M1262 975 v-7 M1266 975 v-5" stroke="#3b5bdb" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <text x="1278" y="966" class="t s11 b">模型预测 · 候选重排</text>
+    <text x="1522" y="966" class="t s10 m end">CatAI</text>
+    <rect x="1278" y="975" width="160" height="5" rx="2.5" fill="#e3e7f0"/>
+    <rect x="1278" y="975" width="120" height="5" rx="2.5" class="pri"/>
+    <text x="1522" y="982" class="t s10 m end">75%</text>
+  </g>
+  <rect x="1446" y="944" width="60" height="56" fill="url(#tray-fade)"/>
+
+  <rect x="1514" y="956" width="30" height="30" rx="8" class="btn"/>
+  <path d="M1528 965 l5 6 l-5 6 M1522 965 l5 6 l-5 6" class="icon"/>
+  <text x="1588" y="967" class="t s11 a end">全部</text>
+  <text x="1588" y="983" class="t s10 lt end">+1</text>
+</svg>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">模型预测入口与四件套关系（第1版）</title>
+  <desc id="desc">产品设想版：CatAI 放在工具栏模型预测下；对话、抽取、图谱、预测四件套协作。</desc>
+  <defs>
+    <style>
+      .g { font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="#F3F5FA"/>
+  <g class="g">
+    <text x="40" y="48" font-size="22" font-weight="700" fill="#1C2434">CatAI 放哪：工具栏「模型预测」合适，但不要叫成整个平台</text>
+    <text x="40" y="76" font-size="13" fill="#667085">四个工具各管一段。CatAI 只负责催化核心性质预测；工艺小模型以后也进同一工作台，不新开入口。</text>
+
+    <!-- four tools -->
+    <rect x="40" y="104" width="220" height="168" rx="14" fill="#FFFFFF" stroke="#DDD6FE"/>
+    <text x="56" y="132" font-size="12" fill="#5B4CDB">1 对话助手</text>
+    <text x="56" y="156" font-size="16" font-weight="700" fill="#1C2434">对话 · CatMaster</text>
+    <text x="56" y="180" font-size="12" fill="#667085">用户提问</text>
+    <text x="56" y="198" font-size="12" fill="#667085">Deep Research → report</text>
+    <text x="56" y="216" font-size="12" fill="#667085">自定义 prompt / 沉淀 Skill</text>
+    <text x="56" y="248" font-size="11" fill="#8B93A7">不是 CatAI 界面</text>
+
+    <rect x="276" y="104" width="220" height="168" rx="14" fill="#FFFFFF" stroke="#E4E8F0"/>
+    <text x="292" y="132" font-size="12" fill="#667085">2 文献结构化</text>
+    <text x="292" y="156" font-size="16" font-weight="700" fill="#1C2434">抽取 · CATDA</text>
+    <text x="292" y="180" font-size="12" fill="#667085">下载文献</text>
+    <text x="292" y="198" font-size="12" fill="#667085">抽字段成表</text>
+    <text x="292" y="216" font-size="12" fill="#667085">产出候选清单 tsv</text>
+    <text x="292" y="248" font-size="11" fill="#8B93A7">给预测提供名单，不是结构本身</text>
+
+    <rect x="512" y="104" width="220" height="168" rx="14" fill="#FFFFFF" stroke="#E4E8F0"/>
+    <text x="528" y="132" font-size="12" fill="#667085">3 知识图谱</text>
+    <text x="528" y="156" font-size="16" font-weight="700" fill="#1C2434">中枢 · CatGraph</text>
+    <text x="528" y="180" font-size="12" fill="#667085">材料 / 性质 / 条件</text>
+    <text x="528" y="198" font-size="12" fill="#667085">DFT 与实测</text>
+    <text x="528" y="216" font-size="12" fill="#667085">原文溯源</text>
+    <text x="528" y="248" font-size="11" fill="#8B93A7">CatAI 读写都经过这里</text>
+
+    <rect x="748" y="104" width="220" height="168" rx="14" fill="#E7F7F3" stroke="#9AD4C9"/>
+    <text x="764" y="132" font-size="12" fill="#0F766E">4 预测 AI · 推荐入口</text>
+    <text x="764" y="156" font-size="16" font-weight="700" fill="#0F766E">模型预测</text>
+    <text x="764" y="180" font-size="12" fill="#1C2434">默认引擎：CatAI</text>
+    <text x="764" y="198" font-size="12" fill="#1C2434">输入：三维结构</text>
+    <text x="764" y="216" font-size="12" fill="#1C2434">输出：活性 / 选择性等</text>
+    <text x="764" y="248" font-size="11" fill="#0F766E">后续槽位：工艺小模型</text>
+
+    <rect x="984" y="104" width="256" height="168" rx="14" fill="#FFFFFF" stroke="#F2D6A5"/>
+    <text x="1000" y="132" font-size="12" fill="#B54708">不要这样放</text>
+    <text x="1000" y="156" font-size="16" font-weight="700" fill="#1C2434">独立「CatAI」菜单</text>
+    <text x="1000" y="184" font-size="12" fill="#667085">和「模型预测」重复</text>
+    <text x="1000" y="202" font-size="12" fill="#667085">工艺小模型以后没地方放</text>
+    <text x="1000" y="220" font-size="12" fill="#667085">闭环图里的模型 ≠ 只有 CatAI</text>
+    <text x="1000" y="248" font-size="11" fill="#B54708">工具名用模型预测，引擎名用 CatAI</text>
+
+    <!-- two entries -->
+    <text x="40" y="316" font-size="16" font-weight="700" fill="#1C2434">同一套界面，两个入口</text>
+
+    <rect x="40" y="336" width="590" height="120" rx="14" fill="#FFFFFF" stroke="#E4E8F0"/>
+    <text x="60" y="364" font-size="13" font-weight="700" fill="#1C2434">入口 A · 工具栏</text>
+    <text x="60" y="388" font-size="13" fill="#667085">用户主动点「模型预测」</text>
+    <text x="60" y="410" font-size="13" fill="#667085">打开工作台，选择 Notebook / 上传结构 / 从图谱导入</text>
+    <text x="60" y="432" font-size="12" fill="#8B93A7">适合：已有结构，只想打分</text>
+
+    <rect x="650" y="336" width="590" height="120" rx="14" fill="#FFFFFF" stroke="#C7EBE4"/>
+    <text x="670" y="364" font-size="13" font-weight="700" fill="#0F766E">入口 B · 对话流程第 5 步</text>
+    <text x="670" y="388" font-size="13" fill="#667085">提问 → report → 抽取 → 实验/计算 → 预测</text>
+    <text x="670" y="410" font-size="13" fill="#667085">对话按钮「用这批候选预测」带上 tsv，打开同一工作台</text>
+    <text x="670" y="432" font-size="12" fill="#0F766E">适合：MVP 主路径，不要再做第二套 CatAI 页面</text>
+
+    <!-- loop mapping -->
+    <text x="40" y="496" font-size="16" font-weight="700" fill="#1C2434">和研发闭环两块「模型」的对应</text>
+    <rect x="40" y="516" width="380" height="84" rx="12" fill="#FFFFFF" stroke="#E4E8F0"/>
+    <text x="56" y="544" font-size="13" font-weight="600" fill="#1C2434">闭环 · 模型 / 假设</text>
+    <text x="56" y="566" font-size="12" fill="#667085">工作台里的「模块组成 + 高权重提示」</text>
+    <text x="56" y="584" font-size="12" fill="#667085">写回图谱，供下一轮 Research 引用</text>
+
+    <rect x="436" y="516" width="380" height="84" rx="12" fill="#FFFFFF" stroke="#E4E8F0"/>
+    <text x="452" y="544" font-size="13" font-weight="600" fill="#1C2434">闭环 · 模型 / 方案优化</text>
+    <text x="452" y="566" font-size="12" fill="#667085">实测回流后，同一工作台再预测或微调</text>
+    <text x="452" y="584" font-size="12" fill="#667085">不是另做「优化」菜单</text>
+
+    <rect x="832" y="516" width="408" height="84" rx="12" fill="#FFFFFF" stroke="#E4E8F0"/>
+    <text x="848" y="544" font-size="13" font-weight="600" fill="#1C2434">CatAI 没覆盖的工艺条件</text>
+    <text x="848" y="566" font-size="12" fill="#667085">温度、压力、空速、空时收率等</text>
+    <text x="848" y="584" font-size="12" fill="#667085">小模型作为工作台第二个引擎，灰置即可</text>
+
+    <rect x="40" y="616" width="1200" height="72" rx="12" fill="#1C2434"/>
+    <text x="60" y="646" font-size="14" fill="#FFFFFF">MVP 一句话：工具栏保留「模型预测」，点进去是 CatAI 工作台；对话主路径跑完抽取后，跳进这个工作台对三维结构打分，再写回图谱、把人选定的 3 条交给实验。</text>
+    <text x="60" y="668" font-size="12" fill="#9AD4C9">官方 CatAI 网页那套「融合训练包下载 / 贡献模块」首轮不做，避免和清智探达四件套抢页面。</text>
+  </g>
+</svg>

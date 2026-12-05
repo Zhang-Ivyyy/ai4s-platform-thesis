@@ -1,0 +1,272 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1000" width="1680" height="1000" role="img" aria-labelledby="title1 desc1">
+  <title id="title1">CatDA 结构化抽取工作台</title>
+  <desc id="desc1">对话在左；待抽取文献、抽取模板、运行与三类产出在右。产出对应 graph、dataset、metadata。</desc>
+  <defs>
+    <style>
+      .ui { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1680" height="1000" fill="#E8EEF4"/>
+
+  <rect width="1680" height="52" fill="#14324F"/>
+  <text class="ui" x="20" y="21" fill="#8FB4D4" font-size="11">TANDA AI4S · 专业模型与 Agent 能力层</text>
+  <text class="ui" x="20" y="41" fill="#FFFFFF" font-size="16" font-weight="700">CatDA 文献抽取与知识发现</text>
+  <rect x="318" y="16" width="118" height="20" rx="4" fill="#1A7A72"/>
+  <text class="ui" x="377" y="30" text-anchor="middle" fill="#FFFFFF" font-size="11">结构化抽取模块</text>
+  <circle cx="1488" cy="28" r="4" fill="#C47B12"/>
+  <text class="ui" x="1498" y="32" fill="#F3D7A4" font-size="12">知识图谱未同步</text>
+  <text class="ui" x="1660" y="32" text-anchor="end" fill="#C5D6E6" font-size="12">gpt-5.6-sol</text>
+
+  <!-- LEFT: chat -->
+  <rect x="16" y="64" width="390" height="920" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <rect x="16" y="64" width="390" height="44" fill="#14324F"/>
+  <text class="ui" x="32" y="91" fill="#FFFFFF" font-size="14" font-weight="700">文献助手</text>
+  <text class="ui" x="390" y="91" text-anchor="end" fill="#8FB4D4" font-size="11">基于已入库证据问答</text>
+
+  <rect x="32" y="120" width="358" height="40" rx="4" fill="#FFF8EC"/>
+  <text class="ui" x="44" y="137" fill="#8A5A12" font-size="11">知识图谱尚未同步。同步入库后，</text>
+  <text class="ui" x="44" y="153" fill="#8A5A12" font-size="11">可按原文证据对比样品并追溯出处。</text>
+
+  <rect x="112" y="172" width="278" height="58" rx="8" fill="#FEF9E7"/>
+  <text class="ui" x="124" y="194" fill="#14324F" font-size="12">对比该专利含锌与不含锌</text>
+  <text class="ui" x="124" y="212" fill="#14324F" font-size="12">催化剂的乙苯转化和 PX 选择性。</text>
+
+  <rect x="32" y="242" width="358" height="88" rx="8" fill="#F3F4F6"/>
+  <text class="ui" x="44" y="264" fill="#B58900" font-size="11" font-weight="700">正在查询知识图谱</text>
+  <text class="ui" x="44" y="284" fill="#5B6F82" font-size="11">检索文献 CN102039159A 中已测试样品</text>
+  <text class="ui" x="44" y="302" fill="#5B6F82" font-size="11">的乙苯转化率与 PX 选择性。</text>
+  <text class="ui" x="44" y="320" fill="#C47B12" font-size="11">未同步 · 暂无图谱记录</text>
+
+  <rect x="32" y="342" width="358" height="110" rx="8" fill="#E8F5E9"/>
+  <text class="ui" x="44" y="364" fill="#14324F" font-size="12">知识图谱中还没有这条文献。</text>
+  <text class="ui" x="44" y="384" fill="#14324F" font-size="12">请先在右侧完成抽取并同步入库。</text>
+  <text class="ui" x="44" y="410" fill="#5B6F82" font-size="11">本次投影表中，含锌样品 E-1</text>
+  <text class="ui" x="44" y="426" fill="#5B6F82" font-size="11">乙苯转化 46.5%，PX 选择性 23.7%。</text>
+  <text class="ui" x="44" y="442" fill="#5B6F82" font-size="11">该数字尚未与原文证据绑定。</text>
+
+  <rect x="32" y="466" width="358" height="58" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="44" y="488" fill="#14324F" font-size="11">本次问答 Token  2152</text>
+  <text class="ui" x="44" y="506" fill="#5B6F82" font-size="11">输入 1840 · 输出 312 · 费用按百万 Token 单价</text>
+
+  <rect x="32" y="536" width="358" height="72" rx="6" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="44" y="560" fill="#8AA0B3" font-size="12">询问已抽取文献中的样品、条件或性能…</text>
+  <rect x="266" y="564" width="108" height="30" rx="4" fill="#1B6CA8"/>
+  <text class="ui" x="320" y="584" text-anchor="middle" fill="#FFFFFF" font-size="12">发送</text>
+
+  <text class="ui" x="32" y="640" fill="#14324F" font-size="12" font-weight="700">可问的问题</text>
+  <text class="ui" x="32" y="662" fill="#5B6F82" font-size="12">某样品的转化率、选择性是多少？</text>
+  <text class="ui" x="32" y="682" fill="#5B6F82" font-size="12">合成步骤如何做到这一步？</text>
+  <text class="ui" x="32" y="702" fill="#5B6F82" font-size="12">两条样品的测试条件能否对比？</text>
+  <text class="ui" x="32" y="730" fill="#8AA0B3" font-size="11">答案会附原文摘录。未入库时只能看到</text>
+  <text class="ui" x="32" y="746" fill="#8AA0B3" font-size="11">本次表格中的数字，不能追溯出处。</text>
+
+  <!-- RIGHT: input / process / output -->
+  <!-- 待抽取文献 -->
+  <rect x="418" y="64" width="400" height="148" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="434" y="88" fill="#14324F" font-size="13" font-weight="700">待抽取文献</text>
+  <text class="ui" x="802" y="88" text-anchor="end" fill="#5B6F82" font-size="11">选择要让 AI 阅读的文献</text>
+  <rect x="434" y="100" width="368" height="48" rx="6" fill="#E8F2FA" stroke="#1B6CA8"/>
+  <rect x="446" y="116" width="12" height="12" rx="2" fill="#1B6CA8"/>
+  <path d="M448.5 122 L451 124.5 L456 118.5" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+  <text class="ui" x="466" y="117" fill="#14324F" font-size="12" font-weight="700">CN102039159A</text>
+  <text class="ui" x="466" y="135" fill="#5B6F82" font-size="11">专利 · 二甲苯异构化催化剂</text>
+  <rect x="434" y="156" width="368" height="42" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <rect x="446" y="171" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#8AA0B3"/>
+  <text class="ui" x="466" y="172" fill="#14324F" font-size="12">OCM 文献集</text>
+  <text class="ui" x="466" y="188" fill="#5B6F82" font-size="11">多篇文献目录</text>
+
+  <!-- 抽取模板 -->
+  <rect x="830" y="64" width="400" height="148" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="846" y="88" fill="#14324F" font-size="13" font-weight="700">抽取模板</text>
+  <text class="ui" x="1214" y="88" text-anchor="end" fill="#5B6F82" font-size="11">决定表格有哪些列</text>
+  <rect x="846" y="100" width="368" height="48" rx="6" fill="#E8F2FA" stroke="#1B6CA8"/>
+  <text class="ui" x="858" y="120" fill="#1B6CA8" font-size="10">当前</text>
+  <text class="ui" x="898" y="122" fill="#14324F" font-size="12" font-weight="700">PX-异构化</text>
+  <text class="ui" x="858" y="138" fill="#5B6F82" font-size="11">SAR、BET、乙苯转化、PX 选择性…</text>
+  <rect x="846" y="156" width="220" height="42" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="858" y="174" fill="#14324F" font-size="12">OCM</text>
+  <text class="ui" x="858" y="190" fill="#5B6F82" font-size="11">转化率、选择性、温度</text>
+  <rect x="1074" y="156" width="140" height="42" rx="6" fill="#FFFFFF" stroke="#1B6CA8"/>
+  <text class="ui" x="1144" y="181" text-anchor="middle" fill="#1B6CA8" font-size="11">上传新模板</text>
+
+  <!-- 抽取运行 -->
+  <rect x="1242" y="64" width="422" height="148" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="1258" y="88" fill="#14324F" font-size="13" font-weight="700">抽取运行</text>
+  <text class="ui" x="1648" y="88" text-anchor="end" fill="#5B6F82" font-size="11">一次同时产出三类结果</text>
+  <rect x="1258" y="102" width="84" height="26" rx="4" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="1300" y="119" text-anchor="middle" fill="#5B6F82" font-size="11">仅图谱</text>
+  <rect x="1350" y="102" width="128" height="26" rx="4" fill="#1B6CA8"/>
+  <text class="ui" x="1414" y="119" text-anchor="middle" fill="#FFFFFF" font-size="11">图谱 + 表格</text>
+  <rect x="1486" y="102" width="84" height="26" rx="4" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="1528" y="119" text-anchor="middle" fill="#5B6F82" font-size="11">仅表格</text>
+  <text class="ui" x="1258" y="148" fill="#5B6F82" font-size="11">模型 gpt-5.6-sol · 如需增减表格列，请编辑或上传新的指标模板。</text>
+  <rect x="1258" y="162" width="390" height="36" rx="6" fill="#14324F"/>
+  <text class="ui" x="1453" y="185" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700">开始抽取</text>
+
+  <!-- 最近抽取状态 -->
+  <rect x="418" y="224" width="612" height="92" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="434" y="248" fill="#14324F" font-size="13" font-weight="700">最近抽取状态</text>
+  <text class="ui" x="434" y="272" fill="#2A7D52" font-size="13">✓ 抽取完成（共提取 10 条样品，无缺项）</text>
+  <text class="ui" x="434" y="296" fill="#C47B12" font-size="13">⚠ 尚未同步至知识图谱</text>
+
+  <!-- 同步入库 -->
+  <rect x="1042" y="224" width="622" height="92" rx="8" fill="#FFF8EC" stroke="#E2C48A"/>
+  <text class="ui" x="1058" y="248" fill="#14324F" font-size="13" font-weight="700">同步至知识图谱（CatGraph）</text>
+  <text class="ui" x="1058" y="270" fill="#5B6F82" font-size="12">将本次抽取结果写入知识图谱。写入后，左侧助手即可基于原文证据精准问答与对比。</text>
+  <rect x="1508" y="256" width="140" height="36" rx="6" fill="#C47B12"/>
+  <text class="ui" x="1578" y="278" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700">同步入库</text>
+  <text class="ui" x="1058" y="298" fill="#8A5A12" font-size="11">当前未写入，助手无法追溯出处。</text>
+
+  <!-- 4 overview cards -->
+  <text class="ui" x="418" y="342" fill="#14324F" font-size="13" font-weight="700">文献已抽要素概览</text>
+  <rect x="418" y="352" width="301" height="78" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="434" y="374" fill="#8AA0B3" font-size="11">文献来源</text>
+  <text class="ui" x="434" y="396" fill="#14324F" font-size="13" font-weight="700">CN102039159A</text>
+  <text class="ui" x="434" y="416" fill="#5B6F82" font-size="11">二甲苯异构化催化剂专利</text>
+  <rect x="733" y="352" width="301" height="78" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="749" y="374" fill="#8AA0B3" font-size="11">样品数量</text>
+  <text class="ui" x="749" y="396" fill="#14324F" font-size="13" font-weight="700">10 条</text>
+  <text class="ui" x="749" y="416" fill="#5B6F82" font-size="11">一行一个样品，来自投影表</text>
+  <rect x="1048" y="352" width="301" height="78" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="1064" y="374" fill="#8AA0B3" font-size="11">典型测试条件</text>
+  <text class="ui" x="1064" y="396" fill="#14324F" font-size="13" font-weight="700">380 °C · 1.0 MPa</text>
+  <text class="ui" x="1064" y="416" fill="#5B6F82" font-size="11">空速 20 h⁻¹ · 氢烃比 2:1</text>
+  <rect x="1363" y="352" width="301" height="78" rx="8" fill="#E7F5EC" stroke="#8FCBAA"/>
+  <text class="ui" x="1379" y="374" fill="#2A7D52" font-size="11">最佳性能指标</text>
+  <text class="ui" x="1379" y="396" fill="#14324F" font-size="13" font-weight="700">乙苯转化 46.5%</text>
+  <text class="ui" x="1379" y="416" fill="#2A7D52" font-size="11">E-1 含锌 · 二甲苯损失 1.8%</text>
+
+  <!-- 投影表 -->
+  <rect x="418" y="444" width="1246" height="248" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="434" y="468" fill="#14324F" font-size="13" font-weight="700">投影表</text>
+  <text class="ui" x="490" y="468" fill="#5B6F82" font-size="12">一行一个样品的结构化宽表，便于直接对比，也可导入 CatAI。</text>
+  <text class="ui" x="1648" y="468" text-anchor="end" fill="#5B6F82" font-size="11">对应 dataset/</text>
+  <text class="ui" x="434" y="488" fill="#8AA0B3" font-size="11">当前模板：PX-异构化。表头由抽取模板决定；换成 OCM 模板后，列将变为转化率、选择性、温度。</text>
+
+  <rect x="434" y="500" width="1214" height="26" fill="#14324F"/>
+  <text class="ui" x="446" y="517" fill="#FFFFFF" font-size="11">样品</text>
+  <text class="ui" x="510" y="517" fill="#FFFFFF" font-size="11">分子筛</text>
+  <text class="ui" x="578" y="517" fill="#FFFFFF" font-size="11">SAR</text>
+  <text class="ui" x="640" y="517" fill="#FFFFFF" font-size="11">掺杂</text>
+  <text class="ui" x="820" y="517" fill="#FFFFFF" font-size="11">煅烧</text>
+  <text class="ui" x="920" y="517" fill="#FFFFFF" font-size="11">BET</text>
+  <text class="ui" x="990" y="517" fill="#FFFFFF" font-size="11">乙苯转化</text>
+  <text class="ui" x="1100" y="517" fill="#FFFFFF" font-size="11">二甲苯损失</text>
+  <text class="ui" x="1220" y="517" fill="#FFFFFF" font-size="11">PX 选择性</text>
+  <text class="ui" x="1340" y="517" fill="#FFFFFF" font-size="11">反应温度</text>
+  <text class="ui" x="1450" y="517" fill="#FFFFFF" font-size="11">压力</text>
+
+  <rect x="434" y="526" width="1214" height="28" fill="#F7FAFC"/>
+  <text class="ui" x="446" y="544" fill="#14324F" font-size="11">C-1</text>
+  <text class="ui" x="510" y="544" fill="#3D5366" font-size="11">EUO</text>
+  <text class="ui" x="578" y="544" fill="#3D5366" font-size="11">126</text>
+  <text class="ui" x="640" y="544" fill="#3D5366" font-size="11">Pd 0.8 / Pt 0.4</text>
+  <text class="ui" x="820" y="544" fill="#3D5366" font-size="11">380°C 6h</text>
+  <text class="ui" x="920" y="544" fill="#3D5366" font-size="11">152</text>
+  <text class="ui" x="990" y="544" fill="#3D5366" font-size="11">41.5%</text>
+  <text class="ui" x="1100" y="544" fill="#3D5366" font-size="11">3.8%</text>
+  <text class="ui" x="1220" y="544" fill="#3D5366" font-size="11">23.8%</text>
+  <text class="ui" x="1340" y="544" fill="#3D5366" font-size="11">380°C</text>
+  <text class="ui" x="1450" y="544" fill="#3D5366" font-size="11">1.0 MPa</text>
+
+  <rect x="434" y="554" width="1214" height="28" fill="#FFFFFF"/>
+  <text class="ui" x="446" y="572" fill="#14324F" font-size="11">C-2</text>
+  <text class="ui" x="510" y="572" fill="#3D5366" font-size="11">EUO</text>
+  <text class="ui" x="578" y="572" fill="#3D5366" font-size="11">126</text>
+  <text class="ui" x="640" y="572" fill="#3D5366" font-size="11">P2O5 1.4 / Pt 1.0</text>
+  <text class="ui" x="820" y="572" fill="#3D5366" font-size="11">480°C 8h</text>
+  <text class="ui" x="920" y="572" fill="#3D5366" font-size="11">160</text>
+  <text class="ui" x="990" y="572" fill="#3D5366" font-size="11">39.4%</text>
+  <text class="ui" x="1100" y="572" fill="#3D5366" font-size="11">2.7%</text>
+  <text class="ui" x="1220" y="572" fill="#3D5366" font-size="11">23.7%</text>
+  <text class="ui" x="1340" y="572" fill="#3D5366" font-size="11">390°C</text>
+  <text class="ui" x="1450" y="572" fill="#3D5366" font-size="11">1.0 MPa</text>
+
+  <rect x="434" y="582" width="1214" height="28" fill="#E7F5EC"/>
+  <text class="ui" x="446" y="600" fill="#14324F" font-size="11">E-1</text>
+  <text class="ui" x="510" y="600" fill="#3D5366" font-size="11">EUO</text>
+  <text class="ui" x="578" y="600" fill="#3D5366" font-size="11">126</text>
+  <text class="ui" x="640" y="600" fill="#2A7D52" font-size="11">Pt 0.6 / Zn 2.4</text>
+  <text class="ui" x="820" y="600" fill="#3D5366" font-size="11">500°C 3h</text>
+  <text class="ui" x="920" y="600" fill="#3D5366" font-size="11">180</text>
+  <text class="ui" x="990" y="600" fill="#2A7D52" font-size="11">46.5%</text>
+  <text class="ui" x="1100" y="600" fill="#2A7D52" font-size="11">1.8%</text>
+  <text class="ui" x="1220" y="600" fill="#3D5366" font-size="11">23.7%</text>
+  <text class="ui" x="1340" y="600" fill="#3D5366" font-size="11">380°C</text>
+  <text class="ui" x="1450" y="600" fill="#3D5366" font-size="11">1.0 MPa</text>
+
+  <rect x="434" y="610" width="1214" height="28" fill="#FFFFFF"/>
+  <text class="ui" x="446" y="628" fill="#8AA0B3" font-size="11">其余 7 条样品已写出，共 10 行。</text>
+  <text class="ui" x="1640" y="628" text-anchor="end" fill="#8AA0B3" font-size="11">CN102039159A_dataset.tsv</text>
+  <text class="ui" x="434" y="656" fill="#5B6F82" font-size="11">含锌样品 E-1 乙苯转化最高、二甲苯损失最低。同步入库后，左侧可按原文核对这两项数字。</text>
+  <text class="ui" x="434" y="676" fill="#8AA0B3" font-size="11">表头不是系统写死的：图谱骨架固定为合成 / 测试 / 表征；投影列完全由上方选用的抽取模板决定。</text>
+
+  <!-- CatGraph -->
+  <rect x="418" y="704" width="760" height="280" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="434" y="728" fill="#14324F" font-size="13" font-weight="700">关系图</text>
+  <text class="ui" x="490" y="728" fill="#5B6F82" font-size="12">该文献抽出的合成 → 测试 → 表征，以及对应原文摘录。</text>
+  <text class="ui" x="1162" y="728" text-anchor="end" fill="#5B6F82" font-size="11">对应 graph/</text>
+
+  <rect x="434" y="744" width="120" height="44" rx="6" fill="#E8F2FA" stroke="#8FB4D4"/>
+  <text class="ui" x="494" y="762" text-anchor="middle" fill="#14324F" font-size="11">文献</text>
+  <text class="ui" x="494" y="778" text-anchor="middle" fill="#5B6F82" font-size="10">CN102039159A</text>
+  <line x1="554" y1="766" x2="572" y2="766" stroke="#8AA0B3"/>
+  <rect x="572" y="744" width="120" height="44" rx="6" fill="#F4F8FB" stroke="#D3DEE8"/>
+  <text class="ui" x="632" y="762" text-anchor="middle" fill="#14324F" font-size="11">合成</text>
+  <text class="ui" x="632" y="778" text-anchor="middle" fill="#5B6F82" font-size="10">浸渍 · 煅烧 500°C</text>
+  <line x1="692" y1="766" x2="710" y2="766" stroke="#8AA0B3"/>
+  <rect x="710" y="744" width="120" height="44" rx="6" fill="#E7F5EC" stroke="#8FCBAA"/>
+  <text class="ui" x="770" y="762" text-anchor="middle" fill="#14324F" font-size="11">样品 E-1</text>
+  <text class="ui" x="770" y="778" text-anchor="middle" fill="#5B6F82" font-size="10">EUO · Pt/Zn</text>
+  <line x1="830" y1="766" x2="848" y2="766" stroke="#8AA0B3"/>
+  <rect x="848" y="744" width="120" height="44" rx="6" fill="#FBF3E4" stroke="#E2C48A"/>
+  <text class="ui" x="908" y="762" text-anchor="middle" fill="#14324F" font-size="11">测试</text>
+  <text class="ui" x="908" y="778" text-anchor="middle" fill="#5B6F82" font-size="10">380°C · 1.0 MPa</text>
+  <line x1="968" y1="766" x2="986" y2="766" stroke="#8AA0B3"/>
+  <rect x="986" y="744" width="120" height="44" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="1046" y="762" text-anchor="middle" fill="#14324F" font-size="11">表征</text>
+  <text class="ui" x="1046" y="778" text-anchor="middle" fill="#5B6F82" font-size="10">BET 180 m²/g</text>
+  <rect x="1122" y="752" width="40" height="28" rx="4" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="1142" y="770" text-anchor="middle" fill="#5B6F82" font-size="11">10</text>
+
+  <text class="ui" x="434" y="814" fill="#14324F" font-size="12" font-weight="700">原文摘录</text>
+  <rect x="434" y="824" width="352" height="64" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="446" y="844" fill="#5B6F82" font-size="11">合成 · 样品 E-1</text>
+  <text class="ui" x="446" y="862" fill="#3D5366" font-size="11">催化剂中还含有锌，以金属计锌含量</text>
+  <text class="ui" x="446" y="878" fill="#3D5366" font-size="11">为 0.1%～20%。</text>
+  <rect x="798" y="824" width="364" height="64" rx="6" fill="#F7FAFC" stroke="#D3DEE8"/>
+  <text class="ui" x="810" y="844" fill="#5B6F82" font-size="11">测试 · 乙苯转化</text>
+  <text class="ui" x="810" y="862" fill="#3D5366" font-size="11">用于 C8 芳烃异构化时，乙苯大量转化，</text>
+  <text class="ui" x="810" y="878" fill="#3D5366" font-size="11">对二甲苯浓度达到或接近热力学平衡。</text>
+  <text class="ui" x="434" y="910" fill="#5B6F82" font-size="11">关系沿文献中的物料流向展开。同步入库后，左侧助手按这些摘录引用，而不是只报表格数字。</text>
+  <text class="ui" x="434" y="928" fill="#8AA0B3" font-size="11">图谱骨架固定为合成、测试、表征；具体性能列仍由抽取模板投影到上方表格。</text>
+  <text class="ui" x="434" y="964" fill="#8AA0B3" font-size="11">图中 10 表示本篇共抽出 10 个已测样品节点。</text>
+
+  <!-- 任务元数据 -->
+  <rect x="1190" y="704" width="474" height="280" rx="8" fill="#FFFFFF" stroke="#D3DEE8"/>
+  <text class="ui" x="1206" y="728" fill="#14324F" font-size="13" font-weight="700">任务元数据</text>
+  <text class="ui" x="1648" y="728" text-anchor="end" fill="#5B6F82" font-size="11">对应 metadata/</text>
+
+  <text class="ui" x="1206" y="752" fill="#8AA0B3" font-size="11">任务</text>
+  <text class="ui" x="1648" y="752" text-anchor="end" fill="#14324F" font-size="12">CN102039159A</text>
+  <text class="ui" x="1206" y="774" fill="#8AA0B3" font-size="11">抽取状态</text>
+  <text class="ui" x="1648" y="774" text-anchor="end" fill="#2A7D52" font-size="12">成功</text>
+  <text class="ui" x="1206" y="796" fill="#8AA0B3" font-size="11">耗时</text>
+  <text class="ui" x="1648" y="796" text-anchor="end" fill="#14324F" font-size="12">6 分 18 秒</text>
+
+  <line x1="1206" y1="808" x2="1648" y2="808" stroke="#E3EAF1"/>
+  <text class="ui" x="1206" y="828" fill="#14324F" font-size="12" font-weight="700">Token 用量</text>
+  <text class="ui" x="1206" y="848" fill="#5B6F82" font-size="11">图谱抽取</text>
+  <text class="ui" x="1648" y="848" text-anchor="end" fill="#14324F" font-size="11">输入 82,380 · 输出 63,199</text>
+  <text class="ui" x="1206" y="868" fill="#5B6F82" font-size="11">含表格生成累计</text>
+  <text class="ui" x="1648" y="868" text-anchor="end" fill="#14324F" font-size="11">输入 108,793 · 输出 81,573</text>
+  <text class="ui" x="1206" y="888" fill="#5B6F82" font-size="11">费用估算</text>
+  <text class="ui" x="1648" y="888" text-anchor="end" fill="#14324F" font-size="11">$0.00（未填写百万 Token 单价）</text>
+
+  <line x1="1206" y1="900" x2="1648" y2="900" stroke="#E3EAF1"/>
+  <text class="ui" x="1206" y="920" fill="#14324F" font-size="12" font-weight="700">字段缺项自检</text>
+  <text class="ui" x="1206" y="940" fill="#2A7D52" font-size="12">未发现缺项</text>
+  <text class="ui" x="1206" y="958" fill="#5B6F82" font-size="11">合成步骤、测试结果已对齐到样品；</text>
+  <text class="ui" x="1206" y="974" fill="#5B6F82" font-size="11">投影表 10 行均已写出。</text>
+</svg>
