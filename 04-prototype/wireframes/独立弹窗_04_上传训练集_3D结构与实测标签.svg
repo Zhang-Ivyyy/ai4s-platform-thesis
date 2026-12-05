@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="732" viewBox="372 124 856 732">
+  <defs>
+    <style>
+      .t { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f2329; }
+      .m { fill: #6b7280; }
+      .lt { fill: #9aa3b2; }
+      .dis { fill: #9ca3af; }
+      .w { fill: #ffffff; }
+      .a { fill: #3b5bdb; }
+      .ok { fill: #1f9d55; }
+      .warn { fill: #b26a00; }
+      .purp { fill: #6d28d9; }
+      .b { font-weight: 600; }
+      .s9 { font-size: 9.5px; }
+      .s10 { font-size: 10.5px; }
+      .s11 { font-size: 11.5px; }
+      .s12 { font-size: 12.5px; }
+      .s13 { font-size: 13.5px; }
+      .s14 { font-size: 14.5px; }
+      .s16 { font-size: 16.5px; }
+      .s18 { font-size: 18px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .line { stroke: #e5e8ef; stroke-width: 1; }
+      .card { fill: #ffffff; stroke: #e5e8ef; stroke-width: 1; }
+      .card-dis { fill: #f4f5f8; stroke: #e2e5ec; stroke-width: 1; }
+      .soft { fill: #f7f8fb; }
+      .soft2 { fill: #f1f4f9; }
+      .pri { fill: #3b5bdb; }
+      .pri-soft { fill: #eef2ff; stroke: #3b5bdb; stroke-width: 1.2; }
+      .chip { fill: #eef2ff; }
+      .chip-ok { fill: #e8f7ee; }
+      .chip-warn { fill: #fff4e0; }
+      .chip-purp { fill: #f3e8ff; }
+      .chip-gray { fill: #eff1f5; }
+      .chip-dis { fill: #e9ecf2; }
+      .btn { fill: #ffffff; stroke: #d8dde8; stroke-width: 1; }
+      .cb { fill: #ffffff; stroke: #c5cbd8; stroke-width: 1.2; }
+      .cb-on { fill: #3b5bdb; stroke: #3b5bdb; stroke-width: 1.2; }
+      .icon { fill: none; stroke: #5a6475; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-w { fill: none; stroke: #ffffff; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-a { fill: none; stroke: #3b5bdb; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .check { fill: none; stroke: #1f9d55; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+        <filter id="modal-shadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+    <clipPath id="catai-tray-scroll">
+      <rect x="344" y="944" width="1162" height="54"/>
+    </clipPath>
+    <linearGradient id="catai-tray-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f7f8fb" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#f7f8fb" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="catai-nav-all">
+      <rect x="0" y="556" width="232" height="384"/>
+    </clipPath>
+  </defs>
+  <g filter="url(#modal-shadow)">
+    <rect x="400" y="152" width="800" height="676" rx="14" fill="#ffffff" stroke="#dbe1ee" stroke-width="1"/>
+  </g>
+
+  <text x="428" y="188" class="t s16 b">上传训练数据（三维结构 + 实测标签）</text>
+  <rect x="728" y="172" width="124" height="22" rx="11" class="chip"/>
+  <text x="790" y="187" class="t s10 b a mid">训练目标：吸附能</text>
+  <text x="1172" y="188" class="t s18 lt end">×</text>
+  <line x1="400" y1="206" x2="1200" y2="206" class="line"/>
+
+  <!-- 新模型命名 -->
+  <text x="428" y="234" class="t s12 b">1. 新模型名称</text>
+  <rect x="428" y="244" width="744" height="36" rx="8" fill="#ffffff" stroke="#3b5bdb" stroke-width="1.2"/>
+  <text x="442" y="267" class="t s12">Pt-Sn/ZSM-5 吸附能专属模型 v2.1</text>
+
+  <!-- 双栏上传区：左 3D 结构 + 右 实测标签表 -->
+  <text x="428" y="308" class="t s12 b">2. 准备三维结构与实测标签（按 sample_id 自动对齐）</text>
+
+  <!-- 左栏：三维结构集 -->
+  <rect x="428" y="320" width="362" height="176" rx="10" fill="#f8faff" stroke="#c7d2fe" stroke-width="1.2"/>
+  <text x="444" y="344" class="t s12 b a">① 训练用三维结构</text>
+  <rect x="694" y="330" width="82" height="20" rx="10" class="chip-ok"/>
+  <text x="735" y="344" class="t s9 b ok mid">已就绪 64 条</text>
+
+  <rect x="444" y="358" width="330" height="66" rx="8" fill="#ffffff" stroke="#9aa8d6" stroke-dasharray="4,3"/>
+  <text x="609" y="385" class="t s11 b a mid">↑ 拖拽或点击上传结构压缩包</text>
+  <text x="609" y="405" class="t s10 m mid">支持 .zip（内含 CIF / XYZ / POSCAR）或 .lmdb</text>
+
+  <rect x="444" y="434" width="330" height="48" rx="8" fill="#ffffff" stroke="#e5e8ef"/>
+  <circle cx="462" cy="458" r="8" class="chip-ok"/>
+  <path d="M458.5 458 l2.5 2.5 l4.5 -5" class="check"/>
+  <text x="478" y="454" class="t s11 b">pt_sn_train_64.zip</text>
+  <text x="478" y="471" class="t s10 m">已解析 64 个三维构型 · 14.2 MB</text>
+  <text x="762" y="462" class="t s10 a end">重选</text>
+
+  <!-- 右栏：实测标签表 -->
+  <rect x="810" y="320" width="362" height="176" rx="10" fill="#f8faff" stroke="#c7d2fe" stroke-width="1.2"/>
+  <text x="826" y="344" class="t s12 b a">② 实测性质标签表</text>
+  <rect x="1076" y="330" width="82" height="20" rx="10" class="chip-ok"/>
+  <text x="1117" y="344" class="t s9 b ok mid">已解析 64 行</text>
+
+  <rect x="826" y="358" width="330" height="66" rx="8" fill="#ffffff" stroke="#9aa8d6" stroke-dasharray="4,3"/>
+  <text x="991" y="385" class="t s11 b a mid">↑ 拖拽或点击上传标签表格</text>
+  <text x="991" y="405" class="t s10 m mid">支持 CSV / TSV（必含 sample_id 与目标数值列）</text>
+
+  <rect x="826" y="434" width="330" height="48" rx="8" fill="#ffffff" stroke="#e5e8ef"/>
+  <circle cx="844" cy="458" r="8" class="chip-ok"/>
+  <path d="M840.5 458 l2.5 2.5 l4.5 -5" class="check"/>
+  <text x="860" y="454" class="t s11 b">adsorption_labels_64.csv</text>
+  <text x="860" y="471" class="t s10 m">标签列：adsorption_eV（单位 eV）</text>
+  <text x="1144" y="462" class="t s10 a end">重选</text>
+
+  <!-- 3. 样本对齐与划分预览 -->
+  <text x="428" y="524" class="t s12 b">3. 样本 ID 对齐校验与训练配置</text>
+  <rect x="428" y="534" width="744" height="148" rx="10" class="card"/>
+  <rect x="428" y="534" width="744" height="32" rx="10" class="chip-ok"/>
+  <rect x="428" y="554" width="744" height="12" class="chip-ok"/>
+  <text x="444" y="555" class="t s11 b ok">✓ 对齐通过：64 / 64 条三维构型与实测标签完全匹配（0 条孤立样本 · 0 处空值）</text>
+
+  <!-- 预览表前 3 行 -->
+  <text x="446" y="586" class="t s10 b m">sample_id</text>
+  <text x="580" y="586" class="t s10 b m">对应构型文件</text>
+  <text x="790" y="586" class="t s10 b m">原子数</text>
+  <text x="910" y="586" class="t s10 b m">实测吸附能 (eV)</text>
+  <text x="1084" y="586" class="t s10 b m">匹配状态</text>
+  <line x1="428" y1="594" x2="1172" y2="594" class="line"/>
+
+  <text x="446" y="614" class="t s10">train-001</text>
+  <text x="580" y="614" class="t s10 m">pt_sn_si30_01.cif</text>
+  <text x="790" y="614" class="t s10">98</text>
+  <text x="910" y="614" class="t s10 b">-1.44</text>
+  <text x="1084" y="614" class="t s10 ok">✓ 已对齐</text>
+  <line x1="428" y1="622" x2="1172" y2="622" class="line"/>
+
+  <text x="446" y="642" class="t s10">train-002</text>
+  <text x="580" y="642" class="t s10 m">pt_sn_si38_02.cif</text>
+  <text x="790" y="642" class="t s10">98</text>
+  <text x="910" y="642" class="t s10 b">-1.36</text>
+  <text x="1084" y="642" class="t s10 ok">✓ 已对齐</text>
+  <line x1="428" y1="650" x2="1172" y2="650" class="line"/>
+
+  <text x="446" y="670" class="t s10 m">训练划分：五折交叉验证（自动优选知识模块） · 预计耗时约 6 分钟（进入底部异步任务托盘）</text>
+
+  <!-- 存档勾选 -->
+  <rect x="428" y="702" width="16" height="16" rx="4" class="cb-on"/>
+  <path d="M431.5 710 l3 3 l6 -6.5" class="icon-w"/>
+  <text x="454" y="715" class="t s12">训练完成后自动保存至「课题组专属模型仓库」，供后续直接预测复用</text>
+
+  <!-- 弹窗底栏 -->
+  <line x1="400" y1="748" x2="1200" y2="748" class="line"/>
+  <rect x="932" y="768" width="90" height="38" rx="8" class="btn"/>
+  <text x="977" y="792" class="t s12 mid">取消</text>
+  <rect x="1034" y="768" width="138" height="38" rx="8" class="pri"/>
+  <text x="1103" y="792" class="t s12 b w mid">确认并开始训练</text>
+</svg>

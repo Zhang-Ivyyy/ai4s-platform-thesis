@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <style>
+      .t { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f2329; }
+      .m { fill: #6b7280; }
+      .lt { fill: #9aa3b2; }
+      .dis { fill: #9ca3af; }
+      .w { fill: #ffffff; }
+      .a { fill: #3b5bdb; }
+      .ok { fill: #1f9d55; }
+      .warn { fill: #b26a00; }
+      .purp { fill: #6d28d9; }
+      .b { font-weight: 600; }
+      .s9 { font-size: 9.5px; }
+      .s10 { font-size: 10.5px; }
+      .s11 { font-size: 11.5px; }
+      .s12 { font-size: 12.5px; }
+      .s13 { font-size: 13.5px; }
+      .s14 { font-size: 14.5px; }
+      .s16 { font-size: 16.5px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .line { stroke: #e5e8ef; stroke-width: 1; }
+      .card { fill: #ffffff; stroke: #e2e7f0; stroke-width: 1; }
+      .stage { fill: #ffffff; stroke: #dbe2ef; stroke-width: 1.1; }
+      .card-dis { fill: #f4f5f8; stroke: #e2e5ec; stroke-width: 1; }
+      .soft { fill: #f7f8fb; }
+      .soft2 { fill: #f1f4f9; }
+      .wsbg { fill: #f3f5fa; }
+      .pri { fill: #3b5bdb; }
+      .pri-soft { fill: #eef2ff; stroke: #c7d2fe; stroke-width: 1; }
+      .pri-act { fill: #eef2ff; stroke: #3b5bdb; stroke-width: 1.3; }
+      .chip { fill: #eef2ff; }
+      .chip-ok { fill: #e8f7ee; }
+      .chip-warn { fill: #fff4e0; }
+      .chip-purp { fill: #f3e8ff; }
+      .chip-gray { fill: #eff1f5; }
+      .chip-dis { fill: #e5e8f0; }
+      .btn { fill: #ffffff; stroke: #d8dde8; stroke-width: 1; }
+      .btn-dis { fill: #e5e8f0; stroke: #dbe0eb; stroke-width: 1; }
+      .cb { fill: #ffffff; stroke: #c5cbd8; stroke-width: 1.2; }
+      .cb-on { fill: #3b5bdb; stroke: #3b5bdb; stroke-width: 1.2; }
+      .icon { fill: none; stroke: #5a6475; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-w { fill: none; stroke: #ffffff; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-a { fill: none; stroke: #3b5bdb; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .check { fill: none; stroke: #1f9d55; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .warn-bar { fill: #fff4e0; stroke: #fcd9a0; stroke-width: 1; }
+      .ok-bar { fill: #e8f7ee; stroke: #b7e4c7; stroke-width: 1; }
+      .pend-bar { fill: #f7f8fb; stroke: #e5e8ef; stroke-width: 1; }
+    </style>
+    <filter id="drop" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="1600" height="900" class="wsbg"/>
+  <rect x="0" y="0" width="1600" height="54" fill="#ffffff"/><line x1="0" y1="54" x2="1600" y2="54" class="line"/>
+  <text x="24" y="34" class="t s16 b">CATDA 输出模式自适应对比（所选即所得 · 同步联动下游流转禁用逻辑）</text>
+  <rect x="1410" y="14" width="166" height="26" rx="13" class="pri-soft"/><text x="1493" y="31" class="t s11 b a mid">对应 readme.md 模式规范</text>
+
+  <!-- Left Half: 模式 = 仅宽表 -->
+  <rect x="24" y="74" width="764" height="802" rx="14" class="stage"/>
+  <rect x="44" y="94" width="724" height="44" rx="10" class="soft" stroke="#e2e7f0"/>
+  <text x="60" y="121" class="t s13 b">视图 A：模式切换为「仅宽表」</text>
+  <rect x="276" y="104" width="96" height="24" rx="12" class="pri"/><text x="324" y="120" class="t s11 b w mid">模式：仅宽表</text>
+  <text x="752" y="120" class="t s10 m end">隐藏图谱，自动拉长表格同屏展示 10+ 条</text>
+
+  <rect x="44" y="152" width="724" height="534" rx="10" class="card"/>
+  <rect x="45" y="153" width="722" height="32" class="soft"/>
+  <text x="60" y="173" class="t s10 b m">样品（文献出处）</text><text x="310" y="173" class="t s10 b m">体系</text><text x="450" y="173" class="t s10 b m">Si/Al</text><text x="520" y="173" class="t s10 b m">BET</text><text x="590" y="173" class="t s10 b m">EB 转化</text><text x="680" y="173" class="t s10 b m">积碳速率</text>
+  <rect x="45" y="186" width="722" height="44" fill="#f2f5ff"/>
+  <text x="60" y="212" class="t s11 b a">E-1 · CN102039159A 实施例 4 (p.6)</text><text x="310" y="212" class="t s11">Pt-Sn/ZSM-5</text><text x="450" y="212" class="t s11">30</text><text x="520" y="212" class="t s11">345</text><text x="590" y="212" class="t s11 b">85.1%</text><text x="680" y="212" class="t s11 b ok">0.72</text>
+  <line x1="45" y1="230" x2="767" y2="230" class="line"/>
+  <text x="60" y="256" class="t s11 ">PS-30 · Li Y. (Appl. Catal. A, 2025)</text><text x="310" y="256" class="t s11">Pt-Sn/ZSM-5</text><text x="450" y="256" class="t s11">30</text><text x="520" y="256" class="t s11">352</text><text x="590" y="256" class="t s11 b">85.1%</text><text x="680" y="256" class="t s11 b ok">0.80</text>
+  <line x1="45" y1="274" x2="767" y2="274" class="line"/>
+  <text x="60" y="300" class="t s11 ">E-2 · CN102039159A 实施例 5 (p.7)</text><text x="310" y="300" class="t s11">Pt-Sn/ZSM-5</text><text x="450" y="300" class="t s11">38</text><text x="520" y="300" class="t s11">338</text><text x="590" y="300" class="t s11 b">84.0%</text><text x="680" y="300" class="t s11 b ">0.86</text>
+  <line x1="45" y1="318" x2="767" y2="318" class="line"/>
+  <text x="60" y="344" class="t s11 ">W-2 · Wang J. (J. Catal., 2021 表 2)</text><text x="310" y="344" class="t s11">Pt-Sn/HZSM-5</text><text x="450" y="344" class="t s11">38</text><text x="520" y="344" class="t s11">330</text><text x="590" y="344" class="t s11 b">82.4%</text><text x="680" y="344" class="t s11 b ">0.91</text>
+  <line x1="45" y1="362" x2="767" y2="362" class="line"/>
+  <text x="60" y="388" class="t s11 ">P-30 · Li Y. (Appl. Catal. A, 2025)</text><text x="310" y="388" class="t s11">Pt/ZSM-5 (无Sn)</text><text x="450" y="388" class="t s11">30</text><text x="520" y="388" class="t s11">360</text><text x="590" y="388" class="t s11 b">82.0%</text><text x="680" y="388" class="t s11 b warn">1.28</text>
+  <line x1="45" y1="406" x2="767" y2="406" class="line"/>
+  <text x="60" y="432" class="t s11 ">W-1 · Wang J. (J. Catal., 2021 表 2)</text><text x="310" y="432" class="t s11">Pt/HZSM-5 (无Sn)</text><text x="450" y="432" class="t s11">25</text><text x="520" y="432" class="t s11">318</text><text x="590" y="432" class="t s11 b">79.1%</text><text x="680" y="432" class="t s11 b warn">1.45</text>
+  <line x1="45" y1="450" x2="767" y2="450" class="line"/>
+  <text x="60" y="476" class="t s11 ">E-3 · CN102039159A 实施例 6 (p.8)</text><text x="310" y="476" class="t s11">Pt-Sn/ZSM-5</text><text x="450" y="476" class="t s11">45</text><text x="520" y="476" class="t s11">341</text><text x="590" y="476" class="t s11 b">81.6%</text><text x="680" y="476" class="t s11 b ok">0.83</text>
+  <line x1="45" y1="494" x2="767" y2="494" class="line"/>
+  <text x="60" y="520" class="t s11 ">E-4 · CN102039159A 实施例 7 (p.8)</text><text x="310" y="520" class="t s11">Pt-Sn/ZSM-5</text><text x="450" y="520" class="t s11">25</text><text x="520" y="520" class="t s11">329</text><text x="590" y="520" class="t s11 b">83.4%</text><text x="680" y="520" class="t s11 b ">1.09</text>
+  <line x1="45" y1="538" x2="767" y2="538" class="line"/>
+  <text x="60" y="564" class="t s11 ">PS-40 · Li Y. (Appl. Catal. A, 2025)</text><text x="310" y="564" class="t s11">Pt-Sn/ZSM-5</text><text x="450" y="564" class="t s11">40</text><text x="520" y="564" class="t s11">348</text><text x="590" y="564" class="t s11 b">83.5%</text><text x="680" y="564" class="t s11 b ok">0.78</text>
+  <line x1="45" y1="582" x2="767" y2="582" class="line"/>
+  <text x="60" y="608" class="t s11 ">PS-50 · Li Y. (Appl. Catal. A, 2025)</text><text x="310" y="608" class="t s11">Pt-Sn/ZSM-5</text><text x="450" y="608" class="t s11">50</text><text x="520" y="608" class="t s11">356</text><text x="590" y="608" class="t s11 b">80.2%</text><text x="680" y="608" class="t s11 b ok">0.74</text>
+  <line x1="45" y1="626" x2="767" y2="626" class="line"/>
+  <rect x="44" y="700" width="724" height="36" rx="8" class="ok-bar"/><text x="60" y="722" class="t s11 b ok">✓ 数据核验通过：共提取 12 条样品（7 项指标完整）</text>
+  <rect x="44" y="750" width="352" height="106" rx="10" class="card-dis"/>
+  <text x="60" y="778" class="t s12 b dis">① 写入知识图谱（仅宽表模式下自动置灰）</text>
+  <text x="60" y="800" class="t s10 dis">未生成关系图谱，不可同步至 CatGraph</text>
+  <rect x="250" y="816" width="130" height="26" rx="6" class="btn-dis"/><text x="315" y="833" class="t s10 b lt mid">同步至 CatGraph</text>
+  <rect x="414" y="750" width="354" height="106" rx="10" fill="#f3fbf6" stroke="#b7e4c7"/>
+  <text x="430" y="778" class="t s12 b">② 发给 CatAI 建模（可用）</text>
+  <text x="430" y="800" class="t s10 m">将 12 条宽表配方送入文件模块参考</text>
+  <rect x="614" y="816" width="138" height="26" rx="6" class="pri"/><text x="683" y="833" class="t s10 b w mid">发送至文件模块 / CatAI →</text>
+
+  <!-- Right Half: 模式 = 仅图谱 -->
+  <rect x="812" y="74" width="764" height="802" rx="14" class="stage"/>
+  <rect x="832" y="94" width="724" height="44" rx="10" class="soft" stroke="#e2e7f0"/>
+  <text x="848" y="121" class="t s13 b">视图 B：模式切换为「仅图谱」</text>
+  <rect x="1064" y="104" width="96" height="24" rx="12" class="pri"/><text x="1112" y="120" class="t s11 b w mid">模式：仅图谱</text>
+  <text x="1540" y="120" class="t s10 m end">隐藏宽表，放大图谱画布与原文证据区</text>
+
+  <rect x="832" y="152" width="724" height="330" rx="10" fill="#fbfcff" stroke="#e2e7f0"/>
+  <line x1="1040" y1="242" x2="1194" y2="318" stroke="#f59e0b" stroke-width="2.2"/>
+  <line x1="1348" y1="242" x2="1194" y2="318" stroke="#10b981" stroke-width="2.2"/>
+  <line x1="1040" y1="394" x2="1194" y2="318" stroke="#8b5cf6" stroke-width="2.2"/>
+  <line x1="1348" y1="394" x2="1194" y2="318" stroke="#3b5bdb" stroke-width="2.2"/>
+  <rect x="880" y="206" width="190" height="62" rx="28" fill="#fffaf0" stroke="#f59e0b" stroke-width="1.6"/><text x="975" y="232" class="t s12 b mid" fill="#92400e">顺序浸渍 · Sn 助剂</text><text x="975" y="252" class="t s11 mid" fill="#b45309">550 °C 焙烧 4 h</text>
+  <rect x="1318" y="206" width="190" height="62" rx="28" fill="#f0fdf4" stroke="#10b981" stroke-width="1.6"/><text x="1413" y="232" class="t s12 b mid" fill="#166534">测试条件</text><text x="1413" y="252" class="t s11 mid" fill="#15803d">375 °C · 1.0 MPa · 空速 2.0</text>
+  <rect x="880" y="366" width="190" height="62" rx="28" fill="#faf5ff" stroke="#8b5cf6" stroke-width="1.6"/><text x="975" y="392" class="t s12 b mid" fill="#5b21b6">结构表征</text><text x="975" y="412" class="t s11 mid" fill="#6d28d9">BET 345 · Pt-Sn 合金相</text>
+  <rect x="1318" y="366" width="190" height="62" rx="28" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.6"/><text x="1413" y="392" class="t s12 b mid" fill="#1e3a8a">催化性能</text><text x="1413" y="412" class="t s11 mid" fill="#3b5bdb">转化 85.1% · 积碳 0.72</text>
+  <circle cx="1194" cy="318" r="50" fill="#eef2ff" stroke="#3b5bdb" stroke-width="2.5"/><text x="1194" y="314" class="t s14 b a mid">样品 E-1</text><text x="1194" y="334" class="t s11 m mid">Pt-Sn/ZSM-5</text>
+
+  <rect x="832" y="496" width="724" height="190" rx="10" class="card"/>
+  <text x="852" y="524" class="t s12 b">原文证据溯源（48 实体 · 76 关系 · 3 篇跨文献印证）</text>
+  <rect x="852" y="540" width="684" height="84" rx="8" class="soft" stroke="#e5e8ef"/>
+  <text x="868" y="566" class="t s12">“将 Pt、Sn 依次浸渍于 HZSM-5（硅铝比 30），550 °C 焙烧 4 h 得催化剂 E-1；在 375 °C 下</text>
+  <text x="868" y="588" class="t s12">EB 转化率 85.1%，PX 选择性 81.4%，积碳速率低至 0.72 wt%/h。” —— CN102039159A 原文第 6 页</text>
+  <rect x="852" y="636" width="684" height="34" rx="7" class="ok-bar"/><text x="868" y="657" class="t s11 b ok">✓ 跨篇印证：与 Li (2025) 降积碳趋势一致（Sn 助剂降低积碳 ~35%）</text>
+
+  <rect x="832" y="700" width="724" height="36" rx="8" class="ok-bar"/><text x="848" y="722" class="t s11 b ok">✓ 图谱实体与关系核验通过：48 实体均绑定原文页码</text>
+  <rect x="832" y="750" width="354" height="106" rx="10" fill="#fffaf0" stroke="#fcd9a0"/>
+  <text x="848" y="778" class="t s12 b">① 写入知识图谱（可用）</text>
+  <text x="848" y="800" class="t s10 m">同步 48 实体与 76 关系至 CatGraph</text>
+  <rect x="1040" y="816" width="130" height="26" rx="6" class="pri"/><text x="1105" y="833" class="t s10 b w mid">同步至 CatGraph</text>
+  <rect x="1202" y="750" width="354" height="106" rx="10" class="card-dis"/>
+  <text x="1218" y="778" class="t s12 b dis">② 发给 CatAI 建模（仅图谱模式下自动置灰）</text>
+  <text x="1218" y="800" class="t s10 dis">未生成样品宽表，不可送入文件模块</text>
+  <rect x="1402" y="816" width="138" height="26" rx="6" class="btn-dis"/><text x="1471" y="833" class="t s10 b lt mid">发送至文件模块 / CatAI →</text>
+</svg>

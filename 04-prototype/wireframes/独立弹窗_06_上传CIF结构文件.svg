@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="688" viewBox="392 140 816 688">
+  <defs>
+    <style>
+      .t { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f2329; }
+      .m { fill: #6b7280; }
+      .lt { fill: #9aa3b2; }
+      .dis { fill: #9ca3af; }
+      .w { fill: #ffffff; }
+      .a { fill: #3b5bdb; }
+      .ok { fill: #1f9d55; }
+      .warn { fill: #b26a00; }
+      .purp { fill: #6d28d9; }
+      .b { font-weight: 600; }
+      .s9 { font-size: 9.5px; }
+      .s10 { font-size: 10.5px; }
+      .s11 { font-size: 11.5px; }
+      .s12 { font-size: 12.5px; }
+      .s13 { font-size: 13.5px; }
+      .s14 { font-size: 14.5px; }
+      .s16 { font-size: 16.5px; }
+      .s18 { font-size: 18px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .line { stroke: #e5e8ef; stroke-width: 1; }
+      .card { fill: #ffffff; stroke: #e5e8ef; stroke-width: 1; }
+      .card-dis { fill: #f4f5f8; stroke: #e2e5ec; stroke-width: 1; }
+      .soft { fill: #f7f8fb; }
+      .soft2 { fill: #f1f4f9; }
+      .pri { fill: #3b5bdb; }
+      .pri-soft { fill: #eef2ff; stroke: #3b5bdb; stroke-width: 1.2; }
+      .chip { fill: #eef2ff; }
+      .chip-ok { fill: #e8f7ee; }
+      .chip-warn { fill: #fff4e0; }
+      .chip-purp { fill: #f3e8ff; }
+      .chip-gray { fill: #eff1f5; }
+      .chip-dis { fill: #e9ecf2; }
+      .btn { fill: #ffffff; stroke: #d8dde8; stroke-width: 1; }
+      .cb { fill: #ffffff; stroke: #c5cbd8; stroke-width: 1.2; }
+      .cb-on { fill: #3b5bdb; stroke: #3b5bdb; stroke-width: 1.2; }
+      .icon { fill: none; stroke: #5a6475; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-w { fill: none; stroke: #ffffff; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-a { fill: none; stroke: #3b5bdb; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .check { fill: none; stroke: #1f9d55; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+        <filter id="modal-shadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+    <clipPath id="catai-tray-scroll">
+      <rect x="344" y="944" width="1162" height="54"/>
+    </clipPath>
+    <linearGradient id="catai-tray-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f7f8fb" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#f7f8fb" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="catai-nav-all">
+      <rect x="0" y="556" width="232" height="384"/>
+    </clipPath>
+  </defs>
+  <g filter="url(#modal-shadow)">
+    <rect x="420" y="168" width="760" height="632" rx="14" fill="#ffffff" stroke="#dbe1ee" stroke-width="1"/>
+  </g>
+
+  <text x="448" y="204" class="t s16 b">上传三维结构文件（CIF / XYZ / POSCAR）</text>
+  <text x="1152" y="204" class="t s18 lt end">×</text>
+  <line x1="420" y1="222" x2="1180" y2="222" class="line"/>
+
+  <!-- 拖拽上传框 -->
+  <rect x="448" y="240" width="704" height="120" rx="10" fill="#f7f9ff" stroke="#3b5bdb" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <circle cx="800" cy="276" r="18" class="chip"/>
+  <path d="M800 284 v-14 M794 275 l6 -6 l6 6" class="icon-a"/>
+  <text x="800" y="314" class="t s13 b a mid">拖拽结构文件到此处，或点击选择本地文件</text>
+  <text x="800" y="336" class="t s11 m mid">支持 .cif、.xyz、POSCAR / CONTCAR 及包含上述文件的 .zip 压缩包（单次 ≤ 25 MB）</text>
+
+  <!-- 已上传文件解析队列 -->
+  <text x="448" y="388" class="t s12 b">已上传并完成预解析（4 个文件 · 3 通过 / 1 需修正）</text>
+  <text x="1152" y="388" class="t s11 a end">清空列表</text>
+
+  <rect x="448" y="400" width="704" height="236" rx="10" class="card"/>
+  <rect x="448" y="400" width="704" height="30" rx="10" fill="#f4f6fb"/>
+  <rect x="448" y="420" width="704" height="10" fill="#f4f6fb"/>
+  <line x1="448" y1="430" x2="1152" y2="430" class="line"/>
+
+  <text x="464" y="419" class="t s10 b m">文件名</text>
+  <text x="690" y="419" class="t s10 b m mid">格式</text>
+  <text x="760" y="419" class="t s10 b m mid">原子数</text>
+  <text x="860" y="419" class="t s10 b m mid">晶胞信息</text>
+  <text x="1008" y="419" class="t s10 b m mid">结构预检</text>
+  <text x="1116" y="419" class="t s10 b m mid">操作</text>
+
+  <!-- 文件行 1 -->
+  <text x="464" y="458" class="t s11 b">PtSn_ZSM5_Si30.cif</text>
+  <rect x="672" y="445" width="36" height="18" rx="6" class="chip"/><text x="690" y="458" class="t s9 a mid">CIF</text>
+  <text x="760" y="458" class="t s11 mid">98</text>
+  <text x="860" y="458" class="t s10 m mid">20.1×19.9×13.4 Å</text>
+  <rect x="962" y="445" width="92" height="18" rx="9" class="chip-ok"/><text x="1008" y="458" class="t s9 ok mid">✓ 校验通过</text>
+  <text x="1116" y="458" class="t s10 lt mid">移除</text>
+  <line x1="448" y1="474" x2="1152" y2="474" class="line"/>
+
+  <!-- 文件行 2 -->
+  <text x="464" y="502" class="t s11 b">PtSn_ZSM5_Si38.cif</text>
+  <rect x="672" y="489" width="36" height="18" rx="6" class="chip"/><text x="690" y="502" class="t s9 a mid">CIF</text>
+  <text x="760" y="502" class="t s11 mid">98</text>
+  <text x="860" y="502" class="t s10 m mid">20.1×19.9×13.4 Å</text>
+  <rect x="962" y="489" width="92" height="18" rx="9" class="chip-ok"/><text x="1008" y="502" class="t s9 ok mid">✓ 校验通过</text>
+  <text x="1116" y="502" class="t s10 lt mid">移除</text>
+  <line x1="448" y1="518" x2="1152" y2="518" class="line"/>
+
+  <!-- 文件行 3 -->
+  <text x="464" y="546" class="t s11 b">PtGa_HZSM5_opt.vasp</text>
+  <rect x="664" y="533" width="52" height="18" rx="6" class="chip-purp"/><text x="690" y="546" class="t s9 purp mid">POSCAR</text>
+  <text x="760" y="546" class="t s11 mid">98</text>
+  <text x="860" y="546" class="t s10 m mid">20.0×19.9×13.4 Å</text>
+  <rect x="962" y="533" width="92" height="18" rx="9" class="chip-ok"/><text x="1008" y="546" class="t s9 ok mid">✓ 校验通过</text>
+  <text x="1116" y="546" class="t s10 lt mid">移除</text>
+  <line x1="448" y1="562" x2="1152" y2="562" class="line"/>
+
+  <!-- 文件行 4（演示异常拦截：XYZ 缺少晶胞） -->
+  <rect x="449" y="563" width="702" height="46" fill="#fffaf3"/>
+  <text x="464" y="590" class="t s11 warn">cluster_raw.xyz</text>
+  <rect x="672" y="577" width="36" height="18" rx="6" class="chip-warn"/><text x="690" y="590" class="t s9 warn mid">XYZ</text>
+  <text x="760" y="590" class="t s11 warn mid">24</text>
+  <text x="860" y="590" class="t s10 warn mid">缺少晶胞参数</text>
+  <rect x="954" y="577" width="108" height="18" rx="9" class="chip-warn"/><text x="1008" y="590" class="t s9 warn mid">! 需补充晶胞</text>
+  <text x="1116" y="590" class="t s10 a mid">移除</text>
+  <line x1="448" y1="609" x2="1152" y2="609" class="line"/>
+
+  <text x="800" y="627" class="t s10 m mid">仅校验通过的 3 个构型将被导入预测队列，异常文件会自动跳过</text>
+
+  <!-- 归档勾选 -->
+  <rect x="448" y="660" width="16" height="16" rx="4" class="cb-on"/>
+  <path d="M451.5 668 l3 3 l6 -6.5" class="icon-w"/>
+  <text x="474" y="673" class="t s12">自动转换并归档至本课题结构库（LMDB），方便后续直接复用</text>
+
+  <!-- 弹窗底栏 -->
+  <line x1="420" y1="718" x2="1180" y2="718" class="line"/>
+  <rect x="920" y="738" width="90" height="38" rx="8" class="btn"/>
+  <text x="965" y="762" class="t s12 mid">取消</text>
+  <rect x="1022" y="738" width="130" height="38" rx="8" class="pri"/>
+  <text x="1087" y="762" class="t s12 b w mid">导入有效构型 (3)</text>
+</svg>

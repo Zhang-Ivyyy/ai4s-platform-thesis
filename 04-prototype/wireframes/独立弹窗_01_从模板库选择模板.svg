@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="836" height="692" viewBox="382 142 836 692">
+  <defs>
+    <style>
+      .t { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f2329; }
+      .m { fill: #6b7280; }
+      .lt { fill: #9aa3b2; }
+      .w { fill: #ffffff; }
+      .a { fill: #3b5bdb; }
+      .ok { fill: #1f9d55; }
+      .warn { fill: #b26a00; }
+      .purp { fill: #6d28d9; }
+      .b { font-weight: 600; }
+      .s9 { font-size: 9.5px; }
+      .s10 { font-size: 10.5px; }
+      .s11 { font-size: 11.5px; }
+      .s12 { font-size: 12.5px; }
+      .s13 { font-size: 13.5px; }
+      .s14 { font-size: 14.5px; }
+      .s16 { font-size: 16.5px; }
+      .s18 { font-size: 18px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .line { stroke: #e5e8ef; stroke-width: 1; }
+      .line-d { stroke: #d3d9e6; stroke-width: 1; }
+      .card { fill: #ffffff; stroke: #e5e8ef; stroke-width: 1; }
+      .soft { fill: #f7f8fb; }
+      .soft2 { fill: #f1f4f9; }
+      .pri { fill: #3b5bdb; }
+      .pri-soft { fill: #eef2ff; stroke: #c7d2fe; stroke-width: 1; }
+      .chip { fill: #eef2ff; }
+      .chip-ok { fill: #e8f7ee; }
+      .chip-warn { fill: #fff4e0; }
+      .chip-purp { fill: #f3e8ff; }
+      .chip-gray { fill: #eff1f5; }
+      .btn { fill: #ffffff; stroke: #d8dde8; stroke-width: 1; }
+      .cb { fill: #ffffff; stroke: #c5cbd8; stroke-width: 1.2; }
+      .cb-on { fill: #3b5bdb; stroke: #3b5bdb; stroke-width: 1.2; }
+      .icon { fill: none; stroke: #5a6475; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-w { fill: none; stroke: #ffffff; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-a { fill: none; stroke: #3b5bdb; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .check { fill: none; stroke: #1f9d55; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <filter id="s2-shadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <clipPath id="s2-tray-scroll">
+      <rect x="344" y="944" width="1162" height="54"/>
+    </clipPath>
+    <linearGradient id="s2-tray-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f7f8fb" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#f7f8fb" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="s2-nav-all">
+      <rect x="0" y="556" width="232" height="384"/>
+    </clipPath>
+  </defs>
+  <!-- 弹窗主体：从模板库选择抽取模板（780×620，居中） -->
+  <g filter="url(#s2-shadow)">
+    <rect x="410" y="170" width="780" height="636" rx="14" fill="#ffffff" stroke="#dbe1ee" stroke-width="1"/>
+  </g>
+
+  <!-- 弹窗顶栏 -->
+  <text x="438" y="206" class="t s16 b">从模板库选择抽取模板</text>
+  <text x="1162" y="206" class="t s18 lt end">×</text>
+  <line x1="410" y1="224" x2="1190" y2="224" class="line"/>
+
+  <!-- 搜索与分类筛选 -->
+  <rect x="438" y="240" width="300" height="34" rx="8" fill="#ffffff" stroke="#d8dde8"/>
+  <circle cx="456" cy="256" r="5" class="icon"/>
+  <path d="M460 260 l3.5 3.5" class="icon"/>
+  <text x="472" y="261" class="t s11 lt">搜索模板名称或字段（如 硅铝比、积碳…）</text>
+
+  <rect x="752" y="240" width="410" height="34" rx="8" class="soft2"/>
+  <rect x="755" y="243" width="84" height="28" rx="6" fill="#ffffff"/>
+  <text x="797" y="261" class="t s11 b a mid">全部 (6)</text>
+  <text x="886" y="261" class="t s11 m mid">沸石催化 (3)</text>
+  <text x="984" y="261" class="t s11 m mid">电催化 (2)</text>
+  <text x="1096" y="261" class="t s11 m mid">我的模板 (1)</text>
+
+  <!-- 模板选项 1（已选中） -->
+  <rect x="438" y="290" width="724" height="96" rx="10" fill="#f5f8ff" stroke="#3b5bdb" stroke-width="1.5"/>
+  <circle cx="460" cy="316" r="7" fill="#ffffff" stroke="#3b5bdb" stroke-width="2"/>
+  <circle cx="460" cy="316" r="3.5" class="pri"/>
+  <text x="478" y="320" class="t s13 b a">PX 异构化与积碳模板</text>
+  <rect x="620" y="306" width="58" height="18" rx="9" class="chip"/>
+  <text x="649" y="319" class="t s9 b a mid">系统推荐</text>
+  <rect x="686" y="306" width="38" height="18" rx="9" class="chip-ok"/>
+  <text x="705" y="319" class="t s9 b ok mid">7 列</text>
+  <text x="1144" y="320" class="t s10 m end">沸石催化 · 已复用 14 次</text>
+  <text x="478" y="340" class="t s11 m">适用于二甲苯异构化、沸石积碳与失活文献的批量数据抽取。</text>
+  <!-- 字段胶囊 -->
+  <rect x="478" y="352" width="52" height="22" rx="6" fill="#ffffff" stroke="#c7d2fe"/><text x="504" y="367" class="t s10 a mid">样品</text>
+  <rect x="536" y="352" width="76" height="22" rx="6" fill="#ffffff" stroke="#c7d2fe"/><text x="574" y="367" class="t s10 a mid">催化剂体系</text>
+  <rect x="618" y="352" width="54" height="22" rx="6" fill="#ffffff" stroke="#c7d2fe"/><text x="645" y="367" class="t s10 a mid">硅铝比</text>
+  <rect x="678" y="352" width="80" height="22" rx="6" fill="#ffffff" stroke="#c7d2fe"/><text x="718" y="367" class="t s10 a mid">BET (m²/g)</text>
+  <rect x="764" y="352" width="84" height="22" rx="6" fill="#ffffff" stroke="#c7d2fe"/><text x="806" y="367" class="t s10 a mid">EB 转化 (%)</text>
+  <rect x="854" y="352" width="94" height="22" rx="6" fill="#ffffff" stroke="#c7d2fe"/><text x="901" y="367" class="t s10 a mid">PX 选择性 (%)</text>
+  <rect x="954" y="352" width="106" height="22" rx="6" fill="#ffffff" stroke="#c7d2fe"/><text x="1007" y="367" class="t s10 a mid">积碳速率 (wt%/h)</text>
+
+  <!-- 模板选项 2 -->
+  <rect x="438" y="398" width="724" height="92" rx="10" class="card"/>
+  <circle cx="460" cy="424" r="7" fill="#ffffff" stroke="#c5cbd8" stroke-width="1.5"/>
+  <text x="478" y="428" class="t s13 b">分子筛酸性与失活动力学模板</text>
+  <rect x="664" y="414" width="58" height="18" rx="9" class="chip-gray"/>
+  <text x="693" y="427" class="t s9 m mid">团队共享</text>
+  <rect x="730" y="414" width="38" height="18" rx="9" class="chip-gray"/>
+  <text x="749" y="427" class="t s9 m mid">6 列</text>
+  <text x="1144" y="428" class="t s10 lt end">沸石催化 · 已复用 8 次</text>
+  <text x="478" y="447" class="t s11 m">侧重 B/L 酸量、微孔容积、失活速率常数与再生恢复率对比。</text>
+  <rect x="478" y="458" width="78" height="20" rx="5" class="soft2"/><text x="517" y="472" class="t s10 m mid">分子筛类型</text>
+  <rect x="562" y="458" width="72" height="20" rx="5" class="soft2"/><text x="598" y="472" class="t s10 m mid">B/L 酸比</text>
+  <rect x="640" y="458" width="88" height="20" rx="5" class="soft2"/><text x="684" y="472" class="t s10 m mid">微孔容积</text>
+  <rect x="734" y="458" width="84" height="20" rx="5" class="soft2"/><text x="776" y="472" class="t s10 m mid">初始转化率</text>
+  <rect x="824" y="458" width="90" height="20" rx="5" class="soft2"/><text x="869" y="472" class="t s10 m mid">失活常数 kd</text>
+  <rect x="920" y="458" width="82" height="20" rx="5" class="soft2"/><text x="961" y="472" class="t s10 m mid">再生恢复率</text>
+
+  <!-- 模板选项 3 -->
+  <rect x="438" y="502" width="724" height="92" rx="10" class="card"/>
+  <circle cx="460" cy="528" r="7" fill="#ffffff" stroke="#c5cbd8" stroke-width="1.5"/>
+  <text x="478" y="532" class="t s13 b">甲烷氧化偶联（OCM）催化模板</text>
+  <rect x="680" y="518" width="58" height="18" rx="9" class="chip-gray"/>
+  <text x="709" y="531" class="t s9 m mid">系统预置</text>
+  <rect x="746" y="518" width="38" height="18" rx="9" class="chip-gray"/>
+  <text x="765" y="531" class="t s9 m mid">8 列</text>
+  <text x="1144" y="532" class="t s10 lt end">通用催化 · 已复用 21 次</text>
+  <text x="478" y="551" class="t s11 m">适用于 OCM 反应温度、CH₄ 转化率、C₂ 选择性与收率等标准指标。</text>
+  <rect x="478" y="562" width="62" height="20" rx="5" class="soft2"/><text x="509" y="576" class="t s10 m mid">催化剂</text>
+  <rect x="546" y="562" width="70" height="20" rx="5" class="soft2"/><text x="581" y="576" class="t s10 m mid">反应温度</text>
+  <rect x="622" y="562" width="76" height="20" rx="5" class="soft2"/><text x="660" y="576" class="t s10 m mid">CH₄/O₂ 比</text>
+  <rect x="704" y="562" width="82" height="20" rx="5" class="soft2"/><text x="745" y="576" class="t s10 m mid">CH₄ 转化率</text>
+  <rect x="792" y="562" width="76" height="20" rx="5" class="soft2"/><text x="830" y="576" class="t s10 m mid">C₂ 选择性</text>
+  <rect x="874" y="562" width="66" height="20" rx="5" class="soft2"/><text x="907" y="576" class="t s10 m mid">C₂ 收率</text>
+  <rect x="946" y="562" width="54" height="20" rx="5" class="soft2"/><text x="973" y="576" class="t s10 m mid">+2 列</text>
+
+  <!-- 模板选项 4（我的自定义模板） -->
+  <rect x="438" y="606" width="724" height="92" rx="10" class="card"/>
+  <circle cx="460" cy="632" r="7" fill="#ffffff" stroke="#c5cbd8" stroke-width="1.5"/>
+  <text x="478" y="636" class="t s13 b">Pt-Sn 积碳扩展模板（含孔容与寿命）</text>
+  <rect x="716" y="622" width="58" height="18" rx="9" class="chip-warn"/>
+  <text x="745" y="635" class="t s9 warn mid">我的模板</text>
+  <rect x="782" y="622" width="38" height="18" rx="9" class="chip-gray"/>
+  <text x="801" y="635" class="t s9 m mid">9 列</text>
+  <text x="1144" y="636" class="t s10 lt end">张工创建 · 3 天前</text>
+  <text x="478" y="655" class="t s11 m">在 PX 异构化模板基础上补充孔容与长周期运行寿命，适合工业稳定性评估。</text>
+  <rect x="478" y="666" width="52" height="20" rx="5" class="soft2"/><text x="504" y="680" class="t s10 m mid">样品</text>
+  <rect x="536" y="666" width="60" height="20" rx="5" class="soft2"/><text x="566" y="680" class="t s10 m mid">硅铝比</text>
+  <rect x="602" y="666" width="56" height="20" rx="5" class="soft2"/><text x="630" y="680" class="t s10 m mid">BET</text>
+  <rect x="664" y="666" width="60" height="20" rx="5" class="soft2"/><text x="694" y="680" class="t s10 m mid">孔容</text>
+  <rect x="730" y="666" width="72" height="20" rx="5" class="soft2"/><text x="766" y="680" class="t s10 m mid">EB 转化</text>
+  <rect x="808" y="666" width="80" height="20" rx="5" class="soft2"/><text x="848" y="680" class="t s10 m mid">PX 选择性</text>
+  <rect x="894" y="666" width="88" height="20" rx="5" class="soft2"/><text x="938" y="680" class="t s10 m mid">运行寿命 (h)</text>
+  <rect x="988" y="666" width="52" height="20" rx="5" class="soft2"/><text x="1014" y="680" class="t s10 m mid">+2 列</text>
+
+  <!-- 弹窗底栏 -->
+  <line x1="410" y1="734" x2="1190" y2="734" class="line"/>
+  <text x="438" y="772" class="t s11 b a">+ 没找到合适的？新建自定义字段模板 →</text>
+
+  <rect x="944" y="750" width="90" height="36" rx="8" class="btn"/>
+  <text x="989" y="773" class="t s12 mid">取消</text>
+
+  <rect x="1046" y="750" width="116" height="36" rx="8" class="pri"/>
+  <text x="1104" y="773" class="t s12 b w mid">应用所选模板</text>
+</svg>

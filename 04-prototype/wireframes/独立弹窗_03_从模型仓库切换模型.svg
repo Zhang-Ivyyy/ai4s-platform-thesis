@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="712" viewBox="372 132 856 712">
+  <defs>
+    <style>
+      .t { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f2329; }
+      .m { fill: #6b7280; }
+      .lt { fill: #9aa3b2; }
+      .dis { fill: #9ca3af; }
+      .w { fill: #ffffff; }
+      .a { fill: #3b5bdb; }
+      .ok { fill: #1f9d55; }
+      .warn { fill: #b26a00; }
+      .purp { fill: #6d28d9; }
+      .b { font-weight: 600; }
+      .s9 { font-size: 9.5px; }
+      .s10 { font-size: 10.5px; }
+      .s11 { font-size: 11.5px; }
+      .s12 { font-size: 12.5px; }
+      .s13 { font-size: 13.5px; }
+      .s14 { font-size: 14.5px; }
+      .s16 { font-size: 16.5px; }
+      .s18 { font-size: 18px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .line { stroke: #e5e8ef; stroke-width: 1; }
+      .card { fill: #ffffff; stroke: #e5e8ef; stroke-width: 1; }
+      .card-dis { fill: #f4f5f8; stroke: #e2e5ec; stroke-width: 1; }
+      .soft { fill: #f7f8fb; }
+      .soft2 { fill: #f1f4f9; }
+      .pri { fill: #3b5bdb; }
+      .pri-soft { fill: #eef2ff; stroke: #3b5bdb; stroke-width: 1.2; }
+      .chip { fill: #eef2ff; }
+      .chip-ok { fill: #e8f7ee; }
+      .chip-warn { fill: #fff4e0; }
+      .chip-purp { fill: #f3e8ff; }
+      .chip-gray { fill: #eff1f5; }
+      .chip-dis { fill: #e9ecf2; }
+      .btn { fill: #ffffff; stroke: #d8dde8; stroke-width: 1; }
+      .cb { fill: #ffffff; stroke: #c5cbd8; stroke-width: 1.2; }
+      .cb-on { fill: #3b5bdb; stroke: #3b5bdb; stroke-width: 1.2; }
+      .icon { fill: none; stroke: #5a6475; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-w { fill: none; stroke: #ffffff; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-a { fill: none; stroke: #3b5bdb; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .check { fill: none; stroke: #1f9d55; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+        <filter id="modal-shadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+    <clipPath id="catai-tray-scroll">
+      <rect x="344" y="944" width="1162" height="54"/>
+    </clipPath>
+    <linearGradient id="catai-tray-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f7f8fb" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#f7f8fb" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="catai-nav-all">
+      <rect x="0" y="556" width="232" height="384"/>
+    </clipPath>
+  </defs>
+  <g filter="url(#modal-shadow)">
+    <rect x="400" y="160" width="800" height="656" rx="14" fill="#ffffff" stroke="#dbe1ee" stroke-width="1"/>
+  </g>
+
+  <text x="428" y="196" class="t s16 b">从模型仓库选择预测模型</text>
+  <rect x="614" y="180" width="118" height="22" rx="11" class="chip"/>
+  <text x="673" y="195" class="t s10 b a mid">目标性质：吸附能</text>
+  <text x="1172" y="196" class="t s18 lt end">×</text>
+  <line x1="400" y1="214" x2="1200" y2="214" class="line"/>
+
+  <!-- 搜索与来源筛选 -->
+  <rect x="428" y="230" width="320" height="34" rx="8" fill="#ffffff" stroke="#d8dde8"/>
+  <circle cx="446" cy="246" r="5" class="icon"/>
+  <path d="M450 250 l3.5 3.5" class="icon"/>
+  <text x="462" y="251" class="t s11 lt">搜索模型名称、适用体系或版本号…</text>
+
+  <rect x="762" y="230" width="410" height="34" rx="8" class="soft2"/>
+  <rect x="765" y="233" width="88" height="28" rx="6" fill="#ffffff"/>
+  <text x="809" y="251" class="t s11 b a mid">全部 (4)</text>
+  <text x="904" y="251" class="t s11 m mid">系统预训练 (2)</text>
+  <text x="1024" y="251" class="t s11 m mid">课题组专属 (2)</text>
+  <text x="1130" y="251" class="t s11 m mid">最新优先</text>
+
+  <!-- 模型卡片 1：当前自动匹配 -->
+  <rect x="428" y="280" width="744" height="102" rx="10" fill="#f5f8ff" stroke="#3b5bdb" stroke-width="1.5"/>
+  <circle cx="450" cy="306" r="7" fill="#ffffff" stroke="#3b5bdb" stroke-width="2"/>
+  <circle cx="450" cy="306" r="3.5" class="pri"/>
+  <text x="468" y="310" class="t s13 b a">吸附能预测模型 v2</text>
+  <rect x="598" y="296" width="70" height="18" rx="9" class="chip-ok"/>
+  <text x="633" y="309" class="t s9 b ok mid">当前推荐</text>
+  <rect x="676" y="296" width="64" height="18" rx="9" class="chip"/>
+  <text x="708" y="309" class="t s9 a mid">系统预训练</text>
+  <text x="1154" y="310" class="t s11 b ok end">验证 MAE：0.08 eV · R² 0.94</text>
+  <text x="468" y="332" class="t s11 m">覆盖金属与分子筛多相催化表面，自动融合 M07 吸附能与 M12 d 带中心等 5 个知识模块。</text>
+  <rect x="468" y="346" width="128" height="22" rx="6" fill="#ffffff" stroke="#c7d2fe"/><text x="532" y="361" class="t s10 a mid">适用：沸石 / 金属负载</text>
+  <rect x="604" y="346" width="112" height="22" rx="6" fill="#ffffff" stroke="#c7d2fe"/><text x="660" y="361" class="t s10 m mid">训练集：42,600 条</text>
+  <rect x="724" y="346" width="116" height="22" rx="6" fill="#ffffff" stroke="#c7d2fe"/><text x="782" y="361" class="t s10 m mid">更新：2026-09-12</text>
+
+  <!-- 模型卡片 2：课题组自训练专属模型 -->
+  <rect x="428" y="394" width="744" height="98" rx="10" class="card"/>
+  <circle cx="450" cy="420" r="7" fill="#ffffff" stroke="#c5cbd8" stroke-width="1.5"/>
+  <text x="468" y="424" class="t s13 b">Pt-Sn/ZSM-5 专有吸附能模型（批次 0921）</text>
+  <rect x="742" y="410" width="72" height="18" rx="9" class="chip-warn"/>
+  <text x="778" y="423" class="t s9 warn mid">课题组专属</text>
+  <text x="1154" y="424" class="t s11 b end">验证 MAE：0.05 eV · R² 0.96</text>
+  <text x="468" y="445" class="t s11 m">基于本课题组 186 组实测与 DFT 吸附能数据微调训练，针对 Pt-Sn 双金属沸石体系精度更高。</text>
+  <rect x="468" y="458" width="128" height="22" rx="6" class="soft2"/><text x="532" y="473" class="t s10 m mid">适用：Pt-Sn 分子筛</text>
+  <rect x="604" y="458" width="106" height="22" rx="6" class="soft2"/><text x="657" y="473" class="t s10 m mid">训练集：186 条</text>
+  <rect x="718" y="458" width="128" height="22" rx="6" class="soft2"/><text x="782" y="473" class="t s10 m mid">创建人：张工 · 11 天前</text>
+
+  <!-- 模型卡片 3：旧版本对照 -->
+  <rect x="428" y="504" width="744" height="94" rx="10" class="card"/>
+  <circle cx="450" cy="530" r="7" fill="#ffffff" stroke="#c5cbd8" stroke-width="1.5"/>
+  <text x="468" y="534" class="t s13 b">吸附能预测模型 v1（历史对照版）</text>
+  <rect x="692" y="520" width="64" height="18" rx="9" class="chip-gray"/>
+  <text x="724" y="533" class="t s9 m mid">历史版本</text>
+  <text x="1154" y="534" class="t s11 m end">验证 MAE：0.12 eV · R² 0.89</text>
+  <text x="468" y="555" class="t s11 m">用于复现早期课题预测结果或进行模型迭代对比，仅融合 3 个基础物理知识模块。</text>
+  <rect x="468" y="568" width="114" height="20" rx="5" class="soft2"/><text x="525" y="582" class="t s10 m mid">适用：通用催化剂</text>
+  <rect x="590" y="568" width="112" height="20" rx="5" class="soft2"/><text x="646" y="582" class="t s10 m mid">训练集：28,000 条</text>
+  <rect x="710" y="568" width="116" height="20" rx="5" class="soft2"/><text x="768" y="582" class="t s10 m mid">更新：2025-11-04</text>
+
+  <!-- 模型卡片 4：课题组电催化迁移模型 -->
+  <rect x="428" y="610" width="744" height="94" rx="10" class="card"/>
+  <circle cx="450" cy="636" r="7" fill="#ffffff" stroke="#c5cbd8" stroke-width="1.5"/>
+  <text x="468" y="640" class="t s13 b">Cu 基电催化 CO₂ 吸附模型 v1.2</text>
+  <rect x="676" y="626" width="72" height="18" rx="9" class="chip-warn"/>
+  <text x="712" y="639" class="t s9 warn mid">课题组专属</text>
+  <text x="1154" y="640" class="t s11 m end">验证 MAE：0.07 eV · R² 0.93</text>
+  <text x="468" y="661" class="t s11 m">针对铜基电极表面 CO/CHO 中间体吸附优化；跨沸石体系使用需注意适用域差异。</text>
+  <rect x="468" y="674" width="128" height="20" rx="5" class="soft2"/><text x="532" y="688" class="t s10 m mid">适用：Cu 电极体系</text>
+  <rect x="604" y="674" width="106" height="20" rx="5" class="soft2"/><text x="657" y="688" class="t s10 m mid">训练集：312 条</text>
+  <rect x="718" y="674" width="128" height="20" rx="5" class="soft2"/><text x="782" y="688" class="t s10 m mid">创建人：李研 · 1 个月前</text>
+
+  <!-- 弹窗底栏 -->
+  <line x1="400" y1="744" x2="1200" y2="744" class="line"/>
+  <text x="428" y="782" class="t s11 m">已选：吸附能预测模型 v2（切换后将自动刷新右侧知识模块权重）</text>
+  <rect x="954" y="760" width="90" height="38" rx="8" class="btn"/>
+  <text x="999" y="784" class="t s12 mid">取消</text>
+  <rect x="1056" y="760" width="116" height="38" rx="8" class="pri"/>
+  <text x="1114" y="784" class="t s12 b w mid">使用所选模型</text>
+</svg>
