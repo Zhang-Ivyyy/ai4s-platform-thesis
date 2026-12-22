@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
+<rect width="1440" height="960" fill="#f4f6fa"/>
+<defs><clipPath id="cp_1"><rect x="0.0" y="0.0" width="1440.0" height="960.0"/></clipPath><clipPath id="cp_2"><rect x="0.0" y="0.0" width="1440.0" height="960.0"/></clipPath><clipPath id="cp_3"><rect x="0.0" y="52.0" width="1440.0" height="908.0"/></clipPath><clipPath id="cp_4"><rect x="0.0" y="96.0" width="63.0" height="803.0"/></clipPath><clipPath id="cp_5"><rect x="78.0" y="66.1" width="207.3" height="18.8"/></clipPath><clipPath id="cp_6"><rect x="64.0" y="100.0" width="450.0" height="699.5"/></clipPath><clipPath id="cp_7"><rect x="166.0" y="293.1" width="240.9" height="18.1"/></clipPath><clipPath id="cp_8"><rect x="88.0" y="807.5" width="362.6" height="16.7"/></clipPath><clipPath id="cp_9"><rect x="182.6" y="807.5" width="268.0" height="16.7"/></clipPath><clipPath id="cp_10"><rect x="521.0" y="52.0" width="919.0" height="908.0"/></clipPath><clipPath id="cp_11"><rect x="521.0" y="52.0" width="828.6" height="41.0"/></clipPath><clipPath id="cp_12"><rect x="533.0" y="64.8" width="86.8" height="17.4"/></clipPath><clipPath id="cp_13"><rect x="663.8" y="64.8" width="72.0" height="17.4"/></clipPath><clipPath id="cp_14"><rect x="779.8" y="64.8" width="81.6" height="17.4"/></clipPath><clipPath id="cp_15"><rect x="521.0" y="94.0" width="919.0" height="866.0"/></clipPath><clipPath id="cp_16"><rect x="537.0" y="170.0" width="887.0" height="272.4"/></clipPath><clipPath id="cp_17"><rect x="552.0" y="208.4" width="266.0" height="176.0"/></clipPath><clipPath id="cp_18"><rect x="584.0" y="216.4" width="213.0" height="15.9"/></clipPath><clipPath id="cp_19"><rect x="584.0" y="266.4" width="213.0" height="15.9"/></clipPath><clipPath id="cp_20"><rect x="584.0" y="316.4" width="213.0" height="15.9"/></clipPath><clipPath id="cp_21"><rect x="584.0" y="366.4" width="213.0" height="15.9"/></clipPath><clipPath id="cp_22"><rect x="584.0" y="416.4" width="213.0" height="15.9"/></clipPath><clipPath id="cp_23"><rect x="584.0" y="466.4" width="213.0" height="15.9"/></clipPath><clipPath id="cp_24"><rect x="584.0" y="516.4" width="213.0" height="15.9"/></clipPath><clipPath id="cp_25"><rect x="584.0" y="566.4" width="213.0" height="15.9"/></clipPath><clipPath id="cp_26"><rect x="584.0" y="616.4" width="213.0" height="15.9"/></clipPath><clipPath id="cp_27"><rect x="584.0" y="666.4" width="213.0" height="15.9"/></clipPath><clipPath id="cp_28"><rect x="584.0" y="716.4" width="213.0" height="15.9"/></clipPath><clipPath id="cp_29"><rect x="862.0" y="219.7" width="113.9" height="17.4"/></clipPath><clipPath id="cp_30"><rect x="310.0" y="241.7" width="820.0" height="476.6"/></clipPath><clipPath id="cp_31"><rect x="310.0" y="300.7" width="820.0" height="359.6"/></clipPath></defs>
+<rect x="0.0" y="0.0" width="1440.0" height="960.0" fill="rgb(255, 255, 255)"/>
+<g clip-path="url(#cp_1)">
+<g clip-path="url(#cp_2)">
+<rect x="0.0" y="0.0" width="1440.0" height="52.0" fill="rgb(255, 255, 255)"/>
+<line x1="0.0" y1="52.0" x2="1440.0" y2="52.0" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="56.0" y="31.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16.5" font-weight="700" fill="rgb(31, 35, 41)">清智探达</text>
+<rect x="132.8" y="14.9" width="42.7" height="21.2" rx="6.0" ry="6.0" fill="rgb(242, 244, 250)" stroke="rgb(219, 226, 244)" stroke-width="1"/>
+<text x="141.8" y="29.6" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="600" fill="rgb(59, 91, 219)">V 1.1</text>
+<rect x="1287.0" y="9.0" width="97.0" height="33.0" rx="8.0" ry="8.0" fill="rgb(59, 91, 219)"/>
+<svg width="13.0" height="13.0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" x="1301.0" y="19.0" xmlns="http://www.w3.org/2000/svg"><path d="M8 3v10M3 8h10"/></svg>
+<text x="1320.0" y="30.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="600" fill="rgb(255, 255, 255)">新建课题</text>
+<rect x="1392.0" y="9.5" width="32.0" height="32.0" rx="8.0" ry="8.0" fill="rgb(255, 255, 255)" stroke="rgb(216, 221, 232)" stroke-width="1"/>
+<text x="1400.0" y="32.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" fill="rgb(107, 114, 128)">⋯</text>
+<g clip-path="url(#cp_3)">
+<rect x="0.0" y="52.0" width="64.0" height="908.0" fill="rgb(247, 248, 251)"/>
+<line x1="64.0" y1="52.0" x2="64.0" y2="960.0" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<rect x="17.5" y="64.0" width="28.0" height="24.0" rx="6.0" ry="6.0" fill="rgb(255, 255, 255)" stroke="rgb(216, 221, 232)" stroke-width="1"/>
+<text x="28.6" y="80.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" fill="rgb(107, 114, 128)">»</text>
+<g clip-path="url(#cp_4)">
+<svg width="17.0" height="17.0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" x="23.0" y="116.5" xmlns="http://www.w3.org/2000/svg"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
+<text x="21.5" y="158.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10" font-weight="500" fill="rgb(107, 114, 128)">对话</text>
+<svg width="17.0" height="17.0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" x="23.0" y="186.5" xmlns="http://www.w3.org/2000/svg"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/><path d="M8 13h8M8 17h5"/></svg>
+<text x="21.5" y="228.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10" font-weight="500" fill="rgb(107, 114, 128)">资料</text>
+<rect x="11.5" y="246.0" width="40.0" height="38.0" rx="10.0" ry="10.0" fill="rgb(59, 91, 219)"/>
+<svg width="17.0" height="17.0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" x="23.0" y="256.5" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg>
+<text x="21.5" y="298.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10" font-weight="600" fill="rgb(59, 91, 219)">抽取</text>
+<svg width="17.0" height="17.0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" x="23.0" y="326.5" xmlns="http://www.w3.org/2000/svg"><circle cx="6" cy="10" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="13" cy="18" r="2.5"/><path d="M8.4 9.3L15.6 7.6M7.6 12L11.5 16M16.7 9.2L14.2 15.8"/></svg>
+<text x="21.5" y="368.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10" font-weight="500" fill="rgb(107, 114, 128)">图谱</text>
+<svg width="17.0" height="17.0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" x="23.0" y="396.5" xmlns="http://www.w3.org/2000/svg"><path d="M4 20h16M7 20v-7M11 20V8M15 20v-10M19 20v-5"/></svg>
+<text x="21.5" y="438.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10" font-weight="500" fill="rgb(107, 114, 128)">预测</text>
+<rect x="14.0" y="458.0" width="35.0" height="1.0" fill="rgb(229, 232, 239)"/>
+<svg width="16.0" height="16.0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" x="23.5" y="477.0" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="5" width="16" height="14" rx="2.5"/></svg>
+<text x="21.5" y="507.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10" font-weight="400" fill="rgb(107, 114, 128)">课题</text>
+<svg width="16.0" height="16.0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" x="23.5" y="527.0" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+<text x="21.5" y="557.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10" font-weight="400" fill="rgb(107, 114, 128)">历史</text>
+</g>
+<line x1="0.0" y1="899.0" x2="63.0" y2="899.0" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<rect x="16.5" y="915.0" width="30.0" height="30.0" rx="15.0" ry="15.0" fill="rgb(223, 231, 251)"/>
+<text x="25.5" y="934.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" fill="rgb(59, 91, 219)">张</text>
+<rect x="64.0" y="52.0" width="450.0" height="908.0" fill="rgb(255, 255, 255)"/>
+<line x1="64.0" y1="100.0" x2="514.0" y2="100.0" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<g clip-path="url(#cp_5)">
+<text x="78.0" y="79.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="600" fill="rgb(31, 35, 41)">PX 异构化催化剂 · 数据抽取与核对</text>
+</g>
+<rect x="381.5" y="63.5" width="118.5" height="24.0" rx="12.0" ry="12.0" fill="rgb(238, 242, 255)" stroke="rgb(213, 224, 255)" stroke-width="1"/>
+<text x="392.5" y="80.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(59, 91, 219)">已继承上下文 4 项 ▾</text>
+<g clip-path="url(#cp_6)">
+<rect x="232.8" y="118.0" width="112.5" height="21.2" rx="10.6" ry="10.6" fill="rgb(247, 248, 251)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="241.8" y="132.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="600" fill="rgb(154, 163, 178)">课题调研与文献综述</text>
+<rect x="78.0" y="147.2" width="371.4" height="57.5" rx="12.0" ry="12.0" fill="rgb(238, 242, 255)" stroke="rgb(220, 228, 255)" stroke-width="1"/>
+<text x="91.0" y="171.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="rgb(31, 35, 41)">调研 Pt-Sn/ZSM-5 在 PX 异构化中的积碳与失活机理，保留含</text>
+<text x="91.0" y="189.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="rgb(31, 35, 41)">实测转化率的文献并按年份倒序。</text>
+<rect x="78.0" y="213.7" width="24.0" height="24.0" rx="12.0" ry="12.0" fill="rgb(20, 163, 184)"/>
+<text x="84.5" y="229.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700" fill="rgb(255, 255, 255)">研</text>
+<text x="111.0" y="225.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="700" fill="rgb(31, 35, 41)">文献调研</text>
+<text x="163.0" y="224.6" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(107, 114, 128)">综述整理与来源检索</text>
+<text x="473.8" y="225.1" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(154, 163, 178)">10:38</text>
+<text x="111.0" y="251.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="rgb(31, 35, 41)">已完成本轮文献调研并整理成综述报告，共筛选</text>
+<text x="376.3" y="251.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="700" fill="rgb(31, 35, 41)">11 篇</text>
+<text x="406.4" y="251.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="rgb(31, 35, 41)">含实测转化率的</text>
+<text x="111.0" y="270.6" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="rgb(31, 35, 41)">论文与专利（当前已勾选 3 篇）。接下来你可以按研究需要继续推进：</text>
+<rect x="111.0" y="282.1" width="389.0" height="124.1" rx="10.0" ry="10.0" fill="rgb(255, 255, 255)" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<rect x="123.0" y="293.7" width="34.0" height="34.0" rx="7.0" ry="7.0" fill="rgb(254, 226, 226)"/>
+<text x="129.7" y="314.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="800" fill="rgb(220, 38, 38)">PDF</text>
+<g clip-path="url(#cp_7)">
+<text x="166.0" y="307.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="600" fill="rgb(31, 35, 41)">Pt-Sn_ZSM5_PX积碳失活调研报告.pdf</text>
+</g>
+<text x="166.0" y="323.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(107, 114, 128)">18 页 · 引用 11 篇实测文献 · 3 项待验证假设</text>
+<text x="421.9" y="315.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="600" fill="rgb(59, 91, 219)">定位报告 ↗</text>
+<rect x="123.0" y="336.2" width="128.2" height="26.0" rx="6.0" ry="6.0" fill="rgb(255, 255, 255)" stroke="rgb(216, 221, 232)" stroke-width="1"/>
+<text x="134.0" y="353.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="500" fill="rgb(31, 35, 41)">查看本轮来源 (11 篇)</text>
+<rect x="258.2" y="337.2" width="100.5" height="24.0" rx="6.0" ry="6.0" fill="rgb(59, 91, 219)"/>
+<text x="268.2" y="353.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="600" fill="rgb(255, 255, 255)">批量抽取数据表</text>
+<rect x="365.7" y="336.2" width="91.0" height="26.0" rx="6.0" ry="6.0" fill="rgb(238, 242, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<text x="376.7" y="353.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="600" fill="rgb(59, 91, 219)">梳理因果图谱</text>
+<rect x="123.0" y="369.2" width="91.0" height="26.0" rx="6.0" ry="6.0" fill="rgb(238, 242, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<text x="134.0" y="386.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="600" fill="rgb(59, 91, 219)">构型快速预测</text>
+<rect x="232.8" y="424.2" width="112.5" height="21.2" rx="10.6" ry="10.6" fill="rgb(238, 242, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<text x="241.8" y="438.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="600" fill="rgb(59, 91, 219)">数据抽取与人工核对</text>
+<rect x="78.0" y="453.4" width="371.4" height="57.5" rx="12.0" ry="12.0" fill="rgb(238, 242, 255)" stroke="rgb(220, 228, 255)" stroke-width="1"/>
+<rect x="91.0" y="463.4" width="91.6" height="18.5" rx="5.0" ry="5.0" fill="rgb(255, 255, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<text x="98.0" y="476.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(59, 91, 219)">@已选 3 篇文献</text>
+<text x="186.6" y="477.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="rgb(31, 35, 41)">准备按「PX 异构化与积碳模板（7列）」批量</text>
+<text x="91.0" y="496.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="rgb(31, 35, 41)">抽取宽表与跨文献对比。</text>
+<rect x="78.0" y="519.9" width="24.0" height="24.0" rx="12.0" ry="12.0" fill="rgb(59, 91, 219)"/>
+<text x="84.5" y="535.4" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700" fill="rgb(255, 255, 255)">抽</text>
+<text x="111.0" y="531.4" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="700" fill="rgb(31, 35, 41)">数据抽取</text>
+<text x="163.0" y="530.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(107, 114, 128)">宽表、图谱与跨文献汇总</text>
+<text x="473.8" y="531.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(154, 163, 178)">10:42</text>
+<text x="111.0" y="557.4" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="rgb(31, 35, 41)">已在右侧打开</text>
+<text x="186.0" y="557.4" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="700" fill="rgb(31, 35, 41)">抽取配置</text>
+<text x="236.0" y="557.4" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="rgb(31, 35, 41)">，请确认待抽取文献与模板字段后，点击「开始</text>
+<text x="111.0" y="576.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="rgb(31, 35, 41)">批量抽取」生成数据宽表与跨文献对比结果。</text>
+</g>
+<rect x="64.0" y="799.5" width="450.0" height="160.5" fill="rgb(255, 255, 255)"/>
+<rect x="76.0" y="799.5" width="426.0" height="32.7" rx="9.0" ry="9.0" fill="rgb(241, 244, 249)" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<g clip-path="url(#cp_8)">
+<rect x="88.0" y="812.3" width="7.0" height="7.0" rx="3.5" ry="3.5" fill="rgb(59, 91, 219)"/>
+<text x="101.0" y="820.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="700" fill="rgb(31, 35, 41)">进行中任务 (2)</text>
+<g clip-path="url(#cp_9)">
+<text x="182.6" y="820.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" fill="rgb(107, 114, 128)">·</text>
+</g>
+</g>
+<text x="458.6" y="820.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="600" fill="rgb(59, 91, 219)">展开 ▴</text>
+<rect x="76.0" y="840.2" width="426.0" height="107.8" rx="12.0" ry="12.0" fill="rgb(255, 255, 255)" stroke="rgb(203, 213, 240)" stroke-width="1"/>
+<text x="95.0" y="870.7" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" fill="#9ca3af">输入消息… 输入 @ 引用文献、样品或历史记录</text>
+<rect x="87.0" y="911.0" width="53.4" height="26.0" rx="7.0" ry="7.0" fill="rgb(238, 242, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<text x="98.0" y="928.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="600" fill="rgb(59, 91, 219)">文献 ▾</text>
+<rect x="146.4" y="912.0" width="54.5" height="24.0" rx="7.0" ry="7.0" fill="rgb(241, 244, 249)"/>
+<text x="155.4" y="928.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="500" fill="rgb(107, 114, 128)">@ 引用</text>
+<rect x="206.9" y="912.0" width="41.0" height="24.0" rx="7.0" ry="7.0" fill="rgb(241, 244, 249)"/>
+<text x="215.9" y="928.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="500" fill="rgb(107, 114, 128)">附件</text>
+<rect x="364.0" y="909.0" width="92.0" height="30.0" rx="15.0" ry="15.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<rect x="367.0" y="912.0" width="43.0" height="24.0" rx="5.0" ry="5.0" fill="rgb(255, 255, 255)"/>
+<text x="377.0" y="928.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="600" fill="rgb(59, 91, 219)">审核</text>
+<text x="420.0" y="928.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="600" fill="rgb(100, 116, 139)">自动</text>
+<rect x="463.0" y="910.0" width="28.0" height="28.0" rx="14.0" ry="14.0" fill="rgb(59, 91, 219)"/>
+<svg width="13.0" height="13.0" viewBox="0 0 24 24" fill="currentColor" x="470.5" y="917.5" xmlns="http://www.w3.org/2000/svg"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+<rect x="514.0" y="52.0" width="7.0" height="908.0" fill="rgb(243, 245, 250)"/>
+<line x1="514.0" y1="52.0" x2="514.0" y2="960.0" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<line x1="521.0" y1="52.0" x2="521.0" y2="960.0" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<rect x="516.0" y="488.0" width="3.0" height="36.0" rx="1.5" ry="1.5" fill="rgb(197, 205, 224)"/>
+<rect x="521.0" y="52.0" width="919.0" height="908.0" fill="rgb(243, 245, 250)"/>
+<g clip-path="url(#cp_10)">
+<rect x="521.0" y="52.0" width="919.0" height="42.0" fill="rgb(238, 241, 247)"/>
+<line x1="521.0" y1="94.0" x2="1440.0" y2="94.0" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<g clip-path="url(#cp_11)">
+<line x1="651.8" y1="52.0" x2="651.8" y2="93.0" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<g clip-path="url(#cp_12)">
+<text x="533.0" y="78.1" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="500" fill="rgb(107, 114, 128)">本轮来源 (11 篇)</text>
+</g>
+<text x="627.8" y="78.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="rgb(154, 163, 178)">×</text>
+<line x1="767.8" y1="52.0" x2="767.8" y2="93.0" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<g clip-path="url(#cp_13)">
+<text x="663.8" y="78.1" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="500" fill="rgb(107, 114, 128)">调研综述报告</text>
+</g>
+<text x="743.8" y="78.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="rgb(154, 163, 178)">×</text>
+<rect x="767.8" y="52.0" width="125.6" height="41.0" fill="rgb(255, 255, 255)"/>
+<line x1="767.8" y1="52.0" x2="893.4" y2="52.0" stroke="rgb(59, 91, 219)" stroke-width="2"/>
+<line x1="893.4" y1="52.0" x2="893.4" y2="93.0" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<g clip-path="url(#cp_14)">
+<text x="779.8" y="78.1" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" fill="rgb(59, 91, 219)">数据抽取 (3 篇)</text>
+</g>
+<text x="869.4" y="78.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="rgb(154, 163, 178)">×</text>
+</g>
+<rect x="1349.6" y="59.5" width="76.4" height="26.0" rx="6.0" ry="6.0" fill="rgb(255, 255, 255)" stroke="rgb(216, 221, 232)" stroke-width="1"/>
+<text x="1360.6" y="77.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="500" fill="rgb(31, 35, 41)">下载文件 ▾</text>
+<g clip-path="url(#cp_15)">
+<rect x="537.0" y="108.0" width="887.0" height="48.0" rx="12.0" ry="12.0" fill="rgb(255, 255, 255)" stroke="rgb(219, 226, 239)" stroke-width="1"/>
+<text x="552.0" y="136.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="700" fill="rgb(31, 35, 41)">抽取配置</text>
+<rect x="614.0" y="122.0" width="82.5" height="19.9" rx="10.0" ry="10.0" fill="rgb(238, 242, 255)"/>
+<text x="622.0" y="135.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(59, 91, 219)">已选 3 篇文献</text>
+<rect x="704.5" y="122.0" width="184.2" height="19.9" rx="10.0" ry="10.0" fill="rgb(239, 241, 245)"/>
+<text x="712.5" y="135.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(107, 114, 128)">模板：PX 异构化与积碳模板 (7 列)</text>
+<rect x="896.7" y="122.0" width="82.5" height="19.9" rx="10.0" ry="10.0" fill="rgb(239, 241, 245)"/>
+<text x="904.7" y="135.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(107, 114, 128)">输出：图 + 表</text>
+<rect x="1355.6" y="119.0" width="53.4" height="26.0" rx="6.0" ry="6.0" fill="rgb(255, 255, 255)" stroke="rgb(216, 221, 232)" stroke-width="1"/>
+<text x="1366.6" y="136.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="500" fill="rgb(31, 35, 41)">收起 ▴</text>
+<rect x="537.0" y="170.0" width="887.0" height="272.4" rx="12.0" ry="12.0" fill="rgb(255, 255, 255)" stroke="rgb(59, 91, 219)" stroke-width="1"/>
+<g clip-path="url(#cp_16)">
+<line x1="833.0" y1="171.0" x2="833.0" y2="396.4" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="552.0" y="196.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" fill="rgb(31, 35, 41)">1. 待抽取文献（已选 3 / 11 篇）</text>
+<text x="749.5" y="196.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(59, 91, 219)">去清单管理 ↗</text>
+<g clip-path="url(#cp_17)">
+<rect x="552.0" y="208.4" width="256.0" height="44.0" rx="8.0" ry="8.0" fill="rgb(238, 242, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<rect x="563.0" y="218.4" width="13.0" height="13.0" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1.2"/>
+<path d="M 566.0 224.9 L 568.5 227.9 L 573.5 221.9" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g clip-path="url(#cp_18)">
+<text x="584.0" y="227.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">C</text>
+<text x="584.0" y="227.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">o</text>
+</g>
+<text x="584.0" y="245.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(107, 114, 128)">Li Y. · Appl. Catal. A · 2025 · 论文</text>
+<rect x="552.0" y="258.4" width="256.0" height="44.0" rx="8.0" ry="8.0" fill="rgb(238, 242, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<rect x="563.0" y="268.4" width="13.0" height="13.0" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1.2"/>
+<path d="M 566.0 274.9 L 568.5 277.9 L 573.5 271.9" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g clip-path="url(#cp_19)">
+<text x="584.0" y="277.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">一</text>
+<text x="584.0" y="277.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">种</text>
+</g>
+<text x="584.0" y="295.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(107, 114, 128)">CN-DEMO-2023-04（演示专利）· 2023</text>
+<rect x="552.0" y="308.4" width="256.0" height="44.0" rx="8.0" ry="8.0" fill="rgb(238, 242, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<rect x="563.0" y="318.4" width="13.0" height="13.0" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="1.2"/>
+<path d="M 566.0 324.9 L 568.5 327.9 L 573.5 321.9" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g clip-path="url(#cp_20)">
+<text x="584.0" y="327.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">H</text>
+<text x="584.0" y="327.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">i</text>
+</g>
+<text x="584.0" y="345.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(107, 114, 128)">Wang J. · J. Catal. · 2024 · 论文</text>
+<rect x="552.0" y="358.4" width="256.0" height="44.0" rx="8.0" ry="8.0" fill="rgb(247, 248, 251)" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<rect x="563.0" y="368.4" width="13.0" height="13.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#cp_21)">
+<text x="584.0" y="377.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">Z</text>
+<text x="584.0" y="377.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">S</text>
+</g>
+<text x="584.0" y="395.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(107, 114, 128)">赵某, 刘某 · 石油学报 · 2020 · 论文</text>
+<rect x="552.0" y="408.4" width="256.0" height="44.0" rx="8.0" ry="8.0" fill="rgb(247, 248, 251)" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<rect x="563.0" y="418.4" width="13.0" height="13.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#cp_22)">
+<text x="584.0" y="427.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">O</text>
+<text x="584.0" y="427.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">p</text>
+</g>
+<text x="584.0" y="445.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(107, 114, 128)">Müller K. · ACS Catal. · 2020 · 论文</text>
+<rect x="552.0" y="458.4" width="256.0" height="44.0" rx="8.0" ry="8.0" fill="rgb(247, 248, 251)" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<rect x="563.0" y="468.4" width="13.0" height="13.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#cp_23)">
+<text x="584.0" y="477.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">二甲苯异构化催化剂的在线再生方法</text>
+</g>
+<text x="584.0" y="495.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(107, 114, 128)">CN 专利 · 2019 · 专利</text>
+<rect x="552.0" y="508.4" width="256.0" height="44.0" rx="8.0" ry="8.0" fill="rgb(247, 248, 251)" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<rect x="563.0" y="518.4" width="13.0" height="13.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#cp_24)">
+<text x="584.0" y="527.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">K</text>
+<text x="584.0" y="527.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">i</text>
+</g>
+<text x="584.0" y="545.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(107, 114, 128)">Patel R. · Chem. Eng. J. · 2018 · 论文</text>
+<rect x="552.0" y="558.4" width="256.0" height="44.0" rx="8.0" ry="8.0" fill="rgb(247, 248, 251)" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<rect x="563.0" y="568.4" width="13.0" height="13.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#cp_25)">
+<text x="584.0" y="577.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">B</text>
+<text x="584.0" y="577.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">i</text>
+</g>
+<text x="584.0" y="595.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(107, 114, 128)">Zhang L. · Catal. Sci. Technol. · 2018 ·</text>
+<text x="584.0" y="610.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(107, 114, 128)">论文</text>
+<rect x="552.0" y="608.4" width="256.0" height="44.0" rx="8.0" ry="8.0" fill="rgb(247, 248, 251)" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<rect x="563.0" y="618.4" width="13.0" height="13.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#cp_26)">
+<text x="584.0" y="627.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">A</text>
+<text x="584.0" y="627.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">c</text>
+</g>
+<text x="584.0" y="645.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(107, 114, 128)">Sato T. · MMM · 2017 · 论文</text>
+<rect x="552.0" y="658.4" width="256.0" height="44.0" rx="8.0" ry="8.0" fill="rgb(247, 248, 251)" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<rect x="563.0" y="668.4" width="13.0" height="13.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#cp_27)">
+<text x="584.0" y="677.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">高</text>
+<text x="584.0" y="677.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">硅</text>
+</g>
+<text x="584.0" y="695.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(107, 114, 128)">CN106423210B · 2017 · 专利</text>
+<rect x="552.0" y="708.4" width="256.0" height="44.0" rx="8.0" ry="8.0" fill="rgb(247, 248, 251)" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<rect x="563.0" y="718.4" width="13.0" height="13.0" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#cp_28)">
+<text x="584.0" y="727.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">L</text>
+<text x="584.0" y="727.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 35, 41)">o</text>
+</g>
+<text x="584.0" y="745.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(107, 114, 128)">Kim S. · IECR · 2016 · 论文</text>
+</g>
+<line x1="1128.0" y1="171.0" x2="1128.0" y2="396.4" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="847.0" y="196.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" fill="rgb(31, 35, 41)">2. 抽取模板</text>
+<rect x="847.0" y="208.4" width="266.0" height="75.4" rx="8.0" ry="8.0" fill="rgb(255, 255, 255)"/>
+<line x1="847.0" y1="208.4" x2="1113.0" y2="208.4" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<line x1="847.0" y1="283.8" x2="1113.0" y2="283.8" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<line x1="847.0" y1="208.4" x2="847.0" y2="283.8" stroke="rgb(59, 91, 219)" stroke-width="4"/>
+<line x1="1113.0" y1="208.4" x2="1113.0" y2="283.8" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<g clip-path="url(#cp_29)">
+<text x="862.0" y="232.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" fill="rgb(59, 91, 219)">PX 异构化与积碳模板</text>
+</g>
+<rect x="1065.0" y="218.4" width="36.0" height="19.9" rx="10.0" ry="10.0" fill="rgb(238, 242, 255)"/>
+<text x="1073.0" y="231.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(59, 91, 219)">7 列</text>
+<text x="862.0" y="254.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(107, 114, 128)">样品 · 催化剂体系 · 硅铝比 · BET (m²/g) · EB</text>
+<text x="862.0" y="269.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="rgb(107, 114, 128)">转化 (%) · PX 选择性 (%) · 积碳速率 (wt%/h)</text>
+<rect x="847.0" y="291.8" width="266.0" height="32.0" rx="8.0" ry="8.0" fill="rgb(255, 255, 255)" stroke="rgb(216, 221, 232)" stroke-width="1"/>
+<text x="858.0" y="312.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="600" fill="rgb(59, 91, 219)">从模板库切换模板…</text>
+<rect x="847.0" y="331.8" width="266.0" height="34.0" rx="8.0" ry="8.0" fill="rgb(250, 251, 255)" stroke="rgb(185, 197, 226)" stroke-width="1"/>
+<text x="890.0" y="353.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="600" fill="rgb(59, 91, 219)">+ 即时自定义 / 新增列（同步表头）</text>
+<text x="1142.0" y="196.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="700" fill="rgb(31, 35, 41)">3. 输出与核验设置</text>
+<rect x="1142.0" y="208.4" width="267.0" height="32.0" rx="7.0" ry="7.0" fill="rgb(238, 242, 255)" stroke="rgb(216, 221, 232)" stroke-width="1"/>
+<text x="1150.0" y="228.9" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="rgb(59, 91, 219)">输出模式：宽表 + 图谱</text>
+<text x="1395.0" y="228.9" font-family="sans-serif" font-size="10" fill="#6b7280">▾</text>
+<rect x="1142.0" y="248.4" width="267.0" height="32.0" rx="7.0" ry="7.0" fill="rgb(255, 255, 255)" stroke="rgb(216, 221, 232)" stroke-width="1"/>
+<text x="1150.0" y="268.9" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="rgb(31, 35, 41)">标准科研模型（推荐）</text>
+<text x="1395.0" y="268.9" font-family="sans-serif" font-size="10" fill="#6b7280">▾</text>
+<text x="1142.0" y="299.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(107, 114, 128)">抽取完成后自动标出原文缺项与待核对格子，支持在表</text>
+<text x="1142.0" y="315.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(107, 114, 128)">中直接补录修改。</text>
+<rect x="538.0" y="396.4" width="885.0" height="45.0" fill="rgb(247, 248, 251)"/>
+<line x1="538.0" y1="396.4" x2="1423.0" y2="396.4" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="552.0" y="423.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" fill="rgb(107, 114, 128)">已就绪：3 篇文献 · PX 异构化与积碳模板 (7 列)</text>
+<rect x="1210.0" y="406.4" width="53.4" height="26.0" rx="6.0" ry="6.0" fill="rgb(255, 255, 255)" stroke="rgb(216, 221, 232)" stroke-width="1"/>
+<text x="1221.0" y="423.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="500" fill="rgb(31, 35, 41)">收起 ▴</text>
+<rect x="1271.4" y="406.4" width="137.6" height="26.0" rx="6.0" ry="6.0" fill="rgb(59, 91, 219)"/>
+<text x="1281.4" y="423.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="600" fill="rgb(255, 255, 255)">确认配置并开始抽取 →</text>
+</g>
+<rect x="537.0" y="456.4" width="887.0" height="153.8" rx="12.0" ry="12.0" fill="rgb(255, 255, 255)" stroke="rgb(219, 226, 239)" stroke-width="1"/>
+<rect x="553.0" y="470.4" width="855.0" height="125.8" rx="10.0" ry="10.0" fill="rgb(250, 251, 255)" stroke="rgb(203, 213, 232)" stroke-width="1"/>
+<text x="908.0" y="517.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="700" fill="rgb(31, 35, 41)">待执行批量结构化抽取</text>
+<text x="762.0" y="543.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" fill="rgb(107, 114, 128)">请在上方确认待抽取文献（当前已选 3 篇）与抽取模板（PX 异构化与积碳模板 · 7</text>
+<text x="851.5" y="561.1" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" fill="rgb(107, 114, 128)">列），然后点击上方「开始批量抽取」启动解析。</text>
+</g>
+</g>
+</g>
+</g>
+<rect x="0.0" y="0.0" width="1440.0" height="960.0" fill="rgba(15, 23, 42, 0.44)"/>
+<rect x="310.0" y="241.7" width="820.0" height="476.6" rx="14.0" ry="14.0" fill="rgb(255, 255, 255)"/>
+<g clip-path="url(#cp_30)">
+<line x1="310.0" y1="300.7" x2="1130.0" y2="300.7" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="330.0" y="276.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" fill="rgb(31, 35, 41)">从模板库选择抽取模板（自动同步宽表表头）</text>
+<text x="1087.0" y="278.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="rgb(107, 114, 128)">×</text>
+<g clip-path="url(#cp_31)">
+<rect x="330.0" y="316.7" width="780.0" height="100.5" rx="10.0" ry="10.0" fill="rgb(244, 247, 255)" stroke="rgb(59, 91, 219)" stroke-width="1"/>
+<text x="345.0" y="344.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="rgb(31, 35, 41)">PX 异构化与积碳模板</text>
+<rect x="476.4" y="329.7" width="60.0" height="19.9" rx="10.0" ry="10.0" fill="rgb(238, 242, 255)"/>
+<text x="484.4" y="343.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(59, 91, 219)">系统推荐</text>
+<rect x="544.4" y="329.7" width="36.0" height="19.9" rx="10.0" ry="10.0" fill="rgb(232, 247, 238)"/>
+<text x="552.4" y="343.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 157, 85)">7 列</text>
+<text x="345.0" y="368.1" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" fill="rgb(107, 114, 128)">适用于二甲苯异构化、沸石积碳与失活文献的批量数据抽取。</text>
+<rect x="345.0" y="380.3" width="42.0" height="23.9" rx="6.0" ry="6.0" fill="rgb(255, 255, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<text x="355.0" y="395.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(59, 91, 219)">样品</text>
+<rect x="393.0" y="380.3" width="75.0" height="23.9" rx="6.0" ry="6.0" fill="rgb(255, 255, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<text x="403.0" y="395.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(59, 91, 219)">催化剂体系</text>
+<rect x="474.0" y="380.3" width="53.0" height="23.9" rx="6.0" ry="6.0" fill="rgb(255, 255, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<text x="484.0" y="395.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(59, 91, 219)">硅铝比</text>
+<rect x="533.0" y="380.3" width="75.5" height="23.9" rx="6.0" ry="6.0" fill="rgb(255, 255, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<text x="543.0" y="395.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(59, 91, 219)">BET (m²/g)</text>
+<rect x="614.5" y="380.3" width="78.2" height="23.9" rx="6.0" ry="6.0" fill="rgb(255, 255, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<text x="624.5" y="395.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(59, 91, 219)">EB 转化 (%)</text>
+<rect x="698.7" y="380.3" width="88.5" height="23.9" rx="6.0" ry="6.0" fill="rgb(255, 255, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<text x="708.7" y="395.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(59, 91, 219)">PX 选择性 (%)</text>
+<rect x="793.2" y="380.3" width="108.0" height="23.9" rx="6.0" ry="6.0" fill="rgb(255, 255, 255)" stroke="rgb(199, 210, 254)" stroke-width="1"/>
+<text x="803.2" y="395.8" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(59, 91, 219)">积碳速率 (wt%/h)</text>
+<rect x="330.0" y="430.2" width="780.0" height="100.5" rx="10.0" ry="10.0" fill="rgb(255, 255, 255)" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<text x="345.0" y="457.6" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="rgb(31, 35, 41)">Pt-Sn 积碳扩展模板（含孔容与寿命）</text>
+<rect x="572.5" y="443.2" width="60.0" height="19.9" rx="10.0" ry="10.0" fill="rgb(255, 244, 224)"/>
+<text x="580.5" y="456.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(178, 106, 0)">我的模板</text>
+<rect x="640.5" y="443.2" width="36.0" height="19.9" rx="10.0" ry="10.0" fill="rgb(232, 247, 238)"/>
+<text x="648.5" y="456.7" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 157, 85)">9 列</text>
+<text x="345.0" y="481.6" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" fill="rgb(107, 114, 128)">在 PX 异构化模板基础上补充孔容与长周期运行寿命，适合工业稳定性评估。</text>
+<rect x="345.0" y="493.8" width="42.0" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="355.0" y="509.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">样品</text>
+<rect x="393.0" y="493.8" width="75.0" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="403.0" y="509.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">催化剂体系</text>
+<rect x="474.0" y="493.8" width="53.0" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="484.0" y="509.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">硅铝比</text>
+<rect x="533.0" y="493.8" width="75.5" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="543.0" y="509.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">BET (m²/g)</text>
+<rect x="614.5" y="493.8" width="82.6" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="624.5" y="509.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">孔容 (cm³/g)</text>
+<rect x="703.1" y="493.8" width="78.2" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="713.1" y="509.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">EB 转化 (%)</text>
+<rect x="787.3" y="493.8" width="88.5" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="797.3" y="509.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">PX 选择性 (%)</text>
+<rect x="881.8" y="493.8" width="108.0" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="891.8" y="509.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">积碳速率 (wt%/h)</text>
+<rect x="995.8" y="493.8" width="80.6" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="1005.8" y="509.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">运行寿命 (h)</text>
+<rect x="330.0" y="543.8" width="780.0" height="100.5" rx="10.0" ry="10.0" fill="rgb(255, 255, 255)" stroke="rgb(226, 231, 240)" stroke-width="1"/>
+<text x="345.0" y="571.1" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="rgb(31, 35, 41)">工况敏感对比模板（含温度与空速）</text>
+<rect x="561.0" y="556.8" width="60.0" height="19.9" rx="10.0" ry="10.0" fill="rgb(239, 241, 245)"/>
+<text x="569.0" y="570.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(107, 114, 128)">团队共享</text>
+<rect x="629.0" y="556.8" width="36.0" height="19.9" rx="10.0" ry="10.0" fill="rgb(232, 247, 238)"/>
+<text x="637.0" y="570.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600" fill="rgb(31, 157, 85)">9 列</text>
+<text x="345.0" y="595.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" fill="rgb(107, 114, 128)">额外抽取反应温度与空速，便于跨文献识别测试工况差异。</text>
+<rect x="345.0" y="607.4" width="42.0" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="355.0" y="622.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">样品</text>
+<rect x="393.0" y="607.4" width="75.0" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="403.0" y="622.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">催化剂体系</text>
+<rect x="474.0" y="607.4" width="53.0" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="484.0" y="622.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">硅铝比</text>
+<rect x="533.0" y="607.4" width="85.0" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="543.0" y="622.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">反应温度 (°C)</text>
+<rect x="624.0" y="607.4" width="66.8" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="634.0" y="622.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">空速 (h⁻¹)</text>
+<rect x="696.8" y="607.4" width="75.5" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="706.8" y="622.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">BET (m²/g)</text>
+<rect x="778.3" y="607.4" width="78.2" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="788.3" y="622.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">EB 转化 (%)</text>
+<rect x="862.5" y="607.4" width="88.5" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="872.5" y="622.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">PX 选择性 (%)</text>
+<rect x="957.0" y="607.4" width="108.0" height="23.9" rx="6.0" ry="6.0" fill="rgb(241, 244, 249)" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="967.0" y="622.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="400" fill="rgb(31, 35, 41)">积碳速率 (wt%/h)</text>
+</g>
+<rect x="310.0" y="660.3" width="820.0" height="58.0" fill="rgb(247, 248, 251)"/>
+<line x1="310.0" y1="660.3" x2="1130.0" y2="660.3" stroke="rgb(229, 232, 239)" stroke-width="1"/>
+<text x="336.0" y="694.3" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="600" fill="rgb(59, 91, 219)">+ 新增自定义列 / 模板 →</text>
+<rect x="885.5" y="673.3" width="51.0" height="33.0" rx="8.0" ry="8.0" fill="rgb(255, 255, 255)" stroke="rgb(216, 221, 232)" stroke-width="1"/>
+<text x="898.5" y="695.1" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="500" fill="rgb(31, 35, 41)">取消</text>
+<rect x="944.5" y="673.3" width="165.5" height="33.0" rx="8.0" ry="8.0" fill="rgb(59, 91, 219)"/>
+<text x="958.5" y="695.1" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="600" fill="rgb(255, 255, 255)">应用模板并更新宽表表头</text>
+</g>
+</g>
+</svg>
